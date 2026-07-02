@@ -1,15 +1,14 @@
 <script setup lang="ts">
-  import { useToggle, useDark } from '@vueuse/core'
+  import { useDark } from '@vueuse/core'
 
   const isDark = useDark({ storageKey: 'vueuse-color-scheme' })
-  const toggleDark = useToggle(isDark)
 </script>
 
 <template>
   <div class="toggle">
     <span class="toggle-label">{{ isDark ? 'Dark Mode' : 'Light Mode' }}</span>
     <label class="switch">
-      <input @click="toggleDark()" type="checkbox" v-model="isDark" />
+      <input type="checkbox" v-model="isDark" />
       <span class="slider"></span>
     </label>
   </div>
