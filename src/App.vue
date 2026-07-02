@@ -10,12 +10,16 @@
   <main>
   </main>
   <footer>
-    <DarkModeToggle />
+    <v-container>
+      <v-row>
+        <v-col class="d-flex justify-end">
+          <DarkModeToggle />
+        </v-col>
+      </v-row>
+    </v-container>
   </footer>
 </template>
 
 <style scoped>
-header {
-  line-height: 1.5;
-}
+
 </style>
