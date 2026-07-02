@@ -1,17 +1,17 @@
 # Logs
-app/logs
+logs
 *.log
-app/npm-debug.log*
-app/yarn-debug.log*
-app/yarn-error.log*
-app/pnpm-debug.log*
-app/lerna-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-app/node_modules
+node_modules
 .DS_Store
-app/dist
-app/dist-ssr
-app/coverage
+dist
+dist-ssr
+coverage
 *.local
 
 # Editor directories and files
@@ -33,7 +33,7 @@ app/coverage
 /cypress/screenshots/
 
 # Vitest
-app/__screenshots__/
+__screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
