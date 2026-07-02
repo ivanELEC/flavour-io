@@ -14,7 +14,7 @@ jobs:
   lint: 
     name: Lint code
     runs-on: ubuntu-latest
-    premissions:
+    permissions:
       contents: read
     steps:
       - name: Checkout code
