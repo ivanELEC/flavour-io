@@ -129,7 +129,6 @@ body {
     right: 0;
     bottom: 0;
     background-color: var(--base-deep-red);
-    transition: 3s;
     border-radius: 34px;
   }
 
@@ -141,7 +140,6 @@ body {
     left: 4px;
     bottom: 4px;
     background-color: var(--base-black);
-    transition: 3s;
     border-radius: 50%;
   }
 

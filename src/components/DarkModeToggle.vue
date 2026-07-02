@@ -15,13 +15,5 @@
 </template>
 
 <style scoped>
-  .toggle {
-    display: inline-flex;
-    align-items: center; /* vertical centering of text vs slider */
-    gap: 0.5rem;
-  }
 
-  .toggle-label {
-    line-height: 1; /* optional: removes baseline wobble */
-  }
 </style>
