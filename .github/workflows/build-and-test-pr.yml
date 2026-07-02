@@ -1,0 +1,24 @@
+name: Test, Build, Scan & Deploy
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  security-events: write
+  checks: write
+
+jobs:
+  lint: 
+    name: Lint code
+    runs-on: ubuntu-latest
+    premissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Run linters
+        run: npm run lint
