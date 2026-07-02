@@ -1,4 +1,5 @@
 <script setup lang="ts">
+  import DarkModeToggle from './components/DarkModeToggle.vue'
 </script>
 
 <template>
@@ -8,6 +9,9 @@
   </header>
   <main>
   </main>
+  <footer>
+    <DarkModeToggle />
+  </footer>
 </template>
 
 <style scoped>

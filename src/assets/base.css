@@ -16,12 +16,10 @@
   --section-gap: 160px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background: var(--base-black);
-    --color-heading: var(--base-light-red);
-    --color-text: var(--base-white);
-  }
+:root.dark {
+  --color-background: var(--base-black);
+  --color-heading: var(--base-light-red);
+  --color-text: var(--base-white);
 }
 
 @font-face {
