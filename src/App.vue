@@ -10,6 +10,7 @@ import FlavourList from './components/FlavourList.vue';
   </header>
   <main>
     <FlavourList flavourType="Sweet" :ingredients="['Chocolate', 'Vanilla', 'Caramel']" />
+    <FlavourList flavourType="Savory" :ingredients="['Bacon', 'Mushroom', 'Cheese']" />
   </main>
   <footer>
     <v-container>

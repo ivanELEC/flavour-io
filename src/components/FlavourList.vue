@@ -11,12 +11,14 @@ import type { PropType } from 'vue'
     },
   })
 
+  const tag = props.flavourType.toLowerCase().replace(/\s+/g, '-')
+
 </script>
 
 <template>
-  <div class="flavour-list">
-    <h4>{{ props.flavourType }}</h4>
-    <ul>
+  <div :id="`flavour-list-${tag}-container`" class="flavour-list">
+    <h4 :id="`flavour-list-${tag}-heading`">{{ props.flavourType }}</h4>
+    <ul :id="`flavour-list-${tag}-items`">
       <li v-for="(ingredient, index) in props.ingredients" :key="index">{{ ingredient }}</li>
     </ul>
   </div>
