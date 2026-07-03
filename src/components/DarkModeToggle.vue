@@ -8,7 +8,7 @@
   <div class="toggle">
     <span class="toggle-label">{{ isDark ? 'Dark Mode' : 'Light Mode' }}</span>
     <label class="switch">
-      <input type="checkbox" v-model="isDark" />
+      <input id="dark-mode-toggle" type="checkbox" v-model="isDark" />
       <span class="slider"></span>
     </label>
   </div>
