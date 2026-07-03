@@ -16,14 +16,14 @@
   --section-gap: 160px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background: var(--base-black);
-    --color-heading: var(--base-light-red);
-    --color-text: var(--base-white);
-  }
+/* dark mode overrides */
+:root.dark {
+  --color-background: var(--base-black);
+  --color-heading: var(--base-light-red);
+  --color-text: var(--base-white);
 }
 
+/* fonts */
 @font-face {
   font-family: 'PlayfairDisplay';
   font-weight: 400;
@@ -40,6 +40,8 @@
   font-display: auto;
 }
 
+/* global styles */
+
 *,
 *::before,
 *::after {
@@ -49,6 +51,7 @@
 }
 
 body {
+  /* general */
   min-height: 100vh;
   color: var(--color-text);
   background: var(--color-background);
@@ -60,6 +63,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  /* page sections */
+  footer {
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+  }
+
+  /* headings */
   h1,h2,h3,h4,h5{
     color: var(--color-heading);
   }
@@ -83,5 +94,61 @@ body {
 
   h5 {
     font-size: 1.25rem;
+  }
+
+  /* toggle */
+  .toggle {
+    display: inline-flex;
+    align-items: center; /* vertical centering of text vs slider */
+    gap: 0.5rem;
+  }
+
+  .toggle-label {
+    line-height: 1; /* optional: removes baseline wobble */
+  }
+
+  /* sliders */
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--base-deep-red);
+    border-radius: 34px;
+  }
+
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: var(--base-black);
+    border-radius: 50%;
+  }
+
+  input:checked + .slider {
+    background-color: var(--base-white);
+  }
+
+
+  input:checked + .slider:before {
+    transform: translateX(26px);
   }
 }

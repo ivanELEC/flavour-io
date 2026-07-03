@@ -1,4 +1,5 @@
 <script setup lang="ts">
+  import DarkModeToggle from './components/DarkModeToggle.vue'
 </script>
 
 <template>
@@ -8,10 +9,17 @@
   </header>
   <main>
   </main>
+  <footer>
+    <v-container>
+      <v-row>
+        <v-col class="d-flex justify-end">
+          <DarkModeToggle />
+        </v-col>
+      </v-row>
+    </v-container>
+  </footer>
 </template>
 
 <style scoped>
-header {
-  line-height: 1.5;
-}
+
 </style>
