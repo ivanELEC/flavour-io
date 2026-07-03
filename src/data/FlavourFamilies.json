@@ -1,0 +1,164 @@
+{
+  "flavourFamilies": [
+    {
+      "flavourFamily": "Roasted",
+      "ingredients": [
+        "Chocolate",
+        "Coffee",
+        "Peanut"
+      ]
+    },
+    {
+      "flavourFamily": "Meaty",
+      "ingredients": [
+        "Chicken",
+        "Pork",
+        "Black Pudding",
+        "Liver",
+        "Beef",
+        "Lamb"
+      ]
+    },
+    {
+      "flavourFamily": "Cheesy",
+      "ingredients": [
+        "Goat Cheese",
+        "Washed-Rind Cheese",
+        "Blue Cheese",
+        "Hard Cheese"
+      ]
+    },
+    {
+      "flavourFamily": "Earthy",
+      "ingredients": [
+        "Mushroom",
+        "Aubergine",
+        "Cumin",
+        "Beetroot",
+        "Potato",
+        "Celery"
+      ]
+    },
+    {
+      "flavourFamily": "Mustardy",
+      "ingredients": [
+        "Watercress",
+        "Capers",
+        "Horseradish",
+        "Mustard"
+      ]
+    },
+    {
+      "flavourFamily": "Sulphurous",
+      "ingredients": [
+        "Cabbage",
+        "Onion",
+        "Garlic",
+        "Cauliflower",
+        "Broccoli",
+        "Asparagus",
+        "Egg"
+      ]
+    },
+    {
+      "flavourFamily": "Marine",
+      "ingredients": [
+        "White Fish",
+        "Shellfish",
+        "Oily Fish"
+      ]
+    },
+    {
+      "flavourFamily": "Brine & Salt",
+      "ingredients": [
+        "Anchovy",
+        "Smoked Fish",
+        "Bacon",
+        "Prosciutto",
+        "Olive"
+      ]
+    },
+    {
+      "flavourFamily": "Green & Grassy",
+      "ingredients": [
+        "Pea",
+        "Cucumber",
+        "Dill",
+        "Parsley",
+        "Coriander",
+        "Avocado"
+      ]
+    },
+    {
+      "flavourFamily": "Spicy",
+      "ingredients": [
+        "Chilli",
+        "Ginger",
+        "Black Pepper",
+        "Cinnamon",
+        "Clove",
+        "Nutmeg"
+      ]
+    },
+    {
+      "flavourFamily": "Woodland",
+      "ingredients": [
+        "Chestnut",
+        "Walnut",
+        "Hazelnut",
+        "Almond"
+      ]
+    },
+    {
+      "flavourFamily": "Fresh Fruity",
+      "ingredients": [
+        "Apple",
+        "Pear",
+        "Quince",
+        "Melon",
+        "Watermelon",
+        "Grape"
+      ]
+    },
+    {
+      "flavourFamily": "Creamy Fruity",
+      "ingredients": [
+        "Banana",
+        "Coconut",
+        "Mango"
+      ]
+    },
+    {
+      "flavourFamily": "Citrussy",
+      "ingredients": [
+        "Orange",
+        "Lemon",
+        "Lime",
+        "Grapefruit",
+        "Rhubarb",
+        "Lemongrass"
+      ]
+    },
+    {
+      "flavourFamily": "Bramble & Hedge",
+      "ingredients": [
+        "Blackberry",
+        "Raspberry",
+        "Blackcurrant",
+        "Rosemary",
+        "Juniper"
+      ]
+    },
+    {
+      "flavourFamily": "Floral Fruity",
+      "ingredients": [
+        "Strawberry",
+        "Cherry",
+        "Apricot",
+        "Peach",
+        "Rose",
+        "Violet"
+      ]
+    }
+  ]
+}

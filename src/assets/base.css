@@ -96,6 +96,11 @@ body {
     font-size: 1.25rem;
   }
 
+  li {
+    list-style-type: square;
+    margin-left: 0.5rem;
+  }
+
   /* toggle */
   .toggle {
     display: inline-flex;

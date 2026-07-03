@@ -1,5 +1,6 @@
 <script setup lang="ts">
   import DarkModeToggle from './components/DarkModeToggle.vue'
+import FlavourList from './components/FlavourList.vue';
 </script>
 
 <template>
@@ -8,6 +9,7 @@
     <h3>A flavour mapping tool inspired by Niki Segnit's <i>The Flavour Thesaurus</i></h3>
   </header>
   <main>
+    <FlavourList flavourType="Sweet" :ingredients="['Chocolate', 'Vanilla', 'Caramel']" />
   </main>
   <footer>
     <v-container>
