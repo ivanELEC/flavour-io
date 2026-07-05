@@ -1,25 +1,22 @@
 <script setup lang="ts">
-import type { PropType } from 'vue'
+import type { PropType } from 'vue';
+import type { FlavourFamily } from '../types/FlavourFamily'
   const props = defineProps({
-    flavourType: {
-      type: String,
-      required: true,
-    },
-    ingredients: {
-      type: Array as PropType<string[]>,
+    flavourFamily: {
+      type: Object as PropType<FlavourFamily>,
       required: true,
     },
   })
 
-  const tag = props.flavourType.toLowerCase().replace(/\s+/g, '-')
+  const tag = props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-')
 
 </script>
 
 <template>
   <div :id="`flavour-list-${tag}-container`" class="flavour-list">
-    <h4 :id="`flavour-list-${tag}-heading`">{{ props.flavourType }}</h4>
+    <h4 :id="`flavour-list-${tag}-heading`">{{ props.flavourFamily.name }}</h4>
     <ul :id="`flavour-list-${tag}-items`">
-      <li v-for="(ingredient, index) in props.ingredients" :key="index">{{ ingredient }}</li>
+      <li v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">{{ ingredient }}</li>
     </ul>
   </div>
 </template>

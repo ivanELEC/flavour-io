@@ -1,7 +1,7 @@
 {
   "flavourFamilies": [
     {
-      "flavourFamily": "Roasted",
+      "name": "Roasted",
       "ingredients": [
         "Chocolate",
         "Coffee",
@@ -9,7 +9,7 @@
       ]
     },
     {
-      "flavourFamily": "Meaty",
+      "name": "Meaty",
       "ingredients": [
         "Chicken",
         "Pork",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "flavourFamily": "Cheesy",
+      "name": "Cheesy",
       "ingredients": [
         "Goat Cheese",
         "Washed-Rind Cheese",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "flavourFamily": "Earthy",
+      "name": "Earthy",
       "ingredients": [
         "Mushroom",
         "Aubergine",
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "flavourFamily": "Mustardy",
+      "name": "Mustardy",
       "ingredients": [
         "Watercress",
         "Capers",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "flavourFamily": "Sulphurous",
+      "name": "Sulphurous",
       "ingredients": [
         "Cabbage",
         "Onion",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "flavourFamily": "Marine",
+      "name": "Marine",
       "ingredients": [
         "White Fish",
         "Shellfish",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "flavourFamily": "Brine & Salt",
+      "name": "Brine & Salt",
       "ingredients": [
         "Anchovy",
         "Smoked Fish",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "flavourFamily": "Green & Grassy",
+      "name": "Green & Grassy",
       "ingredients": [
         "Pea",
         "Cucumber",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "flavourFamily": "Spicy",
+      "name": "Spicy",
       "ingredients": [
         "Chilli",
         "Ginger",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "flavourFamily": "Woodland",
+      "name": "Woodland",
       "ingredients": [
         "Chestnut",
         "Walnut",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "flavourFamily": "Fresh Fruity",
+      "name": "Fresh Fruity",
       "ingredients": [
         "Apple",
         "Pear",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "flavourFamily": "Creamy Fruity",
+      "name": "Creamy Fruity",
       "ingredients": [
         "Banana",
         "Coconut",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "flavourFamily": "Citrussy",
+      "name": "Citrussy",
       "ingredients": [
         "Orange",
         "Lemon",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "flavourFamily": "Bramble & Hedge",
+      "name": "Bramble & Hedge",
       "ingredients": [
         "Blackberry",
         "Raspberry",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "flavourFamily": "Floral Fruity",
+      "name": "Floral Fruity",
       "ingredients": [
         "Strawberry",
         "Cherry",
