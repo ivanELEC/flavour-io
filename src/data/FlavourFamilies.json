@@ -1,0 +1,164 @@
+{
+  "flavourFamilies": [
+    {
+      "name": "Roasted",
+      "ingredients": [
+        "Chocolate",
+        "Coffee",
+        "Peanut"
+      ]
+    },
+    {
+      "name": "Meaty",
+      "ingredients": [
+        "Chicken",
+        "Pork",
+        "Black Pudding",
+        "Liver",
+        "Beef",
+        "Lamb"
+      ]
+    },
+    {
+      "name": "Cheesy",
+      "ingredients": [
+        "Goat Cheese",
+        "Washed-Rind Cheese",
+        "Blue Cheese",
+        "Hard Cheese"
+      ]
+    },
+    {
+      "name": "Earthy",
+      "ingredients": [
+        "Mushroom",
+        "Aubergine",
+        "Cumin",
+        "Beetroot",
+        "Potato",
+        "Celery"
+      ]
+    },
+    {
+      "name": "Mustardy",
+      "ingredients": [
+        "Watercress",
+        "Capers",
+        "Horseradish",
+        "Mustard"
+      ]
+    },
+    {
+      "name": "Sulphurous",
+      "ingredients": [
+        "Cabbage",
+        "Onion",
+        "Garlic",
+        "Cauliflower",
+        "Broccoli",
+        "Asparagus",
+        "Egg"
+      ]
+    },
+    {
+      "name": "Marine",
+      "ingredients": [
+        "White Fish",
+        "Shellfish",
+        "Oily Fish"
+      ]
+    },
+    {
+      "name": "Brine & Salt",
+      "ingredients": [
+        "Anchovy",
+        "Smoked Fish",
+        "Bacon",
+        "Prosciutto",
+        "Olive"
+      ]
+    },
+    {
+      "name": "Green & Grassy",
+      "ingredients": [
+        "Pea",
+        "Cucumber",
+        "Dill",
+        "Parsley",
+        "Coriander",
+        "Avocado"
+      ]
+    },
+    {
+      "name": "Spicy",
+      "ingredients": [
+        "Chilli",
+        "Ginger",
+        "Black Pepper",
+        "Cinnamon",
+        "Clove",
+        "Nutmeg"
+      ]
+    },
+    {
+      "name": "Woodland",
+      "ingredients": [
+        "Chestnut",
+        "Walnut",
+        "Hazelnut",
+        "Almond"
+      ]
+    },
+    {
+      "name": "Fresh Fruity",
+      "ingredients": [
+        "Apple",
+        "Pear",
+        "Quince",
+        "Melon",
+        "Watermelon",
+        "Grape"
+      ]
+    },
+    {
+      "name": "Creamy Fruity",
+      "ingredients": [
+        "Banana",
+        "Coconut",
+        "Mango"
+      ]
+    },
+    {
+      "name": "Citrussy",
+      "ingredients": [
+        "Orange",
+        "Lemon",
+        "Lime",
+        "Grapefruit",
+        "Rhubarb",
+        "Lemongrass"
+      ]
+    },
+    {
+      "name": "Bramble & Hedge",
+      "ingredients": [
+        "Blackberry",
+        "Raspberry",
+        "Blackcurrant",
+        "Rosemary",
+        "Juniper"
+      ]
+    },
+    {
+      "name": "Floral Fruity",
+      "ingredients": [
+        "Strawberry",
+        "Cherry",
+        "Apricot",
+        "Peach",
+        "Rose",
+        "Violet"
+      ]
+    }
+  ]
+}
