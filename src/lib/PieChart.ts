@@ -19,7 +19,7 @@ export default function PieChart(data: Array<{name: string, value: number}>) {
       .innerRadius(0)
       .outerRadius(Math.min(width, height) / 2 - 1)
 
-      // @ts-expect-error: d3.js is not typed correctly for this function
+  // @ts-expect-error: d3.js is not typed correctly for this function
   const arcs = pie(data)
 
   // Create the SVG container.
@@ -31,10 +31,13 @@ export default function PieChart(data: Array<{name: string, value: number}>) {
 
   // Add a sector path for each value.
   svg.append("g")
-      .attr("stroke", "white")
-    .selectAll()
+    .selectAll("path")
     .data(arcs)
+    // @ts-expect-error: d3.js is not typed correctly for this function
+    .attr("stroke", d => d.data.colour)
     .join("path")
+      // @ts-expect-error: d3.js is not typed correctly for this function
+      .attr("id", d => `flavour-slice-${d.data.name}`)
       // @ts-expect-error: d3.js is not typed correctly for this function
       .attr("fill", d => d.data.colour)
       // @ts-expect-error: d3.js is not typed correctly for this function
