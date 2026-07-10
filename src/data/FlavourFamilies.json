@@ -2,6 +2,7 @@
   "flavourFamilies": [
     {
       "name": "Roasted",
+      "colour": "#4b4f52",
       "ingredients": [
         "Chocolate",
         "Coffee",
@@ -10,6 +11,7 @@
     },
     {
       "name": "Meaty",
+      "colour": "#a6728f",
       "ingredients": [
         "Chicken",
         "Pork",
@@ -21,6 +23,7 @@
     },
     {
       "name": "Cheesy",
+      "colour": "#f2eb5f",
       "ingredients": [
         "Goat Cheese",
         "Washed-Rind Cheese",
@@ -30,6 +33,7 @@
     },
     {
       "name": "Earthy",
+      "colour": "#776860",
       "ingredients": [
         "Mushroom",
         "Aubergine",
@@ -41,6 +45,7 @@
     },
     {
       "name": "Mustardy",
+      "colour": "#dac900",
       "ingredients": [
         "Watercress",
         "Capers",
@@ -50,6 +55,7 @@
     },
     {
       "name": "Sulphurous",
+      "colour": "#f9de00",
       "ingredients": [
         "Cabbage",
         "Onion",
@@ -62,6 +68,7 @@
     },
     {
       "name": "Marine",
+      "colour": "#01b8ad",
       "ingredients": [
         "White Fish",
         "Shellfish",
@@ -70,6 +77,7 @@
     },
     {
       "name": "Brine & Salt",
+      "colour": "#80e1ca",
       "ingredients": [
         "Anchovy",
         "Smoked Fish",
@@ -80,6 +88,7 @@
     },
     {
       "name": "Green & Grassy",
+      "colour": "#62cb3c",
       "ingredients": [
         "Pea",
         "Cucumber",
@@ -91,6 +100,7 @@
     },
     {
       "name": "Spicy",
+      "colour": "#d3845f",
       "ingredients": [
         "Chilli",
         "Ginger",
@@ -102,6 +112,7 @@
     },
     {
       "name": "Woodland",
+      "colour": "#5c9b47",
       "ingredients": [
         "Chestnut",
         "Walnut",
@@ -111,6 +122,7 @@
     },
     {
       "name": "Fresh Fruity",
+      "colour": "#eb83ae",
       "ingredients": [
         "Apple",
         "Pear",
@@ -122,6 +134,7 @@
     },
     {
       "name": "Creamy Fruity",
+      "colour": "#f2cdde",
       "ingredients": [
         "Banana",
         "Coconut",
@@ -130,6 +143,7 @@
     },
     {
       "name": "Citrussy",
+      "colour": "#eaea00",
       "ingredients": [
         "Orange",
         "Lemon",
@@ -141,6 +155,7 @@
     },
     {
       "name": "Bramble & Hedge",
+      "colour": "#7e5f75",
       "ingredients": [
         "Blackberry",
         "Raspberry",
@@ -151,6 +166,7 @@
     },
     {
       "name": "Floral Fruity",
+      "colour": "#b45885",
       "ingredients": [
         "Strawberry",
         "Cherry",
