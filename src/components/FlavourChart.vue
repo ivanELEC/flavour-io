@@ -1,5 +1,5 @@
 <script setup lang="ts">
-  import PieChart from '../lib/PieChart.ts'
+  import pieChart from '../lib/PieChart.ts'
   import type { FlavourFamily } from '../types/FlavourFamily.ts'
   import type { PropType } from 'vue';
   import { ref, onMounted } from 'vue'
@@ -18,14 +18,13 @@
     colour: flavour.colour
   }))
 
-  const chart = ref(PieChart(chartData))
+  const chart = ref(pieChart(chartData))
 
   onMounted(() => {
     const chartContainer = document.getElementById(chartId)
     if (chartContainer && chart.value) {
       chartContainer.innerHTML = ''
-      chartContainer.appendChild(chart.value)
-    }
+      chartContainer.appendChild(chart.value)    }
   })
 </script>
 
