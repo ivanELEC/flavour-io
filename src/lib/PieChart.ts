@@ -1,4 +1,5 @@
 import * as d3 from "d3"
+// This code is adapted from Observable's Pie Chart example, which is licensed under the ISC license. The original code can be found at https://observablehq.com/@d3/pie-chart
 // Copyright 2018-2023 Observable, Inc.
 // Released under the ISC license.
 // https://observablehq.com/@d3/pie-chart
@@ -7,6 +8,10 @@ type SliceDatum = {
   value: number
   colour: string
 }
+
+//global variables
+const strokeWidth = 2
+const strokeWidthHover = 4
 
 export default function pieChart(data: Array<SliceDatum>) {
   // Specify the chart’s dimensions.
@@ -62,6 +67,8 @@ export default function pieChart(data: Array<SliceDatum>) {
       .attr("class", "flavour-slice")
       .attr("fill", d => d.data.colour)
       .attr("d", arc)
+      .on("mouseover", onMouseOverSlice)
+      .on("mouseout", onMouseOutSlice)
 
   // Draw connector lines from each slice toward an outer arc.
   svg.append("g")
@@ -80,6 +87,8 @@ export default function pieChart(data: Array<SliceDatum>) {
 
         return [p0, p1, p2].map(point => point.join(",")).join(" ")
       })
+      .on("mouseover", onMouseOverSlice)
+      .on("mouseout", onMouseOutSlice)
 
   // Add flavour labels at the end of each connector line.
   svg.append("g")
@@ -88,16 +97,30 @@ export default function pieChart(data: Array<SliceDatum>) {
     .selectAll("text")
     .data(arcs)
     .join("text")
+      .attr("class", "flavour-label")
+      .attr("id", d => `flavour-label-${flavourKey(d.data.name)}`)
       .attr("x", d => connectorEndPoint(d)[0])
       .attr("y", d => connectorEndPoint(d)[1])
       .attr("dy", "0.35em")
       .attr("text-anchor", d => ((d.startAngle + d.endAngle) / 2) < Math.PI ? "start" : "end")
       .attr("dx", d => ((d.startAngle + d.endAngle) / 2) < Math.PI ? 4 : -4)
       .text(d => d.data.name)
+      .on("mouseover", onMouseOverSlice)
+      .on("mouseout", onMouseOutSlice)
 
   return svg.node()
 }
 
 function flavourKey(name: string){
-  return name.toLowerCase().replace(/\s+/g, '-')
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+}
+
+function onMouseOverSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
+  d3.select(`#flavour-connector-${flavourKey(d.data.name)}`).attr("stroke-width", strokeWidthHover)
+  d3.select(`#flavour-label-${flavourKey(d.data.name)}`).attr("text-decoration", "underline")
+}
+
+function onMouseOutSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
+  d3.select(`#flavour-connector-${flavourKey(d.data.name)}`).attr("stroke-width", strokeWidth)
+  d3.select(`#flavour-label-${flavourKey(d.data.name)}`).attr("text-decoration", "none")
 }
