@@ -2,8 +2,9 @@
   import PieChart from '../lib/PieChart.ts'
   import type { FlavourFamily } from '../types/FlavourFamily.ts'
   import type { PropType } from 'vue';
-  import { ref } from 'vue'
+  import { ref, onMounted } from 'vue'
 
+  const chartId = 'flavour-chart'
   const props = defineProps({
     data: {
       type: Array as PropType<Array<FlavourFamily>>,
@@ -18,10 +19,18 @@
   }))
 
   const chart = ref(PieChart(chartData))
+
+  onMounted(() => {
+    const chartContainer = document.getElementById(chartId)
+    if (chartContainer && chart.value) {
+      chartContainer.innerHTML = ''
+      chartContainer.appendChild(chart.value)
+    }
+  })
 </script>
 
 <template>
-  <div id="flavour-chart" v-html="chart?.outerHTML"></div>
+  <div :id="chartId" v-html="chart?.outerHTML"></div>
 </template>
 
 <style scoped>
