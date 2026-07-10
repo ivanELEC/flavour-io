@@ -38,15 +38,9 @@ export default function PieChart(data: Array<{name: string, value: number}>) {
     .join("path")
       // @ts-expect-error: d3.js is not typed correctly for this function
       .attr("id", d => `flavour-slice-${d.data.name}`)
+      .attr("class", "flavour-slice")
       // @ts-expect-error: d3.js is not typed correctly for this function
       .attr("fill", d => d.data.colour)
-      .attr("fill-opacity", "100%")
-      .on("mouseover", (event) => {
-        event.currentTarget.setAttribute("fill-opacity", "80%")
-      })
-      .on("mouseout", (event) => {
-        event.currentTarget.setAttribute("fill-opacity", "100%")
-      })
       // @ts-expect-error: d3.js is not typed correctly for this function
       .attr("d", arc)
 

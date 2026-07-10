@@ -34,5 +34,4 @@
 </template>
 
 <style scoped>
-
 </style>
