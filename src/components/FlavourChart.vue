@@ -13,6 +13,7 @@
   })
 
   const chartData = props.data.map(flavour => ({
+    key: flavour.key,
     name: flavour.name,
     value: flavour.ingredients.length,
     colour: flavour.colour

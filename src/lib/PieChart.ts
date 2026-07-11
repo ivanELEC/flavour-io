@@ -4,6 +4,7 @@ import * as d3 from "d3"
 // Released under the ISC license.
 // https://observablehq.com/@d3/pie-chart
 type SliceDatum = {
+  key:string
   name: string
   value: number
   colour: string
@@ -63,13 +64,13 @@ export default function pieChart(data: Array<SliceDatum>) {
     .data(arcs)
     .attr("stroke", d => d.data.colour)
     .join("path")
-      .attr("id", d => `flavour-slice-${flavourKey(d.data.name)}`)
+      .attr("id", d => `flavour-slice-${d.data.key}`)
       .attr("class", "flavour-slice")
       .attr("fill", d => d.data.colour)
       .attr("d", arc)
       .on("mouseover", onMouseOverSlice)
       .on("mouseout", onMouseOutSlice)
-
+      .on("click", onClickSlice)
   // Draw connector lines from each slice toward an outer arc.
   svg.append("g")
     .attr("fill", "none")
@@ -79,7 +80,7 @@ export default function pieChart(data: Array<SliceDatum>) {
     .data(arcs)
     .join("polyline")
       .attr("class", "flavour-connector")
-      .attr("id", d => `flavour-connector-${flavourKey(d.data.name)}`)
+      .attr("id", d => `flavour-connector-${d.data.key}`)
       .attr("points", d => {
         const p0 = arc.centroid(d)
         const p1 = outerArc.centroid(d)
@@ -89,16 +90,16 @@ export default function pieChart(data: Array<SliceDatum>) {
       })
       .on("mouseover", onMouseOverSlice)
       .on("mouseout", onMouseOutSlice)
+      .on("click", onClickSlice)
 
   // Add flavour labels at the end of each connector line.
   svg.append("g")
-    .attr("fill", "#1f1f1f")
     .attr("font-size", labelFontSize)
     .selectAll("text")
     .data(arcs)
     .join("text")
       .attr("class", "flavour-label")
-      .attr("id", d => `flavour-label-${flavourKey(d.data.name)}`)
+      .attr("id", d => `flavour-label-${d.data.key}`)
       .attr("x", d => connectorEndPoint(d)[0])
       .attr("y", d => connectorEndPoint(d)[1])
       .attr("dy", "0.35em")
@@ -107,20 +108,22 @@ export default function pieChart(data: Array<SliceDatum>) {
       .text(d => d.data.name)
       .on("mouseover", onMouseOverSlice)
       .on("mouseout", onMouseOutSlice)
+      .on("click", onClickSlice)
 
   return svg.node()
 }
 
-function flavourKey(name: string){
-  return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
-}
-
 function onMouseOverSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
-  d3.select(`#flavour-connector-${flavourKey(d.data.name)}`).attr("stroke-width", strokeWidthHover)
-  d3.select(`#flavour-label-${flavourKey(d.data.name)}`).attr("text-decoration", "underline")
+  d3.select(`#flavour-connector-${d.data.key}`).attr("stroke-width", strokeWidthHover)
+  d3.select(`#flavour-label-${d.data.key}`).attr("text-decoration", "underline")
 }
 
 function onMouseOutSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
-  d3.select(`#flavour-connector-${flavourKey(d.data.name)}`).attr("stroke-width", strokeWidth)
-  d3.select(`#flavour-label-${flavourKey(d.data.name)}`).attr("text-decoration", "none")
+  d3.select(`#flavour-connector-${d.data.key}`).attr("stroke-width", strokeWidth)
+  d3.select(`#flavour-label-${d.data.key}`).attr("text-decoration", "none")
+}
+
+function onClickSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
+  const emittedEvent = new CustomEvent("flavourSelected", { detail: d.data.key })
+  document.dispatchEvent(emittedEvent)
 }

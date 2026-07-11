@@ -1,8 +1,10 @@
 {
   "flavourFamilies": [
     {
+      "key": "roasted",
       "name": "Roasted",
       "colour": "#4b4f52",
+      "description": "Warm, woody, deep and nutty flavours that you might find after cooking something wrapped in foil over a fire or long roasting it in the oven.",
       "ingredients": [
         "Chocolate",
         "Coffee",
@@ -10,8 +12,10 @@
       ]
     },
     {
+      "key": "meaty",
       "name": "Meaty",
       "colour": "#a6728f",
+      "description": "Most of the characterisation of meat is in the texture, a slick fibrousness, juicy, tender and/or gelatinous from fats. The flavour is often described as umami, savoury and rich with some maillard notes from browning.",
       "ingredients": [
         "Chicken",
         "Pork",
@@ -22,8 +26,10 @@
       ]
     },
     {
+      "key": "cheesy",
       "name": "Cheesy",
       "colour": "#f2eb5f",
+      "description": "Can vary depending on how it's made, from sharp and nutty to creamy and mild or even pungent and slightly bitter. Can be used to add saltiness or a roundness to a dish.",
       "ingredients": [
         "Goat Cheese",
         "Washed-Rind Cheese",
@@ -32,8 +38,10 @@
       ]
     },
     {
+      "key": "earthy",
       "name": "Earthy",
       "colour": "#776860",
+      "description": "Deep, complex flavours from foods grown in the soil or from spices made of bark and seed. Not normally a sharp flavour, a little bit umami, a little bit fragrant with a top note reminiscent of long day in the park or forest.",
       "ingredients": [
         "Mushroom",
         "Aubergine",
@@ -44,8 +52,10 @@
       ]
     },
     {
+      "key": "mustardy",
       "name": "Mustardy",
       "colour": "#dac900",
+      "description": "A sharp flavour that carries slight ammoniacal kick, usually with some heat or pepperiness. Can be used to add a kick to a dish or to cut through richness.",
       "ingredients": [
         "Watercress",
         "Capers",
@@ -54,8 +64,10 @@
       ]
     },
     {
+      "key": "sulphurous",
       "name": "Sulphurous",
       "colour": "#f9de00",
+      "description": "A raw, slightly bitter essence with a sharp aroma. Kind of between earthy and mustardy. Cuts through richness.",
       "ingredients": [
         "Cabbage",
         "Onion",
@@ -67,8 +79,10 @@
       ]
     },
     {
+      "key": "marine",
       "name": "Marine",
       "colour": "#01b8ad",
+      "description": "From the light, lingering taste of the breeze of the sea, to a stronger more complex pond aroma. This is the lighter more aromatic parts of a fishy flavour that is normally appreciated with not too many other elements overpowering it.",
       "ingredients": [
         "White Fish",
         "Shellfish",
@@ -76,8 +90,10 @@
       ]
     },
     {
+      "key": "brine-and-salt",
       "name": "Brine & Salt",
       "colour": "#80e1ca",
+      "description": "Normally very umami and deeply salty. Normally a very strong scent and flavour that clings to everything. Associated with preserved or fermented foods.",
       "ingredients": [
         "Anchovy",
         "Smoked Fish",
@@ -87,8 +103,10 @@
       ]
     },
     {
+      "key": "green-and-grassy",
       "name": "Green & Grassy",
       "colour": "#62cb3c",
+      "description": "Earthy but with more of a herbal character. In the extremes they can have a refreshing tannic quality or a floral soapiness. Normally reminiscent of springtime, freshly cut grass and petrichor",
       "ingredients": [
         "Pea",
         "Cucumber",
@@ -99,8 +117,10 @@
       ]
     },
     {
+      "key": "spicy",
       "name": "Spicy",
       "colour": "#d3845f",
+      "description": "Acidic and sharp, painful and/or numbing mouthfeel. Heat. Carries well in fat and oil, sometimes with an astringent woodiness.",
       "ingredients": [
         "Chilli",
         "Ginger",
@@ -111,8 +131,10 @@
       ]
     },
     {
+      "key": "woodland",
       "name": "Woodland",
       "colour": "#5c9b47",
+      "description": "Think earthy but sweet, piney and seasoned character. Autumn flavours that had a smooth warmth and slight sweetness.",
       "ingredients": [
         "Chestnut",
         "Walnut",
@@ -121,8 +143,10 @@
       ]
     },
     {
+      "key": "fresh-fruity",
       "name": "Fresh Fruity",
       "colour": "#eb83ae",
+      "description": "Light, juicy, sweet, refreshing. Can always be approximated to the flavour of a pear drop.",
       "ingredients": [
         "Apple",
         "Pear",
@@ -133,8 +157,10 @@
       ]
     },
     {
+      "key": "creamy-fruity",
       "name": "Creamy Fruity",
       "colour": "#f2cdde",
+      "description": "Roundly sweet, smooth and creamy. Has a range between mellow and caramely or slightly tart and sour.",
       "ingredients": [
         "Banana",
         "Coconut",
@@ -142,8 +168,10 @@
       ]
     },
     {
+      "key": "citrussy",
       "name": "Citrussy",
       "colour": "#eaea00",
+      "description": "Sharp, acidic/sour, zingy, refreshing and bright flavours. Always brings an excitement and aliveness to the mouth.",
       "ingredients": [
         "Orange",
         "Lemon",
@@ -154,8 +182,10 @@
       ]
     },
     {
+      "key": "bramble-and-hedge",
       "name": "Bramble & Hedge",
       "colour": "#7e5f75",
+      "description": "Tart, sweet and juicy with slightly bitter or tannic undertones. Sometimes full floral and aromatic.",
       "ingredients": [
         "Blackberry",
         "Raspberry",
@@ -165,8 +195,10 @@
       ]
     },
     {
+      "key": "floral-fruity",
       "name": "Floral Fruity",
       "colour": "#b45885",
+      "description": "Slap bang in the middle of Fresh Fruity and Bramble & Hedge. Sweet, fragrant and juicy. The most perfumed of the flavours.",
       "ingredients": [
         "Strawberry",
         "Cherry",
