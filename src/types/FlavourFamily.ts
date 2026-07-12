@@ -1,6 +1,7 @@
-import type { Ingredient } from './Ingredient'
-
 export interface FlavourFamily {
+  key: string
   name: string
-  ingredients: Array<Ingredient>
+  colour: string
+  description: string
+  ingredients: Array<string>
 }

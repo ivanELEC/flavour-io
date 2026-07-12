@@ -14,7 +14,7 @@ import type { FlavourFamily } from '../types/FlavourFamily'
 
 <template>
   <div :id="`flavour-list-${tag}-container`" class="flavour-list">
-    <h4 :id="`flavour-list-${tag}-heading`">{{ props.flavourFamily.name }}</h4>
+    <h5 :id="`flavour-list-${tag}-subheading`">Think:</h5>
     <ul :id="`flavour-list-${tag}-items`">
       <li v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">{{ ingredient }}</li>
     </ul>
@@ -22,9 +22,4 @@ import type { FlavourFamily } from '../types/FlavourFamily'
 </template>
 
 <style scoped>
-  .flavour-list {
-    h4{
-      text-decoration: underline;
-    }
-  }
 </style>
