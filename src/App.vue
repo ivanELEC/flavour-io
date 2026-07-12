@@ -82,6 +82,7 @@
   .list-move {
     transition: transform 0.5s ease;
   }
+  /* ensures the text width doesn't change as fading out from absolute positioning  */
   .list-wrapper {
     position: relative;
     width: 100%;
