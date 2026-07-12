@@ -15,3 +15,60 @@
 .flavour-slice:hover {
   fill-opacity: 0.7;
 }
+
+ /* toggle */
+.toggle {
+  display: inline-flex;
+  align-items: center; /* vertical centering of text vs slider */
+  gap: 0.5rem;
+}
+
+.toggle-label {
+  line-height: 1; /* optional: removes baseline wobble */
+}
+
+/* sliders */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--base-deep-red);
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: var(--base-black);
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: var(--base-white);
+}
+
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+

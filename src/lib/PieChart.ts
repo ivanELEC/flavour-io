@@ -13,30 +13,28 @@ type SliceDatum = {
 //global variables
 const strokeWidth = 2
 const strokeWidthHover = 4
+const width = 800
+const height = Math.min(width, 800)
+const radius = Math.min(width, height) / 2 - 1
+const viewPaddingX = 250
+const viewPaddingY = 200
+const connectorLineLength = 50
+const labelFontSize = Math.max(11, radius * 0.06)
+
+// Create the pie layout and arc generator.
+const pie = d3.pie<SliceDatum>()
+    .sort(null)
+    .value(d => d.value)
+
+const arc = d3.arc<d3.PieArcDatum<SliceDatum>>()
+    .innerRadius(0)
+    .outerRadius(radius)
 
 export default function pieChart(data: Array<SliceDatum>) {
-  // Specify the chart’s dimensions.
-  const width = 800
-  const height = Math.min(width, 800)
-  const radius = Math.min(width, height) / 2 - 1
-  const viewPaddingX = 100
-  const viewPaddingY = 200
-  const connectorLineLength = 30
-  const labelFontSize = Math.max(11, radius * 0.06)
-
-  // Create the pie layout and arc generator.
-  const pie = d3.pie<SliceDatum>()
-      .sort(null)
-      .value(d => d.value)
-
-  const arc = d3.arc<d3.PieArcDatum<SliceDatum>>()
-      .innerRadius(0)
-      .outerRadius(radius)
-
   // Fixed-radius ring used only to compute connector points outside the pie.
   const outerArc = d3.arc<d3.PieArcDatum<SliceDatum>>()
-      .innerRadius(radius + 24)
-      .outerRadius(radius + 24)
+      .innerRadius(radius + connectorLineLength)
+      .outerRadius(radius + connectorLineLength)
 
   const connectorEndPoint = (d: d3.PieArcDatum<SliceDatum>): [number, number] => {
     const midAngle = (d.startAngle + d.endAngle) / 2
@@ -74,7 +72,7 @@ export default function pieChart(data: Array<SliceDatum>) {
   // Draw connector lines from each slice toward an outer arc.
   svg.append("g")
     .attr("fill", "none")
-    .attr("stroke", "#444")
+    .attr("stroke", "var(--color-text)")
     .attr("stroke-width", 2)
     .selectAll("polyline")
     .data(arcs)
@@ -98,6 +96,7 @@ export default function pieChart(data: Array<SliceDatum>) {
     .selectAll("text")
     .data(arcs)
     .join("text")
+      .attr("fill", "var(--color-text)")
       .attr("class", "flavour-label")
       .attr("id", d => `flavour-label-${d.data.key}`)
       .attr("x", d => connectorEndPoint(d)[0])
@@ -124,6 +123,30 @@ function onMouseOutSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
 }
 
 function onClickSlice(event: MouseEvent, d: d3.PieArcDatum<SliceDatum>) {
+  pullSliceOut(d, radius)
+  // Emit a custom event with the selected flavour key as the detail.
   const emittedEvent = new CustomEvent("flavourSelected", { detail: d.data.key })
   document.dispatchEvent(emittedEvent)
+}
+
+function pullSliceOut(d: d3.PieArcDatum<SliceDatum>, radius: number){
+  const slice = d3.select<SVGPathElement, d3.PieArcDatum<SliceDatum>>(
+    `#flavour-slice-${d.data.key}`,
+  )
+  const baseRadius = radius
+  const expandedRadius = radius * 1.1
+  const wasExpanded = slice.classed("is-expanded")
+  const from = wasExpanded ? expandedRadius : baseRadius
+  const to = wasExpanded ? baseRadius : expandedRadius
+  slice
+    .classed("is-expanded", !wasExpanded)
+    .transition()
+    .duration(250)
+    .attrTween("d", (datum) => {
+      const r = d3.interpolateNumber(from, to)
+      return (t) =>
+        d3.arc<d3.PieArcDatum<SliceDatum>>()
+          .innerRadius(0)
+          .outerRadius(r(t))(datum) ?? ""
+    })
 }
