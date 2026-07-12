@@ -6,9 +6,9 @@
       "colour": "#4b4f52",
       "description": "Warm, woody, deep and nutty flavours that you might find after cooking something wrapped in foil over a fire or long roasting it in the oven.",
       "ingredients": [
-        "Chocolate",
-        "Coffee",
-        "Peanut"
+        {"key": "chocolate", "name": "Chocolate", "flavourKey": "roasted"},
+        {"key": "coffee", "name": "Coffee", "flavourKey": "roasted"},
+        {"key": "peanut", "name": "Peanut", "flavourKey": "roasted"}
       ]
     },
     {
@@ -17,12 +17,12 @@
       "colour": "#a6728f",
       "description": "Most of the characterisation of meat is in the texture, a slick fibrousness, juicy, tender and/or gelatinous from fats. The flavour is often described as umami, savoury and rich with some maillard notes from browning.",
       "ingredients": [
-        "Chicken",
-        "Pork",
-        "Black Pudding",
-        "Liver",
-        "Beef",
-        "Lamb"
+        {"key": "chicken", "name": "Chicken", "flavourKey": "meaty"},
+        {"key": "pork", "name": "Pork", "flavourKey": "meaty"},
+        {"key": "black-pudding", "name": "Black Pudding", "flavourKey": "meaty"},
+        {"key": "liver", "name": "Liver", "flavourKey": "meaty"},
+        {"key": "beef", "name": "Beef", "flavourKey": "meaty"},
+        {"key": "lamb", "name": "Lamb", "flavourKey": "meaty"}
       ]
     },
     {
@@ -31,10 +31,10 @@
       "colour": "#f2eb5f",
       "description": "Can vary depending on how it's made, from sharp and nutty to creamy and mild or even pungent and slightly bitter. Can be used to add saltiness or a roundness to a dish.",
       "ingredients": [
-        "Goat Cheese",
-        "Washed-Rind Cheese",
-        "Blue Cheese",
-        "Hard Cheese"
+        {"key": "goat-cheese", "name": "Goat Cheese", "flavourKey": "cheesy"},
+        {"key": "washed-rind-cheese", "name": "Washed-Rind Cheese", "flavourKey": "cheesy"},
+        {"key": "blue-cheese", "name": "Blue Cheese", "flavourKey": "cheesy"},
+        {"key": "hard-cheese", "name": "Hard Cheese", "flavourKey": "cheesy"}
       ]
     },
     {
@@ -43,12 +43,12 @@
       "colour": "#776860",
       "description": "Deep, complex flavours from foods grown in the soil or from spices made of bark and seed. Not normally a sharp flavour, a little bit umami, a little bit fragrant with a top note reminiscent of long day in the park or forest.",
       "ingredients": [
-        "Mushroom",
-        "Aubergine",
-        "Cumin",
-        "Beetroot",
-        "Potato",
-        "Celery"
+        {"key": "mushroom", "name": "Mushroom", "flavourKey": "earthy"},
+        {"key": "aubergine", "name": "Aubergine", "flavourKey": "earthy"},
+        {"key": "cumin", "name": "Cumin", "flavourKey": "earthy"},
+        {"key": "beetroot", "name": "Beetroot", "flavourKey": "earthy"},
+        {"key": "potato", "name": "Potato", "flavourKey": "earthy"},
+        {"key": "celery", "name": "Celery", "flavourKey": "earthy"}
       ]
     },
     {
@@ -57,10 +57,10 @@
       "colour": "#dac900",
       "description": "A sharp flavour that carries slight ammoniacal kick, usually with some heat or pepperiness. Can be used to add a kick to a dish or to cut through richness.",
       "ingredients": [
-        "Watercress",
-        "Capers",
-        "Horseradish",
-        "Mustard"
+        {"key": "watercress", "name": "Watercress", "flavourKey": "mustardy"},
+        {"key": "capers", "name": "Capers", "flavourKey": "mustardy"},
+        {"key": "horseradish", "name": "Horseradish", "flavourKey": "mustardy"},
+        {"key": "mustard", "name": "Mustard", "flavourKey": "mustardy"}
       ]
     },
     {
@@ -69,13 +69,13 @@
       "colour": "#f9de00",
       "description": "A raw, slightly bitter essence with a sharp aroma. Kind of between earthy and mustardy. Cuts through richness.",
       "ingredients": [
-        "Cabbage",
-        "Onion",
-        "Garlic",
-        "Cauliflower",
-        "Broccoli",
-        "Asparagus",
-        "Egg"
+        {"key": "cabbage", "name": "Cabbage", "flavourKey": "sulphurous"},
+        {"key": "onion", "name": "Onion", "flavourKey": "sulphurous"},
+        {"key": "garlic", "name": "Garlic", "flavourKey": "sulphurous"},
+        {"key": "cauliflower", "name": "Cauliflower", "flavourKey": "sulphurous"},
+        {"key": "broccoli", "name": "Broccoli", "flavourKey": "sulphurous"},
+        {"key": "asparagus", "name": "Asparagus", "flavourKey": "sulphurous"},
+        {"key": "egg", "name": "Egg", "flavourKey": "sulphurous"}
       ]
     },
     {
@@ -84,9 +84,9 @@
       "colour": "#01b8ad",
       "description": "From the light, lingering taste of the breeze of the sea, to a stronger more complex pond aroma. This is the lighter more aromatic parts of a fishy flavour that is normally appreciated with not too many other elements overpowering it.",
       "ingredients": [
-        "White Fish",
-        "Shellfish",
-        "Oily Fish"
+        {"key": "white-fish", "name": "White Fish", "flavourKey": "marine"},
+        {"key": "shellfish", "name": "Shellfish", "flavourKey": "marine"},
+        {"key": "oily-fish", "name": "Oily Fish", "flavourKey": "marine"}
       ]
     },
     {
@@ -95,11 +95,11 @@
       "colour": "#80e1ca",
       "description": "Normally very umami and deeply salty. Normally a very strong scent and flavour that clings to everything. Associated with preserved or fermented foods.",
       "ingredients": [
-        "Anchovy",
-        "Smoked Fish",
-        "Bacon",
-        "Prosciutto",
-        "Olive"
+        {"key": "anchovy", "name": "Anchovy", "flavourKey": "brine-and-salt"},
+        {"key": "smoked-fish", "name": "Smoked Fish", "flavourKey": "brine-and-salt"},
+        {"key": "bacon", "name": "Bacon", "flavourKey": "brine-and-salt"},
+        {"key": "prosciutto", "name": "Prosciutto", "flavourKey": "brine-and-salt"},
+        {"key": "olive", "name": "Olive", "flavourKey": "brine-and-salt"}
       ]
     },
     {
@@ -108,12 +108,12 @@
       "colour": "#62cb3c",
       "description": "Earthy but with more of a herbal character. In the extremes they can have a refreshing tannic quality or a floral soapiness. Normally reminiscent of springtime, freshly cut grass and petrichor",
       "ingredients": [
-        "Pea",
-        "Cucumber",
-        "Dill",
-        "Parsley",
-        "Coriander",
-        "Avocado"
+        {"key": "pea", "name": "Pea", "flavourKey": "green-and-grassy"},
+        {"key": "cucumber", "name": "Cucumber", "flavourKey": "green-and-grassy"},
+        {"key": "dill", "name": "Dill", "flavourKey": "green-and-grassy"},
+        {"key": "parsley", "name": "Parsley", "flavourKey": "green-and-grassy"},
+        {"key": "coriander", "name": "Coriander", "flavourKey": "green-and-grassy"},
+        {"key": "avocado", "name": "Avocado", "flavourKey": "green-and-grassy"}
       ]
     },
     {
@@ -122,12 +122,12 @@
       "colour": "#d3845f",
       "description": "Acidic and sharp, painful and/or numbing mouthfeel. Heat. Carries well in fat and oil, sometimes with an astringent woodiness.",
       "ingredients": [
-        "Chilli",
-        "Ginger",
-        "Black Pepper",
-        "Cinnamon",
-        "Clove",
-        "Nutmeg"
+        {"key": "chilli", "name": "Chilli", "flavourKey": "spicy"},
+        {"key": "ginger", "name": "Ginger", "flavourKey": "spicy"},
+        {"key": "black-pepper", "name": "Black Pepper", "flavourKey": "spicy"},
+        {"key": "cinnamon", "name": "Cinnamon", "flavourKey": "spicy"},
+        {"key": "clove", "name": "Clove", "flavourKey": "spicy"},
+        {"key": "nutmeg", "name": "Nutmeg", "flavourKey": "spicy"}
       ]
     },
     {
@@ -136,10 +136,10 @@
       "colour": "#5c9b47",
       "description": "Think earthy but sweet, piney and seasoned character. Autumn flavours that had a smooth warmth and slight sweetness.",
       "ingredients": [
-        "Chestnut",
-        "Walnut",
-        "Hazelnut",
-        "Almond"
+        {"key": "chestnut", "name": "Chestnut", "flavourKey": "woodland"},
+        {"key": "walnut", "name": "Walnut", "flavourKey": "woodland"},
+        {"key": "hazelnut", "name": "Hazelnut", "flavourKey": "woodland"},
+        {"key": "almond", "name": "Almond", "flavourKey": "woodland"}
       ]
     },
     {
@@ -148,12 +148,12 @@
       "colour": "#eb83ae",
       "description": "Light, juicy, sweet, refreshing. Can always be approximated to the flavour of a pear drop.",
       "ingredients": [
-        "Apple",
-        "Pear",
-        "Quince",
-        "Melon",
-        "Watermelon",
-        "Grape"
+        {"key": "apple", "name": "Apple", "flavourKey": "fresh-fruity"},
+        {"key": "pear", "name": "Pear", "flavourKey": "fresh-fruity"},
+        {"key": "quince", "name": "Quince", "flavourKey": "fresh-fruity"},
+        {"key": "melon", "name": "Melon", "flavourKey": "fresh-fruity"},
+        {"key": "watermelon", "name": "Watermelon", "flavourKey": "fresh-fruity"},
+        {"key": "grape", "name": "Grape", "flavourKey": "fresh-fruity"}
       ]
     },
     {
@@ -162,9 +162,9 @@
       "colour": "#f2cdde",
       "description": "Roundly sweet, smooth and creamy. Has a range between mellow and caramely or slightly tart and sour.",
       "ingredients": [
-        "Banana",
-        "Coconut",
-        "Mango"
+        {"key": "banana", "name": "Banana", "flavourKey": "creamy-fruity"},
+        {"key": "coconut", "name": "Coconut", "flavourKey": "creamy-fruity"},
+        {"key": "mango", "name": "Mango", "flavourKey": "creamy-fruity"}
       ]
     },
     {
@@ -173,12 +173,12 @@
       "colour": "#eaea00",
       "description": "Sharp, acidic/sour, zingy, refreshing and bright flavours. Always brings an excitement and aliveness to the mouth.",
       "ingredients": [
-        "Orange",
-        "Lemon",
-        "Lime",
-        "Grapefruit",
-        "Rhubarb",
-        "Lemongrass"
+        {"key": "orange", "name": "Orange", "flavourKey": "citrussy"},
+        {"key": "lemon", "name": "Lemon", "flavourKey": "citrussy"},
+        {"key": "lime", "name": "Lime", "flavourKey": "citrussy"},
+        {"key": "grapefruit", "name": "Grapefruit", "flavourKey": "citrussy"},
+        {"key": "rhubarb", "name": "Rhubarb", "flavourKey": "citrussy"},
+        {"key": "lemongrass", "name": "Lemongrass", "flavourKey": "citrussy"}
       ]
     },
     {
@@ -187,11 +187,11 @@
       "colour": "#7e5f75",
       "description": "Tart, sweet and juicy with slightly bitter or tannic undertones. Sometimes full floral and aromatic.",
       "ingredients": [
-        "Blackberry",
-        "Raspberry",
-        "Blackcurrant",
-        "Rosemary",
-        "Juniper"
+        {"key": "blackberry", "name": "Blackberry", "flavourKey": "bramble-and-hedge"},
+        {"key": "raspberry", "name": "Raspberry", "flavourKey": "bramble-and-hedge"},
+        {"key": "blackcurrant", "name": "Blackcurrant", "flavourKey": "bramble-and-hedge"},
+        {"key": "rosemary", "name": "Rosemary", "flavourKey": "bramble-and-hedge"},
+        {"key": "juniper", "name": "Juniper", "flavourKey": "bramble-and-hedge"}
       ]
     },
     {
@@ -200,12 +200,12 @@
       "colour": "#b45885",
       "description": "Slap bang in the middle of Fresh Fruity and Bramble & Hedge. Sweet, fragrant and juicy. The most perfumed of the flavours.",
       "ingredients": [
-        "Strawberry",
-        "Cherry",
-        "Apricot",
-        "Peach",
-        "Rose",
-        "Violet"
+        {"key": "strawberry", "name": "Strawberry", "flavourKey": "floral-fruity"},
+        {"key": "cherry", "name": "Cherry", "flavourKey": "floral-fruity"},
+        {"key": "apricot", "name": "Apricot", "flavourKey": "floral-fruity"},
+        {"key": "peach", "name": "Peach", "flavourKey": "floral-fruity"},
+        {"key": "rose", "name": "Rose", "flavourKey": "floral-fruity"},
+        {"key": "violet", "name": "Violet", "flavourKey": "floral-fruity"}
       ]
     }
   ]

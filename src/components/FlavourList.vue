@@ -16,7 +16,7 @@ import type { FlavourFamily } from '../types/FlavourFamily'
   <div :id="`flavour-list-${tag}-container`" class="flavour-list">
     <h5 :id="`flavour-list-${tag}-subheading`">Think:</h5>
     <ul :id="`flavour-list-${tag}-items`">
-      <li v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">{{ ingredient }}</li>
+      <li v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">{{ ingredient.name }}</li>
     </ul>
   </div>
 </template>
