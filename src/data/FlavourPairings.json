@@ -18,12 +18,12 @@
     ]
   },
   {
-    "key": "chocolate-black-currant",
-    "name": "Chocolate & Black Currant",
-    "description": "Dark and heavy as Finnish Goth poetry, but not quite as popular. A few British brand names (Matchmakers, Jaffa Cakes) have given the pair a whirl, announcing them with a fanfare before ushering them silently out of the back door. The combination is more likely to work with the soothing influence of dairy—say, in a black-currant mousse, parfait or fool with a chocolate sauce, or a chocolate gâteau with a fresh cream and black-currant filling.",
+    "key": "chocolate-blackcurrant",
+    "name": "Chocolate & Blackcurrant",
+    "description": "Dark and heavy as Finnish Goth poetry, but not quite as popular. A few British brand names (Matchmakers, Jaffa Cakes) have given the pair a whirl, announcing them with a fanfare before ushering them silently out of the back door. The combination is more likely to work with the soothing influence of dairy—say, in a blackcurrant mousse, parfait or fool with a chocolate sauce, or a chocolate gâteau with a fresh cream and blackcurrant filling.",
     "ingredients": [
       "chocolate",
-      "black-currant"
+      "blackcurrant"
     ]
   },
   {
@@ -180,12 +180,12 @@
     ]
   },
   {
-    "key": "coffee-black-currant",
-    "name": "Coffee & Black Currant",
+    "key": "coffee-blackcurrant",
+    "name": "Coffee & Blackcurrant",
     "description": "A mysteriously good pairing that often crops up in wine tasting notes. Once vinified, the rare Lagrein black grape, native to the Italian Alps, captures both flavors. I encountered them just over the border in Haute-Savoie in a heavenly vacherin glace: layers of meringue, black currant sorbet, whipped cream and coffee ice cream with a sprinkling of toasted almonds. It’s in the running for the most delicious sweet thing I have ever put in my mouth. The coffee flavor had the fresh fragrance of just-ground beans and the black currant that hint of muskiness that processed fruit can’t help but lose by oversweetening. Worth trying in a variant of pavlova (coffee-flavored meringue with cream and a just-sweet- enough black currant compote), or even black currant jam in a coffee gâteau.",
     "ingredients": [
       "coffee",
-      "black-currant"
+      "blackcurrant"
     ]
   },
   {
@@ -1764,12 +1764,12 @@
     ]
   },
   {
-    "key": "soft-cheese-black-currant",
-    "name": "Soft Cheese & Black Currant",
+    "key": "soft-cheese-blackcurrant",
+    "name": "Soft Cheese & Blackcurrant",
     "description": "Sharp, bitter black currants offset the cloying creaminess of cheesecake. If you don’t have time to make your own, or don’t want a huge one lurking in the fridge, spread a digestive biscuit with cream cheese and top it with black currant jam: cheatscake. Don’t be too measly with the cream cheese—you need to feel your teeth sink into it.",
     "ingredients": [
       "soft-cheese",
-      "black-currant"
+      "blackcurrant"
     ]
   },
   {
@@ -7256,7 +7256,7 @@
   {
     "key": "grape-peanut",
     "name": "Grape & Peanut",
-    "description": "Grape is the jelly of choice for a classic American peanut butter and jelly sandwich (see also Black Currant & Peanut, *). Grape jelly is made with Concord grapes, a flavor experienced in the UK only in the form of imported juice, or occasionally in “grape-flavored” sweets that, until you try the fruit itself, invite you to ponder the nature of subjectivity (“Grape? Are you kidding?”). I finally sampled a Concord grape from a stall in New York’s Union Square Market. Crikey, I thought. It tasted simultaneously cheap and very expensive, like a penny candy heavily laced with jasmine. Back home, I get my Concord fix from Welch’s grape juice, which makes a lovely perfumed sorbet. Mix 2 cups unsweetened juice with 1 cup sugar syrup, chill, then freeze in the usual way. Serve with a scoop each of peanut-butter and brown-bread ice cream for a peanut butter and jelly sandwich sundae.",
+    "description": "Grape is the jelly of choice for a classic American peanut butter and jelly sandwich (see also Blackcurrant & Peanut, *). Grape jelly is made with Concord grapes, a flavor experienced in the UK only in the form of imported juice, or occasionally in “grape-flavored” sweets that, until you try the fruit itself, invite you to ponder the nature of subjectivity (“Grape? Are you kidding?”). I finally sampled a Concord grape from a stall in New York’s Union Square Market. Crikey, I thought. It tasted simultaneously cheap and very expensive, like a penny candy heavily laced with jasmine. Back home, I get my Concord fix from Welch’s grape juice, which makes a lovely perfumed sorbet. Mix 2 cups unsweetened juice with 1 cup sugar syrup, chill, then freeze in the usual way. Serve with a scoop each of peanut-butter and brown-bread ice cream for a peanut butter and jelly sandwich sundae.",
     "ingredients": [
       "grape",
       "peanut"
@@ -8291,7 +8291,7 @@
   {
     "key": "peach-strawberry",
     "name": "Peach & Strawberry",
-    "description": "Which is cream’s best friend, peach or strawberry? Both contain dairy flavors that give them a natural affinity for cream. Either of them stirred into whipped cream will make a simple and delicious dessert. Peach and strawberry make a lovely layered vacherin—see Coffee & Black Currant, *, using fresh fruit in place of the ices.",
+    "description": "Which is cream’s best friend, peach or strawberry? Both contain dairy flavors that give them a natural affinity for cream. Either of them stirred into whipped cream will make a simple and delicious dessert. Peach and strawberry make a lovely layered vacherin—see Coffee & Blackcurrant, *, using fresh fruit in place of the ices.",
     "ingredients": [
       "peach",
       "strawberry"
@@ -9272,7 +9272,7 @@
   {
     "key": "berry-bush",
     "name": "BERRY & BUSH",
-    "description": "Rosemary Sage Juniper Thyme Mint Black Currant Blackberry Rosemary Rosemary has a eucalyptus character akin to sage, although it contains more pine and floral notes and is sweeter. There are many varieties of rosemary. Among those particularly commended for their flavor are Tuscan Blue, which has a gentle, lemon-pine aroma, Spice Island, which has hints of clove and nutmeg, and Sissinghurst Blue, which has a pronounced smoky character that begs to be thrown on the barbecue. Rosemary tastes fine when it’s dried carefully, but it does take on the typically hay-like flavor of dried herbs, and noticeably loses the complexity of fresh. It is a classic partner for lamb and goat cheese, but also makes some excellent matches in sweet dishes with chocolate, oranges and lemons.",
+    "description": "Rosemary Sage Juniper Thyme Mint Blackcurrant Blackberry Rosemary Rosemary has a eucalyptus character akin to sage, although it contains more pine and floral notes and is sweeter. There are many varieties of rosemary. Among those particularly commended for their flavor are Tuscan Blue, which has a gentle, lemon-pine aroma, Spice Island, which has hints of clove and nutmeg, and Sissinghurst Blue, which has a pronounced smoky character that begs to be thrown on the barbecue. Rosemary tastes fine when it’s dried carefully, but it does take on the typically hay-like flavor of dried herbs, and noticeably loses the complexity of fresh. It is a classic partner for lamb and goat cheese, but also makes some excellent matches in sweet dishes with chocolate, oranges and lemons.",
     "ingredients": [
       "berry",
       "bush"
@@ -9621,12 +9621,12 @@
     ]
   },
   {
-    "key": "mint-black-currant",
-    "name": "Mint & Black Currant",
+    "key": "mint-blackcurrant",
+    "name": "Mint & Blackcurrant",
     "description": "Deep, dark and herbal, this combination has a whiff of one of those cough medicines you actually quite like. Combine them for a black currant and mint turnover. Place a heaped tablespoon of black currant jam and some torn mint leaves on a 4-in square of puff pastry. Moisten the edges with milk, fold the pastry in half on the diagonal and press the edges together to seal. Make a couple of small slits in the top with a knife, then brush with milk and sprinkle with sugar if you fancy that. Bake at 425°F for 12–15 minutes. Don’t be tempted to add more jam; it will only escape from the pastry and burn.",
     "ingredients": [
       "mint",
-      "black-currant"
+      "blackcurrant"
     ]
   },
   {
@@ -9713,54 +9713,54 @@
   {
     "key": "mint-watermelon",
     "name": "Mint & Watermelon",
-    "description": "For a gorgeous variation on the mojito, make a mint syrup by dissolving 1 cup sugar in 1 cup water over a low heat. Add roughly 20 torn mint leaves (you need to tear them to release their oil) and leave to steep until the syrup has a pleasing mintiness, then strain and chill. Liquefy some watermelon flesh, strain it and pour into a highball glass with a few tablespoons of the syrup, a slug of white rum and some ice. Black Currant An evocative combination of fruity, herbal and musky flavors, with a sour taste. Black currants have a distinct hedgerow aroma—the gorgeous, heady fragrance of country lanes on late-summer evenings. To make them properly palatable, sugar or honey must be added in increments in order to reach the optimal sweet spot. Like all dark berries, black currant loves apple, but to see what an exciting flavor it can be, it has to be tried with other bold flavors, such as juniper, peanut and coffee.",
+    "description": "For a gorgeous variation on the mojito, make a mint syrup by dissolving 1 cup sugar in 1 cup water over a low heat. Add roughly 20 torn mint leaves (you need to tear them to release their oil) and leave to steep until the syrup has a pleasing mintiness, then strain and chill. Liquefy some watermelon flesh, strain it and pour into a highball glass with a few tablespoons of the syrup, a slug of white rum and some ice. Blackcurrant An evocative combination of fruity, herbal and musky flavors, with a sour taste. Black currants have a distinct hedgerow aroma—the gorgeous, heady fragrance of country lanes on late-summer evenings. To make them properly palatable, sugar or honey must be added in increments in order to reach the optimal sweet spot. Like all dark berries, black currant loves apple, but to see what an exciting flavor it can be, it has to be tried with other bold flavors, such as juniper, peanut and coffee.",
     "ingredients": [
       "mint",
       "watermelon"
     ]
   },
   {
-    "key": "black-currant-almond",
-    "name": "Black Currant & Almond",
+    "key": "blackcurrant-almond",
+    "name": "Blackcurrant & Almond",
     "description": "Sarah Raven gives a recipe for black currant and almond cake that’s as good for pudding as for afternoon tea. If the volume of black currants seems conservative, that’s because their flavor is so intense—it would be counterproductive to use more. The nuts are given a boost by almond extract, which gives the cake a marzipan-like flavor. Cream 1¾ sticks butter with 1 cup superfine sugar. When the mixture has gone pale, add 3 eggs, one at a time, beating in well. Fold in 2 cups ground almonds and 1 tsp almond extract. Put the mixture in a greased and lined 10-in loose-bottomed pan and scatter over ½ lb black currants. Cook for 30 minutes at 350°F until golden and firm to the touch. Sift some confectioners’ sugar over before serving with cream, crème fraîche or Greek yogurt.",
     "ingredients": [
-      "black-currant",
+      "blackcurrant",
       "almond"
     ]
   },
   {
-    "key": "black-currant-anise",
-    "name": "Black Currant & Anise",
+    "key": "blackcurrant-anise",
+    "name": "Blackcurrant & Anise",
     "description": "In the days before the alcoholic-beverage industry thought of sugaring hard booze with cordial and flogging it to teenagers, we had to do the work ourselves. We added lime to lager, orange to gin, lemonade to port and black currant to absolutely everything: lager and black, cider and black, Guinness and black, bitter and black. (We would have added it to white wine, as we’d heard the French did, in kir, and to red in the less famous communard, or cardinale—which is not so offputting an idea when you think of the black currant notes in Cabernet Sauvignon and Pinot Noir. But wine wasn’t sold much in pubs back then.) If you wanted black currant in something daintier than beer, you’d order a Pernod and black, which tasted like those black currant sweets you sucked until the fruity coating cracked and—a little disturbingly, as in a dream of broken teeth—gave access to the soft, slightly salty licorice center. I relive this combination by pairing a tangy black currant sorbet with pastis ice cream. For the pastis ice cream, combine 1 cup heavy cream, 1 cup milk, 4 egg yolks and ¾ cup superfine sugar in a heavy-bottomed saucepan. Cook over a low heat, stirring constantly, until the custard is thicker than cream. Strain the custard immediately into a bowl and stir for a minute or so. When cool, chill in the fridge until good and cold. Add 3 tbsp Pernod or Ricard and freeze according to your usual method. For the black currant sorbet, put 1½ cups water and 1 cup superfine sugar in a pan and heat gently, stirring now and then, until the sugar has dissolved. Add 1 lb black currants and cook gently, covered, for about 5 minutes. Remove from the heat, cool and pass through a fine sieve. Chill, then freeze in the usual way.",
     "ingredients": [
-      "black-currant",
+      "blackcurrant",
       "anise"
     ]
   },
   {
-    "key": "black-currant-juniper",
-    "name": "Black Currant & Juniper",
+    "key": "blackcurrant-juniper",
+    "name": "Blackcurrant & Juniper",
     "description": "Black currant and juniper are both powerfully flavored northern European berries, typically paired to make a sauce for dark game meats. They also make a good flavored jelly to serve with dark meat and mature hard cheese. Or you can infuse gin with black currants and sugar for a potent liqueur. On a softer note, Lindt makes a milk chocolate bar filled with chocolate mousse and a black currant and juniper jelly.",
     "ingredients": [
-      "black-currant",
+      "blackcurrant",
       "juniper"
     ]
   },
   {
-    "key": "black-currant-peanut",
-    "name": "Black Currant & Peanut",
+    "key": "blackcurrant-peanut",
+    "name": "Blackcurrant & Peanut",
     "description": "I was expecting a degree of culture shock when I went to live in America, but what really caught me off-guard were the peanut butter and jelly sandwiches—not per se, but because they were made with grape and sometimes even strawberry jam. Who were they kidding, not using black currant? And who was I, a Limey, to complain? Smuckers, manufacturers of America’s market-leading Jif peanut butter, claims the PB&J dates from World War II, when GIs were supplied with both products in their rations. In the absence of actual butter, you can see how the peanut variety might have caught on. After the war, the popularity of the sandwich skyrocketed but, without wanting to turn my nose up at something almost as American as apple pie, I couldn’t see how sweet strawberry or grape could have been thought a better partner for fatty, salty peanut butter than the sharp and complex black currant. I didn’t know that black currants were, in fact, rarely eaten in the States. At the turn of the twentieth century it was discovered that the black currant plant, Ribes negrum, was a vector for a disease that affected the white pine tree, which was vital to the booming construction industry. Growing black currants became a crime under federal law, and although enforcement of the ban has since been shifted to state jurisdiction, only a few states have lifted it. So the flavor is much less familiar to the American than the European palate. Where our purple sweets are almost always black currant flavor, American purple candies are grape—specifically Concord grape, derived from a species native to North America. Although black currant and Concord grape are easily distinguishable as flavors, both share a “catty” quality in common with Sauvignon Blanc, gooseberries and green tea.",
     "ingredients": [
-      "black-currant",
+      "blackcurrant",
       "peanut"
     ]
   },
   {
-    "key": "black-currant-soft-cheese",
-    "name": "Black Currant & Soft Cheese",
-    "description": "See Soft Cheese & Black Currant, *. Blackberry Store-bought or cultivated blackberries, tall as beehive hairdos, bright as spit-and-polished toecaps, may sometimes be pleasantly sweet but they never, ever have the countervailing intensity of sharpness, mustiness and deep spice that comes of growing in the wild. There are hundreds of different strains of wild blackberry, and a berry picked in one spot may taste quite different from another a few feet away. Look for notes of rose, mint, cedar and clove beyond the generic berry flavors. Some even have a shimmer of tropical fruit. Come late August, when there should be plenty to choose from, treat the bushes like free-sample ladies, and once you’ve found a juicy, full-flavored strain, denude the bush until your ice-cream carton is full. Black, shiny fruit won’t be as sweet as those that have reached the matt blue-black of full ripeness, but then again, they’re less likely, having retained their bulbous resistance, to dissolve in your grasp like a teenager’s handshake. Although blackberries can add a fruity, spicy flavor to sweet vanilla cakes or sauces for game, they have an overriding affinity for apple—so much so they could almost be monogamous.",
+    "key": "blackcurrant-soft-cheese",
+    "name": "Blackcurrant & Soft Cheese",
+    "description": "See Soft Cheese & Blackcurrant, *. Blackberry Store-bought or cultivated blackberries, tall as beehive hairdos, bright as spit-and-polished toecaps, may sometimes be pleasantly sweet but they never, ever have the countervailing intensity of sharpness, mustiness and deep spice that comes of growing in the wild. There are hundreds of different strains of wild blackberry, and a berry picked in one spot may taste quite different from another a few feet away. Look for notes of rose, mint, cedar and clove beyond the generic berry flavors. Some even have a shimmer of tropical fruit. Come late August, when there should be plenty to choose from, treat the bushes like free-sample ladies, and once you’ve found a juicy, full-flavored strain, denude the bush until your ice-cream carton is full. Black, shiny fruit won’t be as sweet as those that have reached the matt blue-black of full ripeness, but then again, they’re less likely, having retained their bulbous resistance, to dissolve in your grasp like a teenager’s handshake. Although blackberries can add a fruity, spicy flavor to sweet vanilla cakes or sauces for game, they have an overriding affinity for apple—so much so they could almost be monogamous.",
     "ingredients": [
-      "black-currant",
+      "blackcurrant",
       "soft-cheese"
     ]
   },
