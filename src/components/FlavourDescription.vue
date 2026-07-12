@@ -14,10 +14,12 @@
 </script>
 
 <template>
-  <h4 :id="`flavour-list-${tag}-heading`" class="flavour-heading">{{ props.flavourFamily.name }}</h4>
-  <h6 :id="`flavour-list-${tag}-description`">{{ props.flavourFamily.description }}</h6>
-  <br />
-  <FlavourList :flavourFamily="props.flavourFamily"/>
+  <div :id="`flavour-description-${tag}-container`" class="flavour-description">
+    <h4 :id="`flavour-list-${tag}-heading`" class="flavour-heading">{{ props.flavourFamily.name }}</h4>
+    <h6 :id="`flavour-list-${tag}-description`">{{ props.flavourFamily.description }}</h6>
+    <br />
+    <FlavourList :flavourFamily="props.flavourFamily"/>
+  </div>
 </template>
 
 <style scoped>

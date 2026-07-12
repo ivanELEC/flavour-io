@@ -47,13 +47,13 @@
           <FlavourChart :data="flavours" />
         </v-col>
         <v-col cols="4" class="d-flex justify-left">
-          <div v-if="selectedFlavours.length" class="selected-flavour">
-            <FlavourDescription
-              v-for="flavour in selectedFlavours"
-              :key="flavour.key"
-              :flavourFamily="flavour"
-            />
-          </div>
+            <TransitionGroup class="list-wrapper" name="list" tag="div">
+              <FlavourDescription
+                v-for="flavour in selectedFlavours"
+                :key="flavour.key"
+                :flavourFamily="flavour"
+              />
+            </TransitionGroup>
         </v-col>
     </v-row>
     </v-container>
@@ -70,4 +70,27 @@
 </template>
 
 <style scoped>
+  .list-enter-active,
+  .list-leave-active {
+    transition: all 0.5s ease;
+  }
+  .list-enter-from,
+  .list-leave-to {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  .list-move {
+    transition: transform 0.5s ease;
+  }
+  /* ensures the text width doesn't change as fading out from absolute positioning  */
+  .list-wrapper {
+    position: relative;
+    width: 100%;
+  }
+  .list-leave-active {
+    position: absolute;
+    left: 0;
+    right:0;
+    box-sizing: border-box;
+  }
 </style>
