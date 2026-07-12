@@ -23,6 +23,7 @@
     } else {
       selectedFlavours.value.push(filteredFlavour)
     }
+    selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
   }
 
   onMounted(() => {
