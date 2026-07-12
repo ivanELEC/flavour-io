@@ -7,26 +7,22 @@
   import { ref, onMounted, onBeforeUnmount } from 'vue';
 
   const flavours = ref(data.flavourFamilies as Array<FlavourFamily>)
-  const selectedFlavourKey = ref<string | null>(null)
-  const selectedFlavour = ref<FlavourFamily>({
-    key: '',
-    name: '',
-    description: '',
-    ingredients: [],
-    colour: ''
-  })
+  const selectedFlavours = ref<Array<FlavourFamily>>([])
 
   const onFlavourSelected = (event: Event) => {
     const flavourSelectedEvent = event as CustomEvent<string>
-    selectedFlavourKey.value = flavourSelectedEvent.detail
     const filteredFlavour = flavours.value.find(f => f.key === flavourSelectedEvent.detail)
-    selectedFlavour.value = {
-      key: filteredFlavour?.key,
-      name: filteredFlavour?.name,
-      description: filteredFlavour?.description,
-      ingredients: filteredFlavour?.ingredients || [],
-      colour: filteredFlavour?.colour
-    } as FlavourFamily
+
+    if (!filteredFlavour) {
+      return
+    }
+
+    const selectedIndex = selectedFlavours.value.findIndex(flavour => flavour.key === filteredFlavour.key)
+    if (selectedIndex >= 0) {
+      selectedFlavours.value.splice(selectedIndex, 1)
+    } else {
+      selectedFlavours.value.push(filteredFlavour)
+    }
   }
 
   onMounted(() => {
@@ -50,10 +46,11 @@
           <FlavourChart :data="flavours" />
         </v-col>
         <v-col cols="4" class="d-flex justify-left">
-          <div v-if="selectedFlavourKey" class="selected-flavour">
+          <div v-if="selectedFlavours.length" class="selected-flavour">
             <FlavourDescription
-              :key="selectedFlavourKey"
-              :flavourFamily="selectedFlavour"
+              v-for="flavour in selectedFlavours"
+              :key="flavour.key"
+              :flavourFamily="flavour"
             />
           </div>
         </v-col>
