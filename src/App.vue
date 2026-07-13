@@ -85,7 +85,10 @@
   /* ensures the text width doesn't change as fading out from absolute positioning  */
   .list-wrapper {
     position: relative;
+    top: 10vh;
     width: 100%;
+    max-height: 60vh;
+    overflow-y: auto;
   }
   .list-leave-active {
     position: absolute;
