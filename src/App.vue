@@ -1,6 +1,7 @@
 <script setup lang="ts">
   import DarkModeToggle from './components/DarkModeToggle.vue'
   import FlavourDescription from './components/FlavourDescription.vue'
+  import IngredientsList from './components/IngredientsList.vue'
   import type { FlavourFamily } from './types/FlavourFamily.ts'
   import FlavourChart from './components/FlavourChart.vue'
   import * as data from './data/FlavourFamilies.json'
@@ -42,6 +43,11 @@
   </header>
   <main>
     <v-container>
+      <v-row>
+        <v-col cols="12" class="d-flex justify-left">
+          <IngredientsList :ingredients="['chocolate', 'strawberry', 'vanilla', 'blueberries']" />
+        </v-col>
+      </v-row>
       <v-row>
         <v-col cols="8" class="d-flex justify-left">
           <FlavourChart :data="flavours" />
