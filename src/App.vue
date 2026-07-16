@@ -89,6 +89,11 @@
     width: 100%;
     max-height: 60vh;
     overflow-y: auto;
+    -webkit-mask-image: linear-gradient(180deg, transparent 10%, black 90%, transparent 10%);
+    mask-image: linear-gradient(180deg, transparent 0%, black 10%, black 90%, transparent 100%);
+    padding-right: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
   }
   .list-leave-active {
     position: absolute;
