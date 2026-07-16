@@ -3,12 +3,14 @@
   import FlavourDescription from './components/FlavourDescription.vue'
   import IngredientsList from './components/IngredientsList.vue'
   import type { FlavourFamily } from './types/FlavourFamily.ts'
+  import type { Ingredient } from './types/Ingredient.ts'
   import FlavourChart from './components/FlavourChart.vue'
   import * as data from './data/FlavourFamilies.json'
   import { ref, onMounted, onBeforeUnmount } from 'vue';
 
   const flavours = ref(data.flavourFamilies as Array<FlavourFamily>)
   const selectedFlavours = ref<Array<FlavourFamily>>([])
+  const selectedIngredients = ref<Array<Ingredient>>([])
 
   const onFlavourSelected = (event: Event) => {
     const flavourSelectedEvent = event as CustomEvent<string>
@@ -25,6 +27,8 @@
       selectedFlavours.value.push(filteredFlavour)
     }
     selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
+    selectedIngredients.value = selectedFlavours.value.flatMap(flavour => flavour.ingredients)
+      .sort((a, b) => a.name.localeCompare(b.name))
   }
 
   onMounted(() => {
@@ -45,7 +49,7 @@
     <v-container>
       <v-row>
         <v-col cols="12" class="d-flex justify-left">
-          <IngredientsList :ingredients="['chocolate', 'strawberry', 'vanilla', 'blueberries']" />
+          <IngredientsList :ingredients="selectedIngredients" />
         </v-col>
       </v-row>
       <v-row>
