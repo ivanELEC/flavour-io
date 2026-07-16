@@ -22,4 +22,7 @@ import type { FlavourFamily } from '../types/FlavourFamily'
 </template>
 
 <style scoped>
+  .flavour-list {
+    margin-bottom: 2rem;
+  }
 </style>
