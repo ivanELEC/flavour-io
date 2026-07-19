@@ -48,13 +48,13 @@
   <div :id="`flavour-list-${tag}-container`" class="flavour-list">
     <h5 :id="`flavour-list-${tag}-subheading`">Think:</h5>
     <ul :id="`flavour-list-${tag}-items`">
-      <li :id="ingredient.key" v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">
+      <li :id="ingredient.key" class="flavour-item" @click="toggleIngredient(ingredient)" v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">
         {{ ingredient.name }}
         <span v-if="isIngredientSelected(ingredient.key)">
-          <InlineSvg :id="`add-${ingredient.key}`" @click="toggleIngredient(ingredient)" class="interactive-icon" :src="minusIcon" width="12" height="12" />
+          <InlineSvg  class="interactive-icon" :src="minusIcon" width="12" height="12" />
         </span>
         <span v-else>
-          <InlineSvg :id="`add-${ingredient.key}`" @click="toggleIngredient(ingredient)" class="interactive-icon" :src="plusIcon" width="12" height="12" />
+          <InlineSvg class="interactive-icon" :src="plusIcon" width="12" height="12" />
         </span>
       </li>
     </ul>
@@ -64,6 +64,14 @@
 <style scoped>
   .flavour-list {
     margin-bottom: 2rem;
+  }
+
+  .flavour-item {
+    cursor: pointer;
+  }
+
+  .flavour-item:hover {
+    text-decoration: underline;
   }
 
   .interactive-icon {
