@@ -1,15 +1,14 @@
 <script setup lang="ts">
-import type { PropType } from 'vue';
-import type { Ingredient } from '../types/Ingredient.ts';
-import IngredientItem from './IngredientItem.vue';
+  import type { PropType } from 'vue';
+  import type { Ingredient } from '../types/Ingredient.ts';
+  import IngredientItem from './IngredientItem.vue';
 
-const props = defineProps({
-  ingredients: {
-    type: Array as PropType<Array<Ingredient>>,
-    required: true,
-  },
-})
-
+  const props = defineProps({
+    ingredients: {
+      type: Array as PropType<Array<Ingredient>>,
+      required: true,
+    },
+  })
 </script>
 
 <template>

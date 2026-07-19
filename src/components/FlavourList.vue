@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { PropType } from 'vue';
-import type { FlavourFamily } from '../types/FlavourFamily'
+  import type { PropType } from 'vue';
+  import type { FlavourFamily } from '../types/FlavourFamily'
   const props = defineProps({
     flavourFamily: {
       type: Object as PropType<FlavourFamily>,
@@ -9,7 +9,6 @@ import type { FlavourFamily } from '../types/FlavourFamily'
   })
 
   const tag = props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-')
-
 </script>
 
 <template>
