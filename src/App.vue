@@ -28,7 +28,6 @@
     }
     selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
     selectedIngredients.value = selectedFlavours.value.flatMap(flavour => flavour.ingredients)
-      .sort((a, b) => a.name.localeCompare(b.name))
   }
 
   onMounted(() => {

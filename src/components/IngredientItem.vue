@@ -2,7 +2,6 @@
   import type { PropType } from 'vue';
   import type { Ingredient } from '../types/Ingredient.ts';
   import flavourData from '../data/FlavourFamilies.json'
-  import { ref } from 'vue';
   import type { FlavourFamily } from '../types/FlavourFamily.ts';
 
   const props = defineProps({
@@ -11,9 +10,8 @@
       required: true,
     },
   })
-  const flavours = ref(flavourData.flavourFamilies as Array<FlavourFamily>)
-  const ingredientColor = flavours.value.find(f => f.ingredients.some(i => i.name === props.ingredient.name))?.colour || 'black'
-
+  const flavours = flavourData.flavourFamilies as Array<FlavourFamily>
+  const ingredientColor = flavours.find(f => f.key === props.ingredient.flavourKey)?.colour || 'black'
 </script>
 
 <template>
