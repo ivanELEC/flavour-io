@@ -7,8 +7,9 @@
       required: true,
     },
   })
+  import { computed } from 'vue'
 
-  const tag = props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-')
+  const tag = computed(() => props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-'))
 </script>
 
 <template>
