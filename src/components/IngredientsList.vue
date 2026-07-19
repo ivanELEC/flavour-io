@@ -12,7 +12,7 @@
 </script>
 
 <template>
-  <div v-if="props.ingredients.length > 0">
+  <div v-if="props.ingredients.length > 0" class="ingredients-list">
     <h4>I want to cook...
       <span v-if="props.ingredients.length > 3">
         <IngredientItem :ingredient="props.ingredients[0]" /> with
@@ -36,4 +36,24 @@
 </template>
 
 <style scoped>
+  .ingredients-list {
+    overflow: hidden;
+    animation: typewriter;
+    display: inline-block;
+    position: relative;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
+    animation-timing-function: steps(25, end);
+  }
+
+  @keyframes typewriter {
+    0%{
+      width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    20%, 80%, 100%{
+      width: 100%;
+    }
+  }
 </style>
