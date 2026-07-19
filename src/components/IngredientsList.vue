@@ -36,6 +36,11 @@
 </template>
 
 <style scoped>
+  /*
+    typewriter animation inspired from:
+    https://medium.com/@valentyn.vasylenko/typewriter-effect-with-alternating-text-in-pure-css3-72cf0c7e6c5
+  */
+
   .ingredients-list {
     overflow: hidden;
     animation: typewriter;
