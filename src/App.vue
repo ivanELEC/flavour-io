@@ -24,16 +24,26 @@
         selectedFlavours.value.push(filteredFlavour)
       }
       selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
-      selectedIngredients.value = selectedFlavours.value.flatMap(flavour => flavour.ingredients)
+    }
+  }
+
+  const onSelectedIngredientsChanged = () => {
+    if(localStorage.getItem('selectedIngredients')) {
+      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
     }
   }
 
   onBeforeMount(() => {
     document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
+    document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
+    if(localStorage.getItem('selectedIngredients')) {
+      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
+    }
   })
 
   onBeforeUnmount(() => {
     document.removeEventListener("flavourSelected", onFlavourSelected as EventListener)
+    document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
   })
 </script>
 

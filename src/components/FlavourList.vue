@@ -1,26 +1,61 @@
 <script setup lang="ts">
   import type { PropType } from 'vue';
   import type { FlavourFamily } from '../types/FlavourFamily';
+  import type { Ingredient } from '../types/Ingredient';
   import InlineSvg from 'vue-inline-svg';
   import plusIcon from '@/assets/plus-icon.svg';
+  import minusIcon from '@/assets/minus-icon.svg';
+  import { computed, onMounted, ref, watch } from 'vue'
+
   const props = defineProps({
     flavourFamily: {
       type: Object as PropType<FlavourFamily>,
       required: true,
     },
   })
-  import { computed } from 'vue'
+
+  const selectedIngredients = ref<Ingredient[]>([]);
+
+  onMounted(() => {
+    if(localStorage.getItem('selectedIngredients')) {
+      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
+    }
+  });
+
+  watch(selectedIngredients, (newValue) => {
+    localStorage.setItem('selectedIngredients', JSON.stringify(newValue));
+  }, { deep: true });
 
   const tag = computed(() => props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-'))
+
+  const toggleIngredient = async (ingredient: Ingredient) => {
+    const index = selectedIngredients.value.findIndex(i => i.key === ingredient.key)
+    if (index === -1) {
+      await selectedIngredients.value.push(ingredient)
+    } else {
+      await selectedIngredients.value.splice(index, 1)
+    }
+    const emittedEvent = new CustomEvent("selectedIngredientsChanged")
+    await document.dispatchEvent(emittedEvent)
+  }
+
+  function isIngredientSelected(ingredientKey: string): boolean {
+    return selectedIngredients.value.some(i => i.key === ingredientKey);
+  }
 </script>
 
 <template>
   <div :id="`flavour-list-${tag}-container`" class="flavour-list">
     <h5 :id="`flavour-list-${tag}-subheading`">Think:</h5>
     <ul :id="`flavour-list-${tag}-items`">
-      <li v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">
+      <li :id="ingredient.key" v-for="(ingredient, index) in props.flavourFamily.ingredients" :key="index">
         {{ ingredient.name }}
-        <InlineSvg class="base-icon" :src="plusIcon" width="12" height="12" />
+        <span v-if="isIngredientSelected(ingredient.key)">
+          <InlineSvg :id="`add-${ingredient.key}`" @click="toggleIngredient(ingredient)" class="interactive-icon" :src="minusIcon" width="12" height="12" />
+        </span>
+        <span v-else>
+          <InlineSvg :id="`add-${ingredient.key}`" @click="toggleIngredient(ingredient)" class="interactive-icon" :src="plusIcon" width="12" height="12" />
+        </span>
       </li>
     </ul>
   </div>
@@ -30,7 +65,8 @@
   .flavour-list {
     margin-bottom: 2rem;
   }
-  .base-icon {
+
+  .interactive-icon {
     fill: var(--color-text);
     vertical-align: middle;
   }
