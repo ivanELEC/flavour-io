@@ -6,7 +6,7 @@
   import type { Ingredient } from './types/Ingredient.ts'
   import FlavourChart from './components/FlavourChart.vue'
   import * as data from './data/FlavourFamilies.json'
-  import { ref, onMounted, onBeforeUnmount } from 'vue';
+  import { ref, onBeforeMount, onBeforeUnmount } from 'vue';
 
   const flavours = ref(data.flavourFamilies as Array<FlavourFamily>)
   const selectedFlavours = ref<Array<FlavourFamily>>([])
@@ -16,21 +16,19 @@
     const flavourSelectedEvent = event as CustomEvent<string>
     const filteredFlavour = flavours.value.find(f => f.key === flavourSelectedEvent.detail)
 
-    if (!filteredFlavour) {
-      return
+    if (filteredFlavour) {
+      const selectedIndex = selectedFlavours.value.findIndex(flavour => flavour.key === filteredFlavour.key)
+      if (selectedIndex >= 0) {
+        selectedFlavours.value.splice(selectedIndex, 1)
+      } else {
+        selectedFlavours.value.push(filteredFlavour)
+      }
+      selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
+      selectedIngredients.value = selectedFlavours.value.flatMap(flavour => flavour.ingredients)
     }
-
-    const selectedIndex = selectedFlavours.value.findIndex(flavour => flavour.key === filteredFlavour.key)
-    if (selectedIndex >= 0) {
-      selectedFlavours.value.splice(selectedIndex, 1)
-    } else {
-      selectedFlavours.value.push(filteredFlavour)
-    }
-    selectedFlavours.value.sort((a, b) => a.name.localeCompare(b.name))
-    selectedIngredients.value = selectedFlavours.value.flatMap(flavour => flavour.ingredients)
   }
 
-  onMounted(() => {
+  onBeforeMount(() => {
     document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
   })
 
