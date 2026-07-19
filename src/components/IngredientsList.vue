@@ -17,12 +17,12 @@
       <span v-if="props.ingredients.length > 3">
         <IngredientItem :ingredient="props.ingredients[0]" /> with
          <IngredientItem :ingredient="props.ingredients[1]" /> ,
-         <template v-for="(ingredient, index) in props.ingredients.slice(2, props.ingredients.length - 2)" :key="index">
-           <IngredientItem :ingredient="ingredient" />,
+         <template v-for="ingredient in props.ingredients.slice(2, props.ingredients.length - 2)" v-bind:key="ingredient.key">
+           <IngredientItem :ingredient="ingredient"/>,
          </template>
          <IngredientItem :ingredient="props.ingredients[props.ingredients.length - 2]" /> and <IngredientItem :ingredient="props.ingredients[props.ingredients.length - 1]" />
       </span>
-      <span v-if="props.ingredients.length === 3">
+      <span v-else-if="props.ingredients.length === 3">
         <IngredientItem :ingredient="props.ingredients[0]" /> with <IngredientItem :ingredient="props.ingredients[1]" /> and <IngredientItem :ingredient="props.ingredients[2]" />
       </span>
       <span v-else-if="props.ingredients.length === 2">
