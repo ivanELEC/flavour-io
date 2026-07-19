@@ -1,7 +1,7 @@
 import './assets/main.css'
-
 import { createApp } from 'vue'
 import App from './App.vue'
+import InlineSvg from 'vue-inline-svg';
 
 // Vuetify
 import 'vuetify/styles'
@@ -13,4 +13,6 @@ const vuetify = createVuetify({
   components,
   directives,
 })
-createApp(App).use(vuetify).mount('#app')
+const application = createApp(App)
+application.component('inline-svg', InlineSvg)
+application.use(vuetify).mount('#app')
