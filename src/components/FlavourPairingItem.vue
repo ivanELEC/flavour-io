@@ -22,7 +22,8 @@
 
 <template>
   <div v-if="pairing" class="flavour-pairing">
-    <h5>
+    <h5 class="tooltip">
+      <span class="tooltip-text">"{{pairing.description}}"</span>
       <span class="flavour-pair-item" :style="{ textDecorationColor: ingredient1?.colour }">{{ ingredient1?.name }}</span>
       with
       <span class="flavour-pair-item" :style="{ textDecorationColor: ingredient2?.colour }">{{ ingredient2?.name }}</span>
@@ -35,11 +36,38 @@
     margin-right: 10px;
     border-width: 2px;
     border-style: dotted;
-    border-color: var(--color-text);
     padding-inline: 5px;
   }
   .flavour-pair-item {
     text-decoration: underline;
     text-decoration-thickness: 3px;
+  }
+
+  .tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .tooltip-text {
+    visibility: hidden;
+    font-style: italic;
+    background-color: var(--color-text);
+    opacity: 0.8;
+    color: var(--color-background);
+    text-align: center;
+    padding: 5px 0;
+    position: absolute;
+    top: 100%;
+    min-width: 600px;
+    max-height: 150px;
+    z-index: 1;
+    overflow-y: auto;
+    scrollbar-color: var(--color-background) transparent;
+    padding: 5px;
+  }
+
+  .tooltip:hover .tooltip-text {
+    visibility: visible;
   }
 </style>

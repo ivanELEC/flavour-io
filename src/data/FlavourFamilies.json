@@ -59,8 +59,7 @@
       "ingredients": [
         {"key": "watercress", "name": "Watercress", "flavourKey": "mustardy"},
         {"key": "capers", "name": "Capers", "flavourKey": "mustardy"},
-        {"key": "horseradish", "name": "Horseradish", "flavourKey": "mustardy"},
-        {"key": "mustard", "name": "Mustard", "flavourKey": "mustardy"}
+        {"key": "horseradish", "name": "Horseradish", "flavourKey": "mustardy"}
       ]
     },
     {
