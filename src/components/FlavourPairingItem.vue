@@ -43,6 +43,7 @@
     text-decoration-thickness: 3px;
   }
 
+  /* tooltip code inspired from: https://www.w3schools.com/css/css_tooltip.asp */
   .tooltip {
     position: relative;
     display: inline-block;
