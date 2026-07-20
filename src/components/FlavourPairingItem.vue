@@ -60,7 +60,7 @@
     padding: 5px 0;
     position: absolute;
     top: 100%;
-    min-width: 600px;
+    min-width: 400px;
     max-height: 150px;
     z-index: 1;
     overflow-y: auto;
