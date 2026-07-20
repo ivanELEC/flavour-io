@@ -1,16 +1,23 @@
 <script setup lang="ts">
   import DarkModeToggle from './components/DarkModeToggle.vue'
-  import FlavourDescription from './components/FlavourDescription.vue'
-  import IngredientsList from './components/IngredientsList.vue'
   import type { FlavourFamily } from './types/FlavourFamily.ts'
+  import type { FlavourPairing } from './types/FlavourPairing.ts'
   import type { Ingredient } from './types/Ingredient.ts'
   import FlavourChart from './components/FlavourChart.vue'
-  import * as data from './data/FlavourFamilies.json'
+  import FlavourDescription from './components/FlavourDescription.vue'
+  import IngredientsList from './components/IngredientsList.vue'
+  import FlavourPairingItem from './components/FlavourPairingItem.vue'
+  import * as flavourData from './data/FlavourFamilies.json'
+  import * as pairingData from './data/FlavourPairings.json'
   import { ref, onBeforeMount, onBeforeUnmount } from 'vue';
 
-  const flavours = ref(data.flavourFamilies as Array<FlavourFamily>)
+  const flavours = ref(flavourData.flavourFamilies as Array<FlavourFamily>)
+  const flavourPairings = ref(pairingData.flavourPairings as Array<FlavourPairing>)
+
   const selectedFlavours = ref<Array<FlavourFamily>>([])
   const selectedIngredients = ref<Array<Ingredient>>([])
+  const selectedPairings = ref<Array<FlavourPairing>>([])
+
 
   const onFlavourSelected = (event: Event) => {
     const flavourSelectedEvent = event as CustomEvent<string>
@@ -30,6 +37,7 @@
   const onSelectedIngredientsChanged = () => {
     if(localStorage.getItem('selectedIngredients')) {
       selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
+      selectedPairings.value = getFlavourPairings(selectedIngredients.value)
     }
   }
 
@@ -38,6 +46,8 @@
     document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
     if(localStorage.getItem('selectedIngredients')) {
       selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
+      selectedPairings.value = getFlavourPairings(selectedIngredients.value)
+
     }
   })
 
@@ -45,6 +55,20 @@
     document.removeEventListener("flavourSelected", onFlavourSelected as EventListener)
     document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
   })
+
+  function getFlavourPairings(selectedIngredients: Array<Ingredient>): Array<FlavourPairing> {
+    const pairings: Array<FlavourPairing> = []
+    for (let i = 0; i < selectedIngredients.length; i++) {
+      for (let j = i + 1; j < selectedIngredients.length; j++) {
+        const pairingKey = `${selectedIngredients[i].key}-${selectedIngredients[j].key}`
+        const pairing = flavourPairings.value.find(p => p.key === pairingKey)
+        if (pairing) {
+          pairings.push(pairing)
+        }
+      }
+    }
+    return pairings
+  }
 </script>
 
 <template>
@@ -57,6 +81,11 @@
       <v-row>
         <v-col cols="12" class="d-flex justify-left">
           <IngredientsList :ingredients="selectedIngredients" />
+        </v-col>
+      </v-row>
+      <v-row>
+        <v-col cols="12" class="d-flex justify-left">
+          <FlavourPairingItem v-for="pairing in selectedPairings" :key="pairing.key" :pairing="pairing" />
         </v-col>
       </v-row>
       <v-row>
