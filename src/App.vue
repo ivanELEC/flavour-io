@@ -83,9 +83,9 @@
           <IngredientsList :ingredients="selectedIngredients" />
         </v-col>
       </v-row>
-      <v-row>
-        <v-col cols="12" class="d-flex justify-left">
-          <FlavourPairingItem v-for="pairing in selectedPairings" :key="pairing.key" :pairing="pairing" />
+      <v-row density="compact">
+        <v-col v-for="pairing in selectedPairings" :key="pairing.key" cols="auto">
+          <FlavourPairingItem :pairing="pairing" />
         </v-col>
       </v-row>
       <v-row>
