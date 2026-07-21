@@ -10,6 +10,7 @@
   import * as flavourData from './data/FlavourFamilies.json'
   import * as pairingData from './data/FlavourPairings.json'
   import { ref, onBeforeMount, onBeforeUnmount } from 'vue';
+  import FlavourRandomiser from './components/FlavourRandomiser.vue'
 
   const flavours = ref(flavourData.flavourFamilies as Array<FlavourFamily>)
   const flavourPairings = ref(pairingData.flavourPairings as Array<FlavourPairing>)
@@ -50,6 +51,7 @@
     document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
     document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
     document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
+
     if(localStorage.getItem('selectedIngredients')) {
       selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
       selectedPairings.value = getFlavourPairings(selectedIngredients.value)
@@ -93,6 +95,11 @@
       <v-row density="compact">
         <v-col v-for="pairing in selectedPairings" :key="pairing.key" cols="auto">
           <FlavourPairingItem :pairing="pairing" />
+        </v-col>
+      </v-row>
+      <v-row>
+        <v-col cols="12" class="d-flex justify-left">
+          <FlavourRandomiser />
         </v-col>
       </v-row>
       <v-row>

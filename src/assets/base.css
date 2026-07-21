@@ -121,4 +121,17 @@ body {
     margin-inline: 5px;
     border: none;
   }
+
+  /* inputs */
+  input {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border: 0px;
+    border-bottom: 3px solid var(--contrast-color);
+  }
+
+  /* grid layout overrides */
+  .v-row {
+    margin-bottom: 10px;
+  }
 }
