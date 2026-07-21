@@ -29,12 +29,17 @@
   const tag = computed(() => props.flavourFamily.name.toLowerCase().replace(/\s+/g, '-'))
 
   const toggleIngredient = async (ingredient: Ingredient) => {
+    const storedIngredients = localStorage.getItem('selectedIngredients');
+    if (storedIngredients) {
+      selectedIngredients.value = JSON.parse(storedIngredients);
+    }
     const index = selectedIngredients.value.findIndex(i => i.key === ingredient.key)
     if (index === -1) {
       await selectedIngredients.value.push(ingredient)
     } else {
       await selectedIngredients.value.splice(index, 1)
     }
+    console.log(selectedIngredients.value)
     const emittedEvent = new CustomEvent("selectedIngredientsChanged")
     await document.dispatchEvent(emittedEvent)
   }
