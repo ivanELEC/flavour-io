@@ -12,8 +12,18 @@
   fill-opacity: 1;
   transition: 0.3s ease;
 }
+
 .flavour-slice:hover {
   fill-opacity: 0.7;
+}
+
+/* buttons */
+.button {
+  background-color: var(--contrast-color);
+  color: var(--contrast-color-text);
+  padding: 3px;
+  margin-inline: 5px;
+
 }
 
  /* toggle */
