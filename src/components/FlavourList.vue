@@ -5,7 +5,7 @@
   import InlineSvg from 'vue-inline-svg';
   import plusIcon from '@/assets/plus-icon.svg';
   import minusIcon from '@/assets/minus-icon.svg';
-  import { computed, onMounted, ref, watch } from 'vue'
+  import { computed, onMounted, ref, watch, onBeforeMount, onBeforeUnmount } from 'vue'
 
   const props = defineProps({
     flavourFamily: {
@@ -42,6 +42,18 @@
   function isIngredientSelected(ingredientKey: string): boolean {
     return selectedIngredients.value.some(i => i.key === ingredientKey);
   }
+
+  const onClearSelectedIngredients = () => {
+    selectedIngredients.value = []
+  }
+
+  onBeforeMount(() => {
+    document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
+  })
+
+  onBeforeUnmount(() => {
+    document.removeEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
+  })
 </script>
 
 <template>

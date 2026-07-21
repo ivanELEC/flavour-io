@@ -9,6 +9,11 @@
       required: true,
     },
   })
+
+  async function clearSelectedIngredients() {
+    const emittedEvent = new CustomEvent("clearSelectedIngredients")
+    await document.dispatchEvent(emittedEvent)
+  }
 </script>
 
 <template>
@@ -31,6 +36,7 @@
       <span v-else-if="props.ingredients.length === 1">
         <IngredientItem :ingredient="props.ingredients[0]" />
       </span>
+      <button @click="clearSelectedIngredients">Reset</button>
     </h4>
   </div>
 </template>

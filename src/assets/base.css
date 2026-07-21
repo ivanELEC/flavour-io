@@ -12,6 +12,8 @@
   --color-background: var(--base-grey);
   --color-heading: var(--base-deep-red);
   --color-text: var(--base-black);
+  --contrast-color: var(--base-deep-red);
+  --contrast-color-text:var(--base-white);
 
   --section-gap: 160px;
 }
@@ -21,6 +23,8 @@
   --color-background: var(--base-black);
   --color-heading: var(--base-light-red);
   --color-text: var(--base-white);
+  --contrast-color: var(--base-light-red);
+  --contrast-color-text: var(--base-black);
 }
 
 /* fonts */
@@ -109,4 +113,12 @@ body {
   /* scrollbar */
   scrollbar-color: var(--color-text) transparent;
   scrollbar-width: thin;
+
+  /* buttons */
+  button {
+    background-color: var(--contrast-color);
+    color: var(--contrast-color-text);
+    margin-inline: 5px;
+    border: none;
+  }
 }

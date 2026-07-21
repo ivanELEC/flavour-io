@@ -41,9 +41,15 @@
     }
   }
 
+  const onClearSelectedIngredients = () => {
+    selectedIngredients.value = []
+    selectedPairings.value = []
+  }
+
   onBeforeMount(() => {
     document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
     document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
+    document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
     if(localStorage.getItem('selectedIngredients')) {
       selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
       selectedPairings.value = getFlavourPairings(selectedIngredients.value)
@@ -54,6 +60,7 @@
   onBeforeUnmount(() => {
     document.removeEventListener("flavourSelected", onFlavourSelected as EventListener)
     document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
+    document.removeEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
   })
 
   function getFlavourPairings(selectedIngredients: Array<Ingredient>): Array<FlavourPairing> {
