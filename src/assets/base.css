@@ -121,4 +121,8 @@ body {
     margin-inline: 5px;
     border: none;
   }
+
+  .v-row {
+    margin-bottom: 10px;
+  }
 }
