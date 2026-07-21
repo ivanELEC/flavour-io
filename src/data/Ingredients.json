@@ -1,0 +1,876 @@
+[
+  {
+    "key": "chocolate",
+    "name": "Chocolate",
+    "flavourKey": "roasted",
+    "mealDbKeys": [
+      "Cacao",
+      "Chocolate Chips",
+      "Cocoa",
+      "Cocoa Powder",
+      "Dark Chocolate",
+      "Dark Chocolate Chips",
+      "Milk Chocolate",
+      "Plain Chocolate",
+      "Unsweetened Cocoa",
+      "White Chocolate",
+      "White Chocolate Chips"
+    ]
+  },
+  {
+    "key": "coffee",
+    "name": "Coffee",
+    "flavourKey": "roasted",
+    "mealDbKeys": []
+  },
+  {
+    "key": "peanut",
+    "name": "Peanut",
+    "flavourKey": "roasted",
+    "mealDbKeys": [
+      "Peanut Brittle",
+      "Peanut Butter",
+      "Peanut Cookies",
+      "Peanut Oil",
+      "Peanuts",
+      "Roasted Peanut",
+      "Unsalted Peanuts"
+    ]
+  },
+  {
+    "key": "chicken",
+    "name": "Chicken",
+    "flavourKey": "meaty",
+    "mealDbKeys": [
+      "Chicken",
+      "Chicken Bouillon Powder",
+      "Chicken Breast",
+      "Chicken Breasts",
+      "Chicken drumsticks",
+      "Chicken Legs",
+      "Chicken Liver",
+      "Chicken Stock",
+      "Chicken Stock Concentrate",
+      "Chicken Stock Cube",
+      "Chicken Thighs",
+      "Chicken Wings"
+    ]
+  },
+  {
+    "key": "pork",
+    "name": "Pork",
+    "flavourKey": "meaty",
+    "mealDbKeys": [
+      "German Sausages",
+      "Ground Pork",
+      "Italian Fennel Sausages",
+      "Kabanos Sausages",
+      "Minced Pork",
+      "Polish Kabanos",
+      "Polish Sausage",
+      "Pork",
+      "Pork Back Ribs",
+      "Pork belly slices",
+      "Pork Cheeks",
+      "Pork Chops",
+      "Pork knuckle",
+      "Pork Shoulder",
+      "Pork Shoulder Steaks",
+      "Pork Tenderloin",
+      "Sausages",
+      "Sour Pork Sausage"
+    ]
+  },
+  {
+    "key": "black-pudding",
+    "name": "Black Pudding",
+    "flavourKey": "meaty",
+    "mealDbKeys": [
+      "Black Pudding"
+    ]
+  },
+  {
+    "key": "liver",
+    "name": "Liver",
+    "flavourKey": "meaty",
+    "mealDbKeys": []
+  },
+  {
+    "key": "beef",
+    "name": "Beef",
+    "flavourKey": "meaty",
+    "mealDbKeys": [
+      "Beef",
+      "Beef Brisket",
+      "Beef Cutlet",
+      "Beef Fillet",
+      "Beef Flank Steak",
+      "Beef Gravy",
+      "Beef Kidney",
+      "Beef Shin",
+      "Beef Shoulder",
+      "Beef Stock",
+      "Beef Stock Concentrate",
+      "Beef Stock Cubes",
+      "Beef Tenderloin",
+      "Corned Beef",
+      "Feather blade beef",
+      "Ground Beef",
+      "Hot Beef Stock",
+      "Lean Minced Beef",
+      "Minced Beef",
+      "Mixed Beef Cuts",
+      "Oxtail",
+      "Unsalted Beef Stock"
+    ]
+  },
+  {
+    "key": "lamb",
+    "name": "Lamb",
+    "flavourKey": "meaty",
+    "mealDbKeys": [
+      "Lamb",
+      "Lamb Fat",
+      "Lamb Kidney",
+      "Lamb Leg",
+      "Lamb Loin Chops",
+      "Lamb Mince",
+      "Lamb Shanks",
+      "Lamb Shoulder",
+      "Lamb Stock"
+    ]
+  },
+  {
+    "key": "goat-cheese",
+    "name": "Goat Cheese",
+    "flavourKey": "cheesy",
+    "mealDbKeys": [
+      "Goats Cheese"
+    ]
+  },
+  {
+    "key": "washed-rind-cheese",
+    "name": "Washed-Rind Cheese",
+    "flavourKey": "cheesy",
+    "mealDbKeys": [
+      "Brie"
+    ]
+  },
+  {
+    "key": "blue-cheese",
+    "name": "Blue Cheese",
+    "flavourKey": "cheesy",
+    "mealDbKeys": [
+      "Stilton Cheese"
+    ]
+  },
+  {
+    "key": "hard-cheese",
+    "name": "Hard Cheese",
+    "flavourKey": "cheesy",
+    "mealDbKeys": [
+      "Cheddar Cheese",
+      "manchego",
+      "Mature Cheddar",
+      "Monterey Jack Cheese",
+      "Parmesan",
+      "Parmesan Cheese",
+      "Pecorino",
+      "Shredded Monterey Jack Cheese"
+    ]
+  },
+  {
+    "key": "mushroom",
+    "name": "Mushroom",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Chestnut Mushroom",
+      "Mushrooms",
+      "Oyster Mushrooms",
+      "Shiitake Mushrooms",
+      "Wild Mushrooms",
+      "Wood Ear Mushrooms"
+    ]
+  },
+  {
+    "key": "aubergine",
+    "name": "Aubergine",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Aubergine",
+      "Baby Aubergine"
+    ]
+  },
+  {
+    "key": "cumin",
+    "name": "Cumin",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Cumin",
+      "Cumin Seeds",
+      "Ground Cumin"
+    ]
+  },
+  {
+    "key": "beetroot",
+    "name": "Beetroot",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Beetroot",
+      "Cooked Beetroot"
+    ]
+  },
+  {
+    "key": "potato",
+    "name": "Potato",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Baby New Potatoes",
+      "Charlotte Potatoes",
+      "Floury Potatoes",
+      "Jersey Royal Potatoes",
+      "New Potatoes",
+      "Potato Starch",
+      "Potatoes",
+      "Red Potatoes",
+      "Russet Potato",
+      "Small Potatoes",
+      "Sweet Potatoes",
+      "Yukon Gold Potatoes"
+    ]
+  },
+  {
+    "key": "celery",
+    "name": "Celery",
+    "flavourKey": "earthy",
+    "mealDbKeys": [
+      "Celery",
+      "Celery Salt"
+    ]
+  },
+  {
+    "key": "watercress",
+    "name": "Watercress",
+    "flavourKey": "mustardy",
+    "mealDbKeys": []
+  },
+  {
+    "key": "capers",
+    "name": "Capers",
+    "flavourKey": "mustardy",
+    "mealDbKeys": [
+      "Capers"
+    ]
+  },
+  {
+    "key": "horseradish",
+    "name": "Horseradish",
+    "flavourKey": "mustardy",
+    "mealDbKeys": [
+      "Horseradish"
+    ]
+  },
+  {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Cabbage",
+      "Cabbage Leaves",
+      "Chinese Cabbage",
+      "Hispi (sweetheart) Cabbage",
+      "Kale",
+      "Napa Cabbage",
+      "Red Cabbage",
+      "Savoy Cabbage",
+      "White Cabbage"
+    ]
+  },
+  {
+    "key": "onion",
+    "name": "Onion",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Chopped Onion",
+      "Ground Onion",
+      "Leek",
+      "Onion",
+      "Onion Salt",
+      "Shallots",
+      "Yellow Onion"
+    ]
+  },
+  {
+    "key": "garlic",
+    "name": "Garlic",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Garlic",
+      "Garlic Bulb",
+      "Garlic Clove",
+      "Garlic Granules",
+      "Garlic Powder",
+      "Garlic Sauce",
+      "Ginger Garlic Paste",
+      "Minced Garlic",
+      "Wild Garlic Leaves"
+    ]
+  },
+  {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": []
+  },
+  {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Broccoli",
+      "Chinese Broccoli",
+      "Purple Sprouting Broccoli"
+    ]
+  },
+  {
+    "key": "asparagus",
+    "name": "Asparagus",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Asparagus",
+      "White Asparagus"
+    ]
+  },
+  {
+    "key": "egg",
+    "name": "Egg",
+    "flavourKey": "sulphurous",
+    "mealDbKeys": [
+      "Egg",
+      "Egg Noodles",
+      "Egg Plants",
+      "Egg Roll Wrappers",
+      "Egg Rolls",
+      "Egg Wash",
+      "Egg White",
+      "Egg Yolks",
+      "Free-range Egg, Beaten"
+    ]
+  },
+  {
+    "key": "white-fish",
+    "name": "White Fish",
+    "flavourKey": "marine",
+    "mealDbKeys": [
+      "Cod",
+      "Haddock",
+      "Hake",
+      "Monkfish",
+      "Red Snapper",
+      "Salt Cod",
+      "Sea Bass",
+      "Sea Bass Fillets",
+      "Smoked Haddock",
+      "Snapper Fish",
+      "White Fish",
+      "White Fish Fillets"
+    ]
+  },
+  {
+    "key": "shellfish",
+    "name": "Shellfish",
+    "flavourKey": "marine",
+    "mealDbKeys": [
+      "Clams",
+      "Crab Meay",
+      "Dried Shrimp",
+      "Jumbo Shrimp",
+      "King Prawns",
+      "Lobster",
+      "Mussels",
+      "Oyster Mushrooms",
+      "Oyster Sauce",
+      "Oysters",
+      "Prawns",
+      "Raw Frozen Prawns",
+      "Raw King Prawns",
+      "Raw tiger prawns",
+      "Shrimp",
+      "Shrimp Paste",
+      "Shrimp Stock",
+      "Tiger Prawns"
+    ]
+  },
+  {
+    "key": "oily-fish",
+    "name": "Oily Fish",
+    "flavourKey": "marine",
+    "mealDbKeys": [
+      "Herring",
+      "Hot Smoked Flaked Salmon",
+      "Mackerel",
+      "Pilchards",
+      "Rainbow Trout",
+      "Salmon",
+      "Sardines",
+      "Smoked Salmon",
+      "Trout",
+      "Tuna"
+    ]
+  },
+  {
+    "key": "anchovy",
+    "name": "Anchovy",
+    "flavourKey": "brine-and-salt",
+    "mealDbKeys": [
+      "Anchovy Fillet"
+    ]
+  },
+  {
+    "key": "smoked-fish",
+    "name": "Smoked Fish",
+    "flavourKey": "brine-and-salt",
+    "mealDbKeys": [
+      "Smoked Haddock",
+      "Smoked Salmon"
+    ]
+  },
+  {
+    "key": "bacon",
+    "name": "Bacon",
+    "flavourKey": "brine-and-salt",
+    "mealDbKeys": [
+      "Bacon",
+      "Bacon lardon",
+      "Streaky Bacon"
+    ]
+  },
+  {
+    "key": "prosciutto",
+    "name": "Prosciutto",
+    "flavourKey": "brine-and-salt",
+    "mealDbKeys": [
+      "Parma Ham",
+      "Prosciutto"
+    ]
+  },
+  {
+    "key": "olive",
+    "name": "Olive",
+    "flavourKey": "brine-and-salt",
+    "mealDbKeys": [
+      "Extra Virgin Olive Oil",
+      "Olive Oil"
+    ]
+  },
+  {
+    "key": "pea",
+    "name": "Pea",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Black Eyed Peas",
+      "Frozen Peas",
+      "Peas",
+      "Snow Peas",
+      "Split Peas",
+      "Sugar Snap Peas",
+      "Yellow Split Peas"
+    ]
+  },
+  {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Cucumber",
+      "Persian Cucumber"
+    ]
+  },
+  {
+    "key": "dill",
+    "name": "Dill",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Dill",
+      "Dill Pickles",
+      "Dried Dill"
+    ]
+  },
+  {
+    "key": "parsley",
+    "name": "Parsley",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Chopped Parsley",
+      "Freshly Chopped Parsley",
+      "Parsley"
+    ]
+  },
+  {
+    "key": "coriander",
+    "name": "Coriander",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Cilantro",
+      "Cilantro Leaves",
+      "Coriander",
+      "Coriander Leaves",
+      "Coriander Seeds",
+      "Ground Coriander"
+    ]
+  },
+  {
+    "key": "avocado",
+    "name": "Avocado",
+    "flavourKey": "green-and-grassy",
+    "mealDbKeys": [
+      "Avocado"
+    ]
+  },
+  {
+    "key": "chilli",
+    "name": "Chilli",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Cayenne Pepper",
+      "Chili Powder",
+      "Chilli",
+      "Chilli Bean Paste",
+      "Chilli Flakes",
+      "Chilli Powder",
+      "Chilli Sauce",
+      "Green Chilli",
+      "Hot Chilli Powder",
+      "Jalapeno",
+      "Red Chilli",
+      "Red Chilli Flakes",
+      "Red Chilli Powder",
+      "sweet chilli sauce",
+      "Thai Chilli Jam"
+    ]
+  },
+  {
+    "key": "ginger",
+    "name": "Ginger",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Ginger",
+      "Ginger Cordial",
+      "Ginger Garlic Paste",
+      "Ginger Paste",
+      "Ground Ginger"
+    ]
+  },
+  {
+    "key": "black-pepper",
+    "name": "Black Pepper",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Banana Pepper",
+      "Black Pepper",
+      "Cayenne Pepper",
+      "Green Pepper",
+      "Ground Black Pepper",
+      "Habanero Pepper",
+      "Kampot Pepper",
+      "Pepper",
+      "Red Pepper",
+      "Red Pepper Flakes",
+      "Red Pepper Paste",
+      "Red Pepper Sauce",
+      "Roasted pepper",
+      "Romano Pepper",
+      "Sichuan Pepper",
+      "Yellow Pepper"
+    ]
+  },
+  {
+    "key": "cinnamon",
+    "name": "Cinnamon",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Cinnamon",
+      "Cinnamon Stick",
+      "Ground Cinnamon"
+    ]
+  },
+  {
+    "key": "clove",
+    "name": "Clove",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Garlic Clove",
+      "Ground Clove"
+    ]
+  },
+  {
+    "key": "nutmeg",
+    "name": "Nutmeg",
+    "flavourKey": "spicy",
+    "mealDbKeys": [
+      "Ground Nutmeg",
+      "Nutmeg"
+    ]
+  },
+  {
+    "key": "chestnut",
+    "name": "Chestnut",
+    "flavourKey": "woodland",
+    "mealDbKeys": [
+      "Chestnut Mushroom",
+      "Cooked Chestnut",
+      "Water Chestnut"
+    ]
+  },
+  {
+    "key": "walnut",
+    "name": "Walnut",
+    "flavourKey": "woodland",
+    "mealDbKeys": []
+  },
+  {
+    "key": "hazelnut",
+    "name": "Hazelnut",
+    "flavourKey": "woodland",
+    "mealDbKeys": []
+  },
+  {
+    "key": "almond",
+    "name": "Almond",
+    "flavourKey": "woodland",
+    "mealDbKeys": [
+      "Almond Essence",
+      "Almond Extract",
+      "Almond Flour",
+      "Almond Milk",
+      "Almond Paste"
+    ]
+  },
+  {
+    "key": "apple",
+    "name": "Apple",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": [
+      "Apple Cider Vinegar"
+    ]
+  },
+  {
+    "key": "pear",
+    "name": "Pear",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": []
+  },
+  {
+    "key": "quince",
+    "name": "Quince",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": []
+  },
+  {
+    "key": "melon",
+    "name": "Melon",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": []
+  },
+  {
+    "key": "watermelon",
+    "name": "Watermelon",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": []
+  },
+  {
+    "key": "grape",
+    "name": "Grape",
+    "flavourKey": "fresh-fruity",
+    "mealDbKeys": [
+      "Grape leaves",
+      "Grape Nut Cereal",
+      "Grape Tomatoes",
+      "Light Raisins",
+      "Pickled Grape Leaves",
+      "Raisins",
+      "Sultanas"
+    ]
+  },
+  {
+    "key": "banana",
+    "name": "Banana",
+    "flavourKey": "creamy-fruity",
+    "mealDbKeys": [
+      "Banana",
+      "Banana Leaves",
+      "Banana Pepper"
+    ]
+  },
+  {
+    "key": "coconut",
+    "name": "Coconut",
+    "flavourKey": "creamy-fruity",
+    "mealDbKeys": [
+      "Coconut",
+      "Coconut Cream",
+      "Coconut Flakes",
+      "Coconut Milk",
+      "Coconut Oil",
+      "Desiccated Coconut",
+      "Shredded Coconut",
+      "Unsweetened Coconut Milk"
+    ]
+  },
+  {
+    "key": "mango",
+    "name": "Mango",
+    "flavourKey": "creamy-fruity",
+    "mealDbKeys": [
+      "Mango"
+    ]
+  },
+  {
+    "key": "orange",
+    "name": "Orange",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Orange",
+      "Orange Blossom Water",
+      "Orange Juice",
+      "Orange Zest"
+    ]
+  },
+  {
+    "key": "lemon",
+    "name": "Lemon",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Lemon",
+      "Lemon Juice",
+      "Lemon Zest",
+      "Lemons",
+      "Unwaxed Lemon"
+    ]
+  },
+  {
+    "key": "lime",
+    "name": "Lime",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Kaffir Lime",
+      "Kaffir Lime Leaves",
+      "Lime",
+      "Lime juice",
+      "Lime Leaves",
+      "makrut lime leaves",
+      "Unwaxed Lime"
+    ]
+  },
+  {
+    "key": "grapefruit",
+    "name": "Grapefruit",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Grapefruit"
+    ]
+  },
+  {
+    "key": "rhubarb",
+    "name": "Rhubarb",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Rhubarb"
+    ]
+  },
+  {
+    "key": "lemongrass",
+    "name": "Lemongrass",
+    "flavourKey": "citrussy",
+    "mealDbKeys": [
+      "Lemongrass",
+      "Lemongrass Stalks"
+    ]
+  },
+  {
+    "key": "blackberry",
+    "name": "Blackberry",
+    "flavourKey": "bramble-and-hedge",
+    "mealDbKeys": []
+  },
+  {
+    "key": "raspberry",
+    "name": "Raspberry",
+    "flavourKey": "bramble-and-hedge",
+    "mealDbKeys": [
+      "Raspberry Jam"
+    ]
+  },
+  {
+    "key": "blackcurrant",
+    "name": "Blackcurrant",
+    "flavourKey": "bramble-and-hedge",
+    "mealDbKeys": [
+      "Blackcurrant Jam",
+      "Currants"
+    ]
+  },
+  {
+    "key": "rosemary",
+    "name": "Rosemary",
+    "flavourKey": "bramble-and-hedge",
+    "mealDbKeys": [
+      "Rosemary"
+    ]
+  },
+  {
+    "key": "juniper",
+    "name": "Juniper",
+    "flavourKey": "bramble-and-hedge",
+    "mealDbKeys": [
+      "Juniper Berries"
+    ]
+  },
+  {
+    "key": "strawberry",
+    "name": "Strawberry",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": []
+  },
+  {
+    "key": "cherry",
+    "name": "Cherry",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": [
+      "Cherry",
+      "Cherry Tomatoes",
+      "Glace Cherry"
+    ]
+  },
+  {
+    "key": "apricot",
+    "name": "Apricot",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": [
+      "Apricot",
+      "Apricot Jam"
+    ]
+  },
+  {
+    "key": "peach",
+    "name": "Peach",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": [
+      "Peach Juice"
+    ]
+  },
+  {
+    "key": "rose",
+    "name": "Rose",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": [
+      "Rose water"
+    ]
+  },
+  {
+    "key": "violet",
+    "name": "Violet",
+    "flavourKey": "floral-fruity",
+    "mealDbKeys": []
+  }
+]
