@@ -11,7 +11,7 @@
   import * as flavourData from './data/FlavourFamilies.json'
   import * as pairingData from './data/FlavourPairings.json'
   import * as ingredientData from './data/Ingredients.json'
-  import { ref, onBeforeMount, onBeforeUnmount } from 'vue';
+  import { ref, onBeforeMount, onBeforeUnmount, watch } from 'vue';
   import FlavourRandomiser from './components/FlavourRandomiser.vue'
   import { getRecipesFromMealDbKeys } from './lib/mealDbClient.ts'
 
@@ -36,6 +36,10 @@
     document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
     document.removeEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
   })
+
+  watch(selectedIngredients, (newValue) => {
+    localStorage.setItem('selectedIngredients', JSON.stringify(newValue));
+  }, { deep: true });
 
 
   const onFlavourSelected = (event: Event) => {
