@@ -24,6 +24,19 @@
   const selectedPairings = ref<Array<FlavourPairing>>([])
   const selectedIngredientKeys = ref<Array<string>>([])
 
+  onBeforeMount(() => {
+    document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
+    document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
+    document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
+    handleSelectedIngredientsChange()
+  })
+
+  onBeforeUnmount(() => {
+    document.removeEventListener("flavourSelected", onFlavourSelected as EventListener)
+    document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
+    document.removeEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
+  })
+
 
   const onFlavourSelected = (event: Event) => {
     const flavourSelectedEvent = event as CustomEvent<string>
@@ -49,19 +62,6 @@
     selectedPairings.value = []
     selectedIngredientKeys.value = []
   }
-
-  onBeforeMount(() => {
-    document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
-    document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
-    document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
-    handleSelectedIngredientsChange()
-  })
-
-  onBeforeUnmount(() => {
-    document.removeEventListener("flavourSelected", onFlavourSelected as EventListener)
-    document.removeEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
-    document.removeEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
-  })
 
   function getFlavourPairings(selectedIngredients: Array<Ingredient>): Array<FlavourPairing> {
     const pairings: Array<FlavourPairing> = []
