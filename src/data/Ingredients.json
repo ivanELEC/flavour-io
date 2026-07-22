@@ -22,7 +22,17 @@
       "key": "coffee",
       "name": "Coffee",
       "flavourKey": "roasted",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "coffee", 
+        "instant_coffee", 
+        "ground_coffee",
+        "coffee_essence",
+        "coffee_extract",
+        "coffee_powder",
+        "coffee_liqueur",
+        "coffee_beans",
+        "espresso"
+      ]
     },
     {
       "key": "peanut",
@@ -254,7 +264,9 @@
       "key": "watercress",
       "name": "Watercress",
       "flavourKey": "mustardy",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "watercress"
+      ]
     },
     {
       "key": "capers",
@@ -322,7 +334,9 @@
       "key": "cauliflower",
       "name": "Cauliflower",
       "flavourKey": "sulphurous",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "cauliflower"
+      ]
     },
     {
       "key": "broccoli",
@@ -619,13 +633,21 @@
       "key": "walnut",
       "name": "Walnut",
       "flavourKey": "woodland",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "walnut",
+        "walnut_oil"
+      ]
     },
     {
       "key": "hazelnut",
       "name": "Hazelnut",
       "flavourKey": "woodland",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "hazelnut",
+        "hazelnut_oil",
+        "hazelnut_spread", 
+        "nutella"
+      ]
     },
     {
       "key": "almond",
@@ -644,14 +666,19 @@
       "name": "Apple",
       "flavourKey": "fresh-fruity",
       "mealDbKeys": [
-        "apple_cider_vinegar"
+        "apple_cider_vinegar",
+        "apple",
+        "apple_juice",
+        "apple_sauce"
       ]
     },
     {
       "key": "pear",
       "name": "Pear",
       "flavourKey": "fresh-fruity",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "pear"
+      ]
     },
     {
       "key": "quince",
@@ -663,13 +690,20 @@
       "key": "melon",
       "name": "Melon",
       "flavourKey": "fresh-fruity",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "melon",
+        "cantaloupe",
+        "honeydew_melon",
+        "midori"
+      ]
     },
     {
       "key": "watermelon",
       "name": "Watermelon",
       "flavourKey": "fresh-fruity",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "watermelon"
+      ]
     },
     {
       "key": "grape",
@@ -689,7 +723,8 @@
       "name": "Banana",
       "flavourKey": "creamy-fruity",
       "mealDbKeys": [
-        "banana"
+        "banana",
+        "dried_banana"
       ]
     },
     {
@@ -781,13 +816,17 @@
       "key": "blackberry",
       "name": "Blackberry",
       "flavourKey": "bramble-and-hedge",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "blackberry", 
+        "blackberry_jam"
+      ]
     },
     {
       "key": "raspberry",
       "name": "Raspberry",
       "flavourKey": "bramble-and-hedge",
       "mealDbKeys": [
+        "raspberry",
         "raspberry_jam"
       ]
     },
@@ -796,6 +835,7 @@
       "name": "Blackcurrant",
       "flavourKey": "bramble-and-hedge",
       "mealDbKeys": [
+        "blackcurrant",
         "blackcurrant_jam",
         "currants"
       ]
@@ -820,7 +860,10 @@
       "key": "strawberry",
       "name": "Strawberry",
       "flavourKey": "floral-fruity",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "strawberry",
+        "strawberry_jam"
+      ]
     },
     {
       "key": "cherry",
@@ -853,14 +896,22 @@
       "name": "Rose",
       "flavourKey": "floral-fruity",
       "mealDbKeys": [
-        "rose_water"
+        "rose_water", 
+        "rose_essence", 
+        "rose_extract", 
+        "rose_syrup"
       ]
     },
     {
       "key": "violet",
       "name": "Violet",
       "flavourKey": "floral-fruity",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "violet_extract",
+        "violet_syrup",
+        "violet_sugar", 
+        "violet"
+      ]
     }
   ]
 }
