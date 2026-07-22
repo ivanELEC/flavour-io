@@ -3,21 +3,26 @@
   import type { FlavourFamily } from './types/FlavourFamily.ts'
   import type { FlavourPairing } from './types/FlavourPairing.ts'
   import type { Ingredient } from './types/Ingredient.ts'
+  import type { IngredientWithKeys } from './types/IngredientWithKeys.ts'
   import FlavourChart from './components/FlavourChart.vue'
   import FlavourDescription from './components/FlavourDescription.vue'
   import IngredientsList from './components/IngredientsList.vue'
   import FlavourPairingItem from './components/FlavourPairingItem.vue'
   import * as flavourData from './data/FlavourFamilies.json'
   import * as pairingData from './data/FlavourPairings.json'
+  import * as ingredientData from './data/Ingredients.json'
   import { ref, onBeforeMount, onBeforeUnmount } from 'vue';
   import FlavourRandomiser from './components/FlavourRandomiser.vue'
+  import { getRecipesFromMealDbKeys } from './lib/mealDbClient.ts'
 
   const flavours = ref(flavourData.flavourFamilies as Array<FlavourFamily>)
   const flavourPairings = ref(pairingData.flavourPairings as Array<FlavourPairing>)
+  const ingredientsList = ref(ingredientData.ingredients as Array<IngredientWithKeys>)
 
   const selectedFlavours = ref<Array<FlavourFamily>>([])
   const selectedIngredients = ref<Array<Ingredient>>([])
   const selectedPairings = ref<Array<FlavourPairing>>([])
+  const selectedIngredientKeys = ref<Array<string>>([])
 
 
   const onFlavourSelected = (event: Event) => {
@@ -36,27 +41,20 @@
   }
 
   const onSelectedIngredientsChanged = () => {
-    if(localStorage.getItem('selectedIngredients')) {
-      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
-      selectedPairings.value = getFlavourPairings(selectedIngredients.value)
-    }
+    handleSelectedIngredientsChange()
   }
 
   const onClearSelectedIngredients = () => {
     selectedIngredients.value = []
     selectedPairings.value = []
+    selectedIngredientKeys.value = []
   }
 
   onBeforeMount(() => {
     document.addEventListener("flavourSelected", onFlavourSelected as EventListener)
     document.addEventListener("selectedIngredientsChanged", onSelectedIngredientsChanged as EventListener)
     document.addEventListener("clearSelectedIngredients", onClearSelectedIngredients as EventListener)
-
-    if(localStorage.getItem('selectedIngredients')) {
-      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
-      selectedPairings.value = getFlavourPairings(selectedIngredients.value)
-
-    }
+    handleSelectedIngredientsChange()
   })
 
   onBeforeUnmount(() => {
@@ -77,6 +75,48 @@
       }
     }
     return pairings
+  }
+
+  function getSelectedIngredientKeys(selectedIngredients: Array<Ingredient>): Array<string> {
+    const dbKeys: Array<string> = []
+    selectedIngredients.forEach(ingredient => {
+      const key = pickRandomKeyFromIngredient(ingredient)
+      if (key) {
+        dbKeys.push(key)
+      }
+    })
+    return dbKeys
+  }
+
+  function pickRandomKeyFromIngredient(ingredient: Ingredient): string | undefined {
+    const filteredIngredient = ingredientsList.value.find(i => i.key === ingredient.key)
+    if (!filteredIngredient) {
+      console.warn(`No ingredient found with key: ${ingredient.key}`)
+      return undefined
+    }
+    return filteredIngredient.mealDbKeys[Math.floor(Math.random() * filteredIngredient.mealDbKeys.length)]
+  }
+
+  function handleSelectedIngredientsChange() {
+    if(localStorage.getItem('selectedIngredients')) {
+      selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
+      selectedPairings.value = getFlavourPairings(selectedIngredients.value)
+      selectedIngredientKeys.value = getSelectedIngredientKeys(selectedIngredients.value)
+      console.log(selectedIngredientKeys.value)
+      fetchRecipes(getSelectedIngredientKeys(selectedIngredients.value))
+    }
+  }
+
+  function fetchRecipes(keys: Array<string>) {
+    if (keys.length > 0) {
+      getRecipesFromMealDbKeys(keys)
+        .then(recipes => {
+          console.log('Fetched recipes:', recipes)
+        })
+        .catch(error => {
+          console.error('Error fetching recipes:', error)
+        })
+    }
   }
 </script>
 
