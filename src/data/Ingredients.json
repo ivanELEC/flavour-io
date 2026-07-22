@@ -49,7 +49,6 @@
         "chicken_breasts",
         "chicken_drumsticks",
         "chicken_legs",
-        "chicken_liver",
         "chicken_stock",
         "chicken_stock_concentrate",
         "chicken_stock_cube",
@@ -94,7 +93,9 @@
       "key": "liver",
       "name": "Liver",
       "flavourKey": "meaty",
-      "mealDbKeys": []
+      "mealDbKeys": [
+        "chicken_liver"
+      ]
     },
     {
       "key": "beef",
@@ -547,7 +548,8 @@
         "red_chilli_flakes",
         "red_chilli_powder",
         "sweet_chilli_sauce",
-        "thai_chilli_jam"
+        "thai_chilli_jam",
+        "cayenne_pepper"
       ]
     },
     {
@@ -567,22 +569,12 @@
       "name": "Black Pepper",
       "flavourKey": "spicy",
       "mealDbKeys": [
-        "banana_pepper",
         "black_pepper",
-        "cayenne_pepper",
-        "green_pepper",
         "ground_black_pepper",
         "habanero_pepper",
         "kampot_pepper",
         "pepper",
-        "red_pepper",
-        "red_pepper_flakes",
-        "red_pepper_paste",
-        "red_pepper_sauce",
-        "roasted_pepper",
-        "romano_pepper",
-        "sichuan_pepper",
-        "yellow_pepper"
+        "sichuan_pepper"
       ]
     },
     {
@@ -686,7 +678,6 @@
       "mealDbKeys": [
         "grape_leaves",
         "grape_nut_cereal",
-        "grape_tomatoes",
         "light_raisins",
         "pickled_grape_leaves",
         "raisins",
@@ -698,9 +689,7 @@
       "name": "Banana",
       "flavourKey": "creamy-fruity",
       "mealDbKeys": [
-        "banana",
-        "banana_leaves",
-        "banana_pepper"
+        "banana"
       ]
     },
     {
@@ -839,7 +828,6 @@
       "flavourKey": "floral-fruity",
       "mealDbKeys": [
         "cherry",
-        "cherry_tomatoes",
         "glace_cherry"
       ]
     },
