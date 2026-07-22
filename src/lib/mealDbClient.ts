@@ -5,7 +5,6 @@ export function getRecipesFromMealDbKeys(mealDbKeys: Array<string>): Promise<JSO
   return fetch(url)
           .then(response => response.json())
           .then(data => {
-              console.log(data)
               return data.meals as JSON
             }
           )

@@ -39,7 +39,6 @@
     } else {
       await selectedIngredients.value.splice(index, 1)
     }
-    console.log(selectedIngredients.value)
     const emittedEvent = new CustomEvent("selectedIngredientsChanged")
     await document.dispatchEvent(emittedEvent)
   }

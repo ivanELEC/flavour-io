@@ -102,7 +102,6 @@
       selectedIngredients.value = JSON.parse(localStorage.getItem('selectedIngredients') || '[]')
       selectedPairings.value = getFlavourPairings(selectedIngredients.value)
       selectedIngredientKeys.value = getSelectedIngredientKeys(selectedIngredients.value)
-      console.log(selectedIngredientKeys.value)
       fetchRecipes(getSelectedIngredientKeys(selectedIngredients.value))
     }
   }
