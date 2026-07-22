@@ -74,8 +74,8 @@
     },
     {
       "key": "nutmeg-walnut",
-      "name": "Nutmeg & Walnut,",
-      "description": "*.",
+      "name": "Nutmeg & Walnut",
+      "description": "A few pinches of grated nutmeg can enhance the flavor of walnut cakes and cookies in the same way that sweetmeats made with hazelnut are heightened by a teaspoon of cocoa powder.",
       "ingredients": [
         "nutmeg",
         "walnut"
@@ -93,7 +93,7 @@
     {
       "key": "chocolate-nutmeg",
       "name": "Chocolate & Nutmeg",
-      "description": "Few recipes call for milk chocolate. It’s more difficult to work with than dark chocolate, usually doesn’t have as much cocoa flavor and is, in most cases, achingly rich. If you genuinely can’t bear dark chocolate, consider a milk chocolate and nutmeg tart. The nutmeg boosts the flavor of the chocolate and freshens its cloying sweetness (nutmeg has a similar effect in creamy custard tarts and eggnog (see Egg & Nutmeg, *, but scald the cream with ¼ of a whole nutmeg grated into it instead of the cardamom. Cool the chocolate a little before grating in an additional ¼ nutmeg. Taste for strength, then pour into the pastry shell and leave to set in the fridge. Grate over a little more nutmeg before serving.",
+      "description": "Few recipes call for milk chocolate. It’s more difficult to work with than dark chocolate, usually doesn’t have as much cocoa flavor and is, in most cases, achingly rich. If you genuinely can’t bear dark chocolate, consider a milk chocolate and nutmeg tart. The nutmeg boosts the flavor of the chocolate and freshens its cloying sweetness (nutmeg has a similar effect in creamy custard tarts and eggnog (see Egg & Nutmeg), but scald the cream with ¼ of a whole nutmeg grated into it instead of the cardamom. Cool the chocolate a little before grating in an additional ¼ nutmeg. Taste for strength, then pour into the pastry shell and leave to set in the fridge. Grate over a little more nutmeg before serving.",
       "ingredients": [
         "chocolate",
         "nutmeg"
@@ -111,7 +111,7 @@
     {
       "key": "chocolate-pear",
       "name": "Chocolate & Pear",
-      "description": "A little chocolate will highlight pear’s sweetness; too much and you swamp the fruit’s flavor. Poires Belle Hélène—poached pears with chocolate sauce—is frequently a case in point. Too often a thick blanket of chocolate overpowers the dish, so use it sparingly and be sure to poach the pears in vanilla syrup to create a connection between the two flavors. Nuts fulfill a similar bridging role; pear and chocolate both love hazelnut, and the trio make a great cake. Or follow Nigel Slater’s decadent tip of stirring broken-up florentines into whipped cream and spooning it into the cored cavities of poached pears. Use bought florentines or the recipe in Ginger & Chocolate,",
+      "description": "A little chocolate will highlight pear’s sweetness; too much and you swamp the fruit’s flavor. Poires Belle Hélène—poached pears with chocolate sauce—is frequently a case in point. Too often a thick blanket of chocolate overpowers the dish, so use it sparingly and be sure to poach the pears in vanilla syrup to create a connection between the two flavors. Nuts fulfill a similar bridging role; pear and chocolate both love hazelnut, and the trio make a great cake. Or follow Nigel Slater’s decadent tip of stirring broken-up florentines into whipped cream and spooning it into the cored cavities of poached pears. Use bought florentines or the recipe in Ginger & Chocolate.",
       "ingredients": [
         "chocolate",
         "pear"
@@ -147,7 +147,7 @@
     {
       "key": "chocolate-walnut",
       "name": "Chocolate & Walnut",
-      "description": "A classic in brownies. It’s also worth throwing a handful of walnuts into a chocolate bread-and-butter pudding. Or add caramel to chocolate and walnuts to make what is sometimes called “turtle” flavor. Turtles are a popular candy in Canada and the United States. The name comes from the shape: a small pile of nuts (usually pecan or walnut) is held together with caramel and covered with a smooth shell of chocolate under which some of the nuts stick out like the head and legs of a turtle. Add a swirl of caramel to the recipe in Chocolate & Almond * and you might call it turtle soup.",
+      "description": "A classic in brownies. It’s also worth throwing a handful of walnuts into a chocolate bread-and-butter pudding. Or add caramel to chocolate and walnuts to make what is sometimes called “turtle” flavor. Turtles are a popular candy in Canada and the United States. The name comes from the shape: a small pile of nuts (usually pecan or walnut) is held together with caramel and covered with a smooth shell of chocolate under which some of the nuts stick out like the head and legs of a turtle. Add a swirl of caramel to the recipe in Chocolate & Almond and you might call it turtle soup.",
       "ingredients": [
         "chocolate",
         "walnut"
@@ -165,7 +165,7 @@
     {
       "key": "coffee-almond",
       "name": "Coffee & Almond",
-      "description": "Once roasted, coffee is one of the most complex of all flavors, and one of its most desirable characteristics is “nutty”—which might explain why it’s so frequently paired with nuts. Walnut (see Coffee & Walnut, *) is the most common nut note identified in coffee but almond (or marzipan) is also typical. Even if you don’t detect almonds in your cup of joe, it’ll still work a treat with a plump almond croissant covered with a generous dusting of confectioners’ sugar. French women seem to be able to eat these without looking as if they’ve been caught in a snowstorm. I can’t.",
+      "description": "Once roasted, coffee is one of the most complex of all flavors, and one of its most desirable characteristics is “nutty”—which might explain why it’s so frequently paired with nuts. Walnut (see Coffee & Walnut) is the most common nut note identified in coffee but almond (or marzipan) is also typical. Even if you don’t detect almonds in your cup of joe, it’ll still work a treat with a plump almond croissant covered with a generous dusting of confectioners’ sugar. French women seem to be able to eat these without looking as if they’ve been caught in a snowstorm. I can’t.",
       "ingredients": [
         "coffee",
         "almond"
@@ -228,7 +228,7 @@
     {
       "key": "coffee-ginger",
       "name": "Coffee & Ginger",
-      "description": "In the late seventeenth century, English coffeehouses served their brews black with optional additions of ginger, clove, cinnamon or spearmint. To this day in the Yemen, ginger is a popular flavoring for a tea brewed with coffee husks. The combination is called qishr, and is short and golden, with a bite to make you wince over your bint al sahn, or honey cake. An espresso lover’s alternative to the milky gingerbread concoctions the coffee chains serve at Christmas time. See Ginger & Cinnamon,",
+      "description": "In the late seventeenth century, English coffeehouses served their brews black with optional additions of ginger, clove, cinnamon or spearmint. To this day in the Yemen, ginger is a popular flavoring for a tea brewed with coffee husks. The combination is called qishr, and is short and golden, with a bite to make you wince over your bint al sahn, or honey cake. An espresso lover’s alternative to the milky gingerbread concoctions the coffee chains serve at Christmas time. See Ginger & Cinnamon.",
       "ingredients": [
         "coffee",
         "ginger"
@@ -318,7 +318,7 @@
     {
       "key": "peanut-chicken",
       "name": "Peanut & Chicken",
-      "description": "The obsessively tidy may find comfort in the Sichuan dish of kung pao chicken, in which peanuts are paired with chicken, chilies and scallions cut into peanut-sized pieces. Stir-fried, everything bar the chilies takes on a uniform golden color, belying the contrast in the mouth of bland, soft chicken against crunchy, rich nuts in their spicy sauce. Cut 2 chicken breasts into half-inch squares and place in a mixture of 1 tbsp light soy sauce, 2 tsp Shaoxing wine, 2 tsp cornstarch and ½ tsp salt. Leave to marinate while you slice the white parts of 6 scallions into half-inch pieces, then do the same for 6 dried chilies (removing the seeds if you want to contain the heat). Combine 1 tbsp sugar, 1 tbsp black rice vinegar, 2 tbsp water, 1 tsp cornstarch, 1 tsp light soy sauce, 1 tsp oyster sauce and 1 tsp sesame oil, then set aside. Heat some peanut oil in a wok and add the chilies, taking care not to burn them. Add the chicken, brown it, then add 2 sliced garlic cloves, an inch of fresh ginger, finely chopped, and the scallions. Fry until the chicken is cooked through. Add the sauce and cook until thick and shiny. Then add a generous handful of unsalted roasted peanuts, give a quick stir and serve. You could use cashews instead, but peanuts are the more authentic choice. Chicken and cashew nuts has a special place in my heart—it was the first Chinese food I ever ate. When I came to describe it to my mother, my nine-year-old mind struggled to evoke the sheer unfamiliarity of it. How to describe a bean sprout? Or a water chestnut, with its odd, raw-potato crispness? Or the soft, salty gloop they came in? I’d never seen these things before. I still hadn’t seen them, in fact, as we’d eaten our takeout in a car, in a parking lot, after dark, the windows steamed up with egg-fried mist. “The rice had peas in it,” I managed. See also Peanut & Lamb,",
+      "description": "The obsessively tidy may find comfort in the Sichuan dish of kung pao chicken, in which peanuts are paired with chicken, chilies and scallions cut into peanut-sized pieces. Stir-fried, everything bar the chilies takes on a uniform golden color, belying the contrast in the mouth of bland, soft chicken against crunchy, rich nuts in their spicy sauce. Cut 2 chicken breasts into half-inch squares and place in a mixture of 1 tbsp light soy sauce, 2 tsp Shaoxing wine, 2 tsp cornstarch and ½ tsp salt. Leave to marinate while you slice the white parts of 6 scallions into half-inch pieces, then do the same for 6 dried chilies (removing the seeds if you want to contain the heat). Combine 1 tbsp sugar, 1 tbsp black rice vinegar, 2 tbsp water, 1 tsp cornstarch, 1 tsp light soy sauce, 1 tsp oyster sauce and 1 tsp sesame oil, then set aside. Heat some peanut oil in a wok and add the chilies, taking care not to burn them. Add the chicken, brown it, then add 2 sliced garlic cloves, an inch of fresh ginger, finely chopped, and the scallions. Fry until the chicken is cooked through. Add the sauce and cook until thick and shiny. Then add a generous handful of unsalted roasted peanuts, give a quick stir and serve. You could use cashews instead, but peanuts are the more authentic choice. Chicken and cashew nuts has a special place in my heart—it was the first Chinese food I ever ate. When I came to describe it to my mother, my nine-year-old mind struggled to evoke the sheer unfamiliarity of it. How to describe a bean sprout? Or a water chestnut, with its odd, raw-potato crispness? Or the soft, salty gloop they came in? I’d never seen these things before. I still hadn’t seen them, in fact, as we’d eaten our takeout in a car, in a parking lot, after dark, the windows steamed up with egg-fried mist. “The rice had peas in it,” I managed. See also Peanut & Lamb.",
       "ingredients": [
         "peanut",
         "chicken"
@@ -327,7 +327,7 @@
     {
       "key": "peanut-cinnamon",
       "name": "Peanut & Cinnamon",
-      "description": "Castries Crème is a peanut liqueur with a strong peanut-butter start, according to its maker, giving way to subtle notes of spicy cinnamon and brown sugar. See also Peanut & Apple,",
+      "description": "Castries Crème is a peanut liqueur with a strong peanut-butter start, according to its maker, giving way to subtle notes of spicy cinnamon and brown sugar. See also Peanut & Apple.",
       "ingredients": [
         "peanut",
         "cinnamon"
@@ -354,7 +354,7 @@
     {
       "key": "peanut-lamb",
       "name": "Peanut & Lamb",
-      "description": "In Bolivia they pair lamb with peanut in a soup or stew. In West Africa peanut and lamb might turn up in a mafe (see Peanut & Tomato, below) and in Thailand in a mussaman curry (see Peanut & Beef, *). Small pieces of lamb might be threaded onto a skewer, grilled and served with a peanut sauce in a Southeast Asian satay. The term “satay” refers to the technique of cooking food on a stick over charcoal, and doesn’t imply any particular flavor combination. In the West, we have come to expect satay accompanied by a peanut sauce, but in Indonesia it might come served with kecap manis or a mixture of tomato and chili. As to the satay itself, anything goes: lamb, goat, chicken, beef, seafood, minced duck, ox offal, water buffalo, turtle, tofu, or pretty much anything you can thread on a stick.",
+      "description": "In Bolivia they pair lamb with peanut in a soup or stew. In West Africa peanut and lamb might turn up in a mafe (see Peanut & Tomato, below) and in Thailand in a mussaman curry (see Peanut & Beef). Small pieces of lamb might be threaded onto a skewer, grilled and served with a peanut sauce in a Southeast Asian satay. The term “satay” refers to the technique of cooking food on a stick over charcoal, and doesn’t imply any particular flavor combination. In the West, we have come to expect satay accompanied by a peanut sauce, but in Indonesia it might come served with kecap manis or a mixture of tomato and chili. As to the satay itself, anything goes: lamb, goat, chicken, beef, seafood, minced duck, ox offal, water buffalo, turtle, tofu, or pretty much anything you can thread on a stick.",
       "ingredients": [
         "peanut",
         "lamb"
@@ -363,7 +363,7 @@
     {
       "key": "peanut-lime",
       "name": "Peanut & Lime",
-      "description": "Packets of peanuts flavored with lime, or lime and chili, are popular in Mexico, where you can also buy them fresh from a street vendor, fried in their skins in pork fat and scooped still hot into a cup with a squeeze of lime juice. Peanut and lime is also a very common pairing in Thailand and Vietnam, where both are used to garnish noodle dishes, soups and salads. Like the vinegar in Nigella Lawson’s “Rainbow Room” salad (see Peanut & Carrot, *), the astringent juice provides a great counterpoint to the fattiness of the nuts.",
+      "description": "Packets of peanuts flavored with lime, or lime and chili, are popular in Mexico, where you can also buy them fresh from a street vendor, fried in their skins in pork fat and scooped still hot into a cup with a squeeze of lime juice. Peanut and lime is also a very common pairing in Thailand and Vietnam, where both are used to garnish noodle dishes, soups and salads. Like the vinegar in Nigella Lawson’s “Rainbow Room” salad (see Peanut & Carrot), the astringent juice provides a great counterpoint to the fattiness of the nuts.",
       "ingredients": [
         "peanut",
         "lime"
@@ -390,7 +390,7 @@
     {
       "key": "peanut-vanilla",
       "name": "Peanut & Vanilla",
-      "description": "I had a happy childhood, but it might have been a deal happier if snow-white, vanilla-flavored Marshmallow Fluff had been available in Hampshire. I could have demanded, or even made, fluffernutter sandwiches. One slice of (white) bread is spread with the fluff, the other with peanut butter, before they’re pressed together and sliced. In season four of The Sopranos, Christopher Moltisanti asks his mother to make one and she refuses. Look how he ends up. MEATY Chicken Pork Black Pudding Liver Beef Lamb Chicken Chicken has a reputation for being bland—the magnolia of foods—and yet standing up to 40 cloves of garlic (see Garlic & Chicken, *), or to big flavors like rosemary, thyme and lemon, takes some serious meatiness. The well-exercised joints—legs, thighs—are the tastiest, even more so when cooked skin-on and bone-in. It’s the skinless, boneless breast meat, especially from intensively farmed birds, that has earned chicken its pale reputation. It’s like a sort of dry tofu for carnivores. The best that can be said of it is that it adds bite to dishes and doesn’t get in the way of more interesting flavors in a sauce—salty, sweet, nutty, fruity, spicy, even fishy. This chapter also touches on turkey, goose, quail and the odd game bird. And swan.",
+      "description": "I had a happy childhood, but it might have been a deal happier if snow-white, vanilla-flavored Marshmallow Fluff had been available in Hampshire. I could have demanded, or even made, fluffernutter sandwiches. One slice of (white) bread is spread with the fluff, the other with peanut butter, before they’re pressed together and sliced. In season four of The Sopranos, Christopher Moltisanti asks his mother to make one and she refuses. Look how he ends up. MEATY Chicken Pork Black Pudding Liver Beef Lamb Chicken Chicken has a reputation for being bland—the magnolia of foods—and yet standing up to 40 cloves of garlic (see Garlic & Chicken), or to big flavors like rosemary, thyme and lemon, takes some serious meatiness. The well-exercised joints—legs, thighs—are the tastiest, even more so when cooked skin-on and bone-in. It’s the skinless, boneless breast meat, especially from intensively farmed birds, that has earned chicken its pale reputation. It’s like a sort of dry tofu for carnivores. The best that can be said of it is that it adds bite to dishes and doesn’t get in the way of more interesting flavors in a sauce—salty, sweet, nutty, fruity, spicy, even fishy. This chapter also touches on turkey, goose, quail and the odd game bird. And swan.",
       "ingredients": [
         "peanut",
         "vanilla"
@@ -426,7 +426,7 @@
     {
       "key": "chicken-chili",
       "name": "Chicken & Chili",
-      "description": "The Portuguese went to Mozambique and came back with chicken peri peri (or piri piri), a simple dish of flame-grilled chicken marinated in oil, chili, salt and citrus juice. Peri peri is a generic African word for chili, but usually refers to the hot, simply flavored bird’s eye variety. Having taken to the dish themselves, the Portuguese exported it to their colonies, including Goa, where it’s particularly popular. The peri peri diaspora has been accelerated in recent years by the South African chain, Nando’s, which, spotting the mass-market appeal of chicken that can make tears run down your cheeks, has opened restaurants in five continents since 1987. See also Ginger & Chili, *, and Peanut & Chicken,",
+      "description": "The Portuguese went to Mozambique and came back with chicken peri peri (or piri piri), a simple dish of flame-grilled chicken marinated in oil, chili, salt and citrus juice. Peri peri is a generic African word for chili, but usually refers to the hot, simply flavored bird’s eye variety. Having taken to the dish themselves, the Portuguese exported it to their colonies, including Goa, where it’s particularly popular. The peri peri diaspora has been accelerated in recent years by the South African chain, Nando’s, which, spotting the mass-market appeal of chicken that can make tears run down your cheeks, has opened restaurants in five continents since 1987. See also Ginger & Chili, and Peanut & Chicken,",
       "ingredients": [
         "chicken",
         "chili"
@@ -561,7 +561,7 @@
     {
       "key": "pork-anise",
       "name": "Pork & Anise",
-      "description": "How long have you got? Three hours? Braise a 4 lb piece of pork belly in the aromatic stock ingredients given in Anise & White Fish, *: put the pork (in one piece) in an ovenproof pot with a tight-fitting lid, add 2 quarts of water, bring slowly to the boil and, at a low simmer, skim the scum until it desists. Stir in all the other ingredients, cover and transfer to the oven. Cook at 275°F for 2–3 hours. It is ready when the meat yields easily to a skewer. Set the meat aside while you simmer the sauce on the stovetop to reduce it. Serve the meat in pieces with white rice, the sauce and some sort of freshening garnish like shredded scallions or cilantro. One hour? Stud a pork tenderloin with garlic, brush with olive oil, sprinkle over 1 tsp crushed fennel seeds and roast in the oven at 425°F for about 30 minutes, maybe with some sliced fennel bulb underneath the meat. Half an hour? Make a pasta sauce of delicious sweet Italian sausages—see Pork & Tomato, Five minutes? Unwrap the lacy, rose-pink slices of fennel-dotted finocchiona that you bought to lay on homemade pizza and fold them into different shapes as you eat them all, one by one.",
+      "description": "How long have you got? Three hours? Braise a 4 lb piece of pork belly in the aromatic stock ingredients given in Anise & White Fish, put the pork (in one piece) in an ovenproof pot with a tight-fitting lid, add 2 quarts of water, bring slowly to the boil and, at a low simmer, skim the scum until it desists. Stir in all the other ingredients, cover and transfer to the oven. Cook at 275°F for 2–3 hours. It is ready when the meat yields easily to a skewer. Set the meat aside while you simmer the sauce on the stovetop to reduce it. Serve the meat in pieces with white rice, the sauce and some sort of freshening garnish like shredded scallions or cilantro. One hour? Stud a pork tenderloin with garlic, brush with olive oil, sprinkle over 1 tsp crushed fennel seeds and roast in the oven at 425°F for about 30 minutes, maybe with some sliced fennel bulb underneath the meat. Half an hour? Make a pasta sauce of delicious sweet Italian sausages—see Pork & Tomato, Five minutes? Unwrap the lacy, rose-pink slices of fennel-dotted finocchiona that you bought to lay on homemade pizza and fold them into different shapes as you eat them all, one by one.",
       "ingredients": [
         "pork",
         "anise"
@@ -597,7 +597,7 @@
     {
       "key": "pork-celery",
       "name": "Pork & Celery",
-      "description": "Some people detect an anise or fennel quality in celery, and it certainly shares those flavors’ affinity for pork. Celery seed is used extensively in charcuterie, liver sausages and meatloaf. The stalks of celery are braised with cubed pork, onion, white wine and stock, and thickened by avgolémono (see Egg & Lemon, *) in the simple, savory Greek stew, hoirino me selino. See also Prosciutto & Celery,",
+      "description": "Some people detect an anise or fennel quality in celery, and it certainly shares those flavors’ affinity for pork. Celery seed is used extensively in charcuterie, liver sausages and meatloaf. The stalks of celery are braised with cubed pork, onion, white wine and stock, and thickened by avgolémono (see Egg & Lemon) in the simple, savory Greek stew, hoirino me selino. See also Prosciutto & Celery,",
       "ingredients": [
         "pork",
         "celery"
@@ -640,11 +640,11 @@
       ]
     },
     {
-      "key": "pudding-egg",
-      "name": "Pudding & Egg,",
-      "description": "*.",
+      "key": "black-pudding-egg",
+      "name": "Black Pudding & Egg",
+      "description": "Terence Stamp and Julie Christie. Very English. And, like Terry, black pudding consorts with the best of them these days, having left the confines of the greasy spoon for the swank expanses of Michelin-starred restaurants, where it hangs out with scallops and fancy salad leaves. If you’re in a mood to make something fiddly, it’s fun to fill ravioli with black pudding and a soft egg yolk that breaks when you cut into it. Serve with sage butter. For a more down-to-earth take on the combination, mix 1 part black pudding with 2 parts sausage meat for deliciously dark Scotcheggs. See Pork & Egg, for the Scotch egg recipe.",
       "ingredients": [
-        "pudding",
+         "black-pudding",
         "egg"
       ]
     },
@@ -739,11 +739,11 @@
       ]
     },
     {
-      "key": "pudding-pork",
-      "name": "Pudding & Pork,",
-      "description": "*.",
+      "key": "black-pudding-pork",
+      "name": "Black Pudding & Pork",
+      "description": "The next time a friend goes to Spain, tell them to forget about the straw donkey and bring you back a bag of fabes. Fabes are big white beans—bigger than butter or lima beans. Bigger, in fact, than a woodsman’s thumbs. They’re heaven, each a perfect mouthful of soft, beany purée flavored with whatever rich stock they’ve been cooked in. If your friend forgets, butter beans or limas will do fine for this Asturian dish called fabada. Soak 1 lb large, dried white beans in cold water overnight. The next day, put them in a roomy pan with a sliced Spanish onion and 3 chopped garlic cloves, cover with water and bring to the boil, skimming as necessary. Then add ½ lb whole morcilla and ½ lb chorizo sausages (having pricked them a few times to prevent them bursting), ½ lb pork belly slices and 3 smoked bacon slices. Pour in extra boiling water to cover and, once it starts bubbling, reduce to a low heat and simmer for about 3 hours. Top up the water if it drops below the ingredient line (which it will: this is a thirsty stew). Agitate the pan now and then to stop things sticking—stirring will break up your precious ingredients. They’ll break up anyway, to an extent, but you don’t want this too mushy. In the last hour, taste from time to time and add salt if necessary. Cut the meat into bite-sized portions and serve.",
       "ingredients": [
-        "pudding",
+        "black-pudding",
         "pork"
       ]
     },
@@ -759,7 +759,7 @@
     {
       "key": "black-pudding-egg",
       "name": "Black Pudding & Egg",
-      "description": "Terence Stamp and Julie Christie. Very English. And, like Terry, black pudding consorts with the best of them these days, having left the confines of the greasy spoon for the swank expanses of Michelin- starred restaurants, where it hangs out with scallops and fancy salad leaves. If you’re in a mood to make something fiddly, it’s fun to fill ravioli with black pudding and a soft egg yolk that breaks when you cut into it. Serve with sage butter. For a more down-to-earth take on the combination, mix 1 part black pudding with 2 parts sausage meat for deliciously dark Scotch eggs. See Pork & Egg, *, for the Scotch egg recipe.",
+      "description": "Terence Stamp and Julie Christie. Very English. And, like Terry, black pudding consorts with the best of them these days, having left the confines of the greasy spoon for the swank expanses of Michelin- starred restaurants, where it hangs out with scallops and fancy salad leaves. If you’re in a mood to make something fiddly, it’s fun to fill ravioli with black pudding and a soft egg yolk that breaks when you cut into it. Serve with sage butter. For a more down-to-earth take on the combination, mix 1 part black pudding with 2 parts sausage meat for deliciously dark Scotch eggs. See Pork & Egg, for the Scotch egg recipe.",
       "ingredients": [
         "black-pudding",
         "egg"
@@ -1217,8 +1217,8 @@
     },
     {
       "key": "potato-rutabaga",
-      "name": "Potato & Rutabaga,",
-      "description": "*.",
+      "name": "Potato & Rutabaga",
+      "description": "A combination of mashed potato and rutabaga is called clapshot. Mix 1:1 and add plenty of butter, plus either chives or some crisp fried onion. Conjoined but not combined, “neeps and tatties” are the essential side dish for haggis. The tatties, or potatoes, are mashed with butter, and cozy up to the haggis’s mellow sheepishness, while the neeps, or rutabaga, are bolstered in their natural spiciness by nutmeg, answering the spicing of the meat.",
       "ingredients": [
         "potato",
         "rutabaga"
@@ -1308,7 +1308,7 @@
     {
       "key": "goat-cheese-garlic",
       "name": "Goat Cheese & Garlic",
-      "description": "A goat cheese and garlic pizza has been on the menu at London’s Orso restaurant for over twenty years. The sweet flavor of the garlic takes the edge off the sharpness of the cheese. It’s quite a mouthful, but the pizza base is light and crisp and the whole thing small enough not entirely to preclude a secondo. Make something similar by spreading a small amount of the tomato sauce in Garlic & Basil, *, on a pizza base and decorating it with thin slices of goat cheese. While the oven is warming up, put some unpeeled garlic cloves in it on a roasting tray; by the time the oven is hot, they’ll be lightly cooked. Scatter them on the pizza and bake it at 450°F for 10 minutes. If your tolerance for outlandishly pungent flavors is high, you may enjoy Foudjou, a potted French combination of fresh and older grated goat cheese with garlic, herbs, brandy and olive oil. It’s kept in a crockery jar and left to mature for a few months, after which it’s eaten spread on French bread or baked potatoes.",
+      "description": "A goat cheese and garlic pizza has been on the menu at London’s Orso restaurant for over twenty years. The sweet flavor of the garlic takes the edge off the sharpness of the cheese. It’s quite a mouthful, but the pizza base is light and crisp and the whole thing small enough not entirely to preclude a secondo. Make something similar by spreading a small amount of the tomato sauce in Garlic & Basil, on a pizza base and decorating it with thin slices of goat cheese. While the oven is warming up, put some unpeeled garlic cloves in it on a roasting tray; by the time the oven is hot, they’ll be lightly cooked. Scatter them on the pizza and bake it at 450°F for 10 minutes. If your tolerance for outlandishly pungent flavors is high, you may enjoy Foudjou, a potted French combination of fresh and older grated goat cheese with garlic, herbs, brandy and olive oil. It’s kept in a crockery jar and left to mature for a few months, after which it’s eaten spread on French bread or baked potatoes.",
       "ingredients": [
         "goat-cheese",
         "garlic"
@@ -1353,7 +1353,7 @@
     {
       "key": "goat-cheese-walnut",
       "name": "Goat Cheese & Walnut",
-      "description": "There’s a Persian place called Patogh off the Edgware Road in London that just might be my favorite restaurant anywhere. It serves chelow kebabs (see Lamb & Saffron, *) and enormous, cratered moonscapes of bread, hot from the oven and scattered with toasted sesame seeds. Walk in the door and the aroma of charring meat and baking bread will make the temptation of a starter irresistible. Paneer is a white tablet of feta, as smooth as a bar of Ivory soap and usually scattered with crisp walnuts. It’s generally accompanied by sabzi, a thicket of fresh herbs, to offset its richness. There’ll be plenty of mint, plus tarragon and dill, and bulbous scallions and, nestled somewhere among the sprigs and leaves, little radishes, like baby robins in their nest. Quite apart from the heavenly contrast of freshness and salt, the chance to forage and eat with your hands makes this a fun and very easy appetizer or lunch to serve at home.",
+      "description": "There’s a Persian place called Patogh off the Edgware Road in London that just might be my favorite restaurant anywhere. It serves chelow kebabs (see Lamb & Saffron) and enormous, cratered moonscapes of bread, hot from the oven and scattered with toasted sesame seeds. Walk in the door and the aroma of charring meat and baking bread will make the temptation of a starter irresistible. Paneer is a white tablet of feta, as smooth as a bar of Ivory soap and usually scattered with crisp walnuts. It’s generally accompanied by sabzi, a thicket of fresh herbs, to offset its richness. There’ll be plenty of mint, plus tarragon and dill, and bulbous scallions and, nestled somewhere among the sprigs and leaves, little radishes, like baby robins in their nest. Quite apart from the heavenly contrast of freshness and salt, the chance to forage and eat with your hands makes this a fun and very easy appetizer or lunch to serve at home.",
       "ingredients": [
         "goat-cheese",
         "walnut"
@@ -1452,7 +1452,7 @@
     {
       "key": "blue-cheese-butternut-squash",
       "name": "Blue Cheese & Butternut Squash",
-      "description": "Pumpkin ravioli are often served with a Gorgonzola sauce (see Blue Cheese & Sage, *). The complex, salty cheese makes a striking contrast to the dumb sweetness of the squash, particularly if you use a bumptious piccante Gorgonzola rather than the milder variants sometimes referred to as dolce. Alternatively try roasting small cubes of butternut squash and piling them on doorsteps of toast. Dot with Gorgonzola and blast under the grill. Serve with a glass of German Spätlese, a wine with a fair amount of residual sugar, which would work well with the caramelized squash and contrast nicely with the salty sharpness of the cheese.",
+      "description": "Pumpkin ravioli are often served with a Gorgonzola sauce (see Blue Cheese & Sage). The complex, salty cheese makes a striking contrast to the dumb sweetness of the squash, particularly if you use a bumptious piccante Gorgonzola rather than the milder variants sometimes referred to as dolce. Alternatively try roasting small cubes of butternut squash and piling them on doorsteps of toast. Dot with Gorgonzola and blast under the grill. Serve with a glass of German Spätlese, a wine with a fair amount of residual sugar, which would work well with the caramelized squash and contrast nicely with the salty sharpness of the cheese.",
       "ingredients": [
         "blue-cheese",
         "butternut-squash"
@@ -1479,7 +1479,7 @@
     {
       "key": "blue-cheese-chicken",
       "name": "Blue Cheese & Chicken",
-      "description": "Paired with Buffalo chicken wings—see Celery & Blue Cheese, *—but I think the richness of the combination is better diluted in a salad. Prepare a blue cheese dressing by thoroughly mixing1/3 cup mayonnaise, ½ cup sour cream, 2 oz chopped blue cheese, 1 tbsp lemon juice, 2 tbsp parsley, 1 crushed garlic clove and some seasoning. Cool in the fridge while you slice 2 celery stalks into matchsticks. Tear Cos lettuce leaves as you would for a Caesar salad. Cut 4 boneless, skinless chicken breasts into slices, dip in seasoned flour and fry in a mixture of peanut oil and butter. When the chicken is cooked, toss while still hot in a warmed mixture of 2 tbsp butter and 4 tbsp of hot sauce—Frank’s RedHot if you can get it, but anything nice and fiery will do. In a large bowl, toss the leaves and celery in the cold dressing and pile the chicken onto a platter. Serve with a glass of IPA or a German wheat beer.",
+      "description": "Paired with Buffalo chicken wings—see Celery & Blue Cheese, but I think the richness of the combination is better diluted in a salad. Prepare a blue cheese dressing by thoroughly mixing1/3 cup mayonnaise, ½ cup sour cream, 2 oz chopped blue cheese, 1 tbsp lemon juice, 2 tbsp parsley, 1 crushed garlic clove and some seasoning. Cool in the fridge while you slice 2 celery stalks into matchsticks. Tear Cos lettuce leaves as you would for a Caesar salad. Cut 4 boneless, skinless chicken breasts into slices, dip in seasoned flour and fry in a mixture of peanut oil and butter. When the chicken is cooked, toss while still hot in a warmed mixture of 2 tbsp butter and 4 tbsp of hot sauce—Frank’s RedHot if you can get it, but anything nice and fiery will do. In a large bowl, toss the leaves and celery in the cold dressing and pile the chicken onto a platter. Serve with a glass of IPA or a German wheat beer.",
       "ingredients": [
         "blue-cheese",
         "chicken"
@@ -1515,7 +1515,7 @@
     {
       "key": "blue-cheese-pear",
       "name": "Blue Cheese & Pear",
-      "description": "The gentler flavors of pear can be lost with some blue cheeses, but Fourme d’Ambert is at the milder end of the scale. It’s sweet and milky, with a mild mustiness that comes from its aging in caves, and is injected with a sweet wine just detectable to the palate. You might otherwise find blue cheese and pear combined in a salad (see Pear & Walnut, *), or in a blue cheese fondue served with slices of pear, figs and walnut bread.",
+      "description": "The gentler flavors of pear can be lost with some blue cheeses, but Fourme d’Ambert is at the milder end of the scale. It’s sweet and milky, with a mild mustiness that comes from its aging in caves, and is injected with a sweet wine just detectable to the palate. You might otherwise find blue cheese and pear combined in a salad (see Pear & Walnut), or in a blue cheese fondue served with slices of pear, figs and walnut bread.",
       "ingredients": [
         "blue-cheese",
         "pear"
@@ -1596,7 +1596,7 @@
     {
       "key": "hard-cheese-banana",
       "name": "Hard Cheese & Banana",
-      "description": "Comté is made in the Alps with raw cow’s milk and is the most popular cheese in France. When young, it has flavors of fresh hazelnut, dried apricot, soft caramel and boiled milk; when fully mature, according to the Comté cheese assocation, it has “rich, persistent walnut, hazelnut, chestnut, grilled almond, melted butter and spice flavors softened by hints of matured cream or citrus fruits.” Notes of leather, white chocolate and prune may also be apparent. Try the Comté representative’s recommendation of white bread topped with sliced banana, sliced Comté and a pinch of Espelette pepper (more about that in Oily Fish & Chili, *), grilled for a few minutes until the cheese has melted. The banana, they say, helps bring out the cheese’s multitude of flavors, whereas the chili adds “a final hot, persistent touch.”",
+      "description": "Comté is made in the Alps with raw cow’s milk and is the most popular cheese in France. When young, it has flavors of fresh hazelnut, dried apricot, soft caramel and boiled milk; when fully mature, according to the Comté cheese assocation, it has “rich, persistent walnut, hazelnut, chestnut, grilled almond, melted butter and spice flavors softened by hints of matured cream or citrus fruits.” Notes of leather, white chocolate and prune may also be apparent. Try the Comté representative’s recommendation of white bread topped with sliced banana, sliced Comté and a pinch of Espelette pepper (more about that in Oily Fish & Chili), grilled for a few minutes until the cheese has melted. The banana, they say, helps bring out the cheese’s multitude of flavors, whereas the chili adds “a final hot, persistent touch.”",
       "ingredients": [
         "hard-cheese",
         "banana"
@@ -1911,7 +1911,7 @@
     {
       "key": "mushroom-dill",
       "name": "Mushroom & Dill",
-      "description": "In Russia they call the porcini the tsar of mushrooms. Pair it with pine-scented dill and you’ll have a dish to make you yearn for the forests of Siberia. Chopped mushrooms are stewed with dill, salt and pepper, mixed with butter and sour cream and stuffed into Eastern European dumplings called pirozhki or pierogi. Or they’re cooked in the style described in Mushroom & Anise, *, and served with rice or boiled potatoes and a glass of chilled vodka. According to David Thompson, dill is paired with mushrooms in curries from northeastern Thailand, near the border with the dill-loving Laotians.",
+      "description": "In Russia they call the porcini the tsar of mushrooms. Pair it with pine-scented dill and you’ll have a dish to make you yearn for the forests of Siberia. Chopped mushrooms are stewed with dill, salt and pepper, mixed with butter and sour cream and stuffed into Eastern European dumplings called pirozhki or pierogi. Or they’re cooked in the style described in Mushroom & Anise, and served with rice or boiled potatoes and a glass of chilled vodka. According to David Thompson, dill is paired with mushrooms in curries from northeastern Thailand, near the border with the dill-loving Laotians.",
       "ingredients": [
         "mushroom",
         "dill"
@@ -1965,7 +1965,7 @@
     {
       "key": "mushroom-oily-fish",
       "name": "Mushroom & Oily Fish",
-      "description": "The forest-floor mustiness of mushroom particularly suits the earthy flavors of freshwater oily fish. A finely chopped crumb of shiitake brings out the best in a salmon fillet. Salmon is also paired with chopped mushrooms (and rice) in coulibiac, a French puff pastry dish descended from kulebjaka, a Russian pie made with yeast pastry (although not always containing fish or mushrooms). Antonio Carluccio considers chanterelles particularly good with red mullet. He marinates the fish fillets in olive oil, lime juice and seasoning before frying them, skin- side first. If you’re trying this at home, serve the mushrooms on the side, cooking them as per the recipe in Mushroom & Anise, *, but using shallots and parsley instead of garlic and tarragon. I’d serve mackerel fillets the same way, except I’d leave out the cream and give both fish and mushrooms a quick squeeze of lemon.",
+      "description": "The forest-floor mustiness of mushroom particularly suits the earthy flavors of freshwater oily fish. A finely chopped crumb of shiitake brings out the best in a salmon fillet. Salmon is also paired with chopped mushrooms (and rice) in coulibiac, a French puff pastry dish descended from kulebjaka, a Russian pie made with yeast pastry (although not always containing fish or mushrooms). Antonio Carluccio considers chanterelles particularly good with red mullet. He marinates the fish fillets in olive oil, lime juice and seasoning before frying them, skin- side first. If you’re trying this at home, serve the mushrooms on the side, cooking them as per the recipe in Mushroom & Anise, but using shallots and parsley instead of garlic and tarragon. I’d serve mackerel fillets the same way, except I’d leave out the cream and give both fish and mushrooms a quick squeeze of lemon.",
       "ingredients": [
         "mushroom",
         "oily-fish"
@@ -2199,7 +2199,7 @@
     {
       "key": "cumin-washed-rind-cheese",
       "name": "Cumin & Washed-rind Cheese",
-      "description": "Cumin seeds are the classic partnership for Munster cheese. So classic, in fact, that you can buy Munster already encrusted or riddled with the seeds, and there are bakeries in France that make cumin bread specifically to go with it. In its homeland of Alsace, Munster is served with boiled potatoes and a pile of roasted cumin seeds—a very macho trio, redeemed by the company of a delicately feminine (and local) Gewürtztraminer white wine. Try other washed-rind cheeses with cumin, too. At Galvin at Windows in London, they serve Stinking Bishop with a Jersey Royal potato salad and a cumin tuile. Or follow the recipe for crackers in Washed-rind Cheese & Anise, *, using the same amount of cumin seeds in place of fennel. Beet An unlikely sort of vegetable: dense, bluntly sweet, needing two hours’ boiling, with more than a hint of the garden shed in its flavor and a habit of bleeding over everything. And yet neither golden beets nor the pretty pink and white tie-dyed Chioggia varieties have posed much threat to the prevalence of traditional beets, crimson as a Russian doll’s cheeks. The secret of beet’s success is its strange combination of sweetness and earthiness, which sets off ingredients that are predominantly sour, salty, or both, like goat cheese. The flavor of beet is also found in its leaves, which can be used in salads or cooked like spinach.",
+      "description": "Cumin seeds are the classic partnership for Munster cheese. So classic, in fact, that you can buy Munster already encrusted or riddled with the seeds, and there are bakeries in France that make cumin bread specifically to go with it. In its homeland of Alsace, Munster is served with boiled potatoes and a pile of roasted cumin seeds—a very macho trio, redeemed by the company of a delicately feminine (and local) Gewürtztraminer white wine. Try other washed-rind cheeses with cumin, too. At Galvin at Windows in London, they serve Stinking Bishop with a Jersey Royal potato salad and a cumin tuile. Or follow the recipe for crackers in Washed-rind Cheese & Anise, using the same amount of cumin seeds in place of fennel. Beet An unlikely sort of vegetable: dense, bluntly sweet, needing two hours’ boiling, with more than a hint of the garden shed in its flavor and a habit of bleeding over everything. And yet neither golden beets nor the pretty pink and white tie-dyed Chioggia varieties have posed much threat to the prevalence of traditional beets, crimson as a Russian doll’s cheeks. The secret of beet’s success is its strange combination of sweetness and earthiness, which sets off ingredients that are predominantly sour, salty, or both, like goat cheese. The flavor of beet is also found in its leaves, which can be used in salads or cooked like spinach.",
       "ingredients": [
         "cumin",
         "washed-rind-cheese"
@@ -2298,7 +2298,7 @@
     {
       "key": "potato-cabbage",
       "name": "Potato & Cabbage",
-      "description": "In Ireland, mashed potato + kale or cabbage = colcannon. The Portuguese make a similarly unadorned dish, a soup called caldo verde. This is a rustic blend of potatoes and onions with cabbage, often made even less decorative by the addition of a ragged hunk of chorizo. Originally from the Minho region in the north, caldo verde is now something of a national dish and is equally popular in Brazil. Try it and you’ll see why: high-quality potatoes are used, and the Galician cabbage, with its wide, kale-like leaves, gives the soup a dark, serious depth. Try making it anywhere else and you’d be advised to use floury, rather than waxy potatoes—they need to fall apart and thicken the broth. Galician cabbage can be hard to come by outside Portugal, and collard greens, spring greens or kai-lan (Chinese broccoli) can be used instead. Peel 2 lb floury potatoes, cut into chunks and bring to the boil in 6 cups salted water. Simmer until tender, then roughly mash them into the water and bring back to the boil. Add ½ lb finely chopped greens and cook for about 10 minutes. If you like the idea of the sausage, put it in with the potatoes, remove it at the mashing stage and cut it into chunks, then return it to the soup with the greens. See also the introduction to Broccoli, *, and Cabbage & Onion,",
+      "description": "In Ireland, mashed potato + kale or cabbage = colcannon. The Portuguese make a similarly unadorned dish, a soup called caldo verde. This is a rustic blend of potatoes and onions with cabbage, often made even less decorative by the addition of a ragged hunk of chorizo. Originally from the Minho region in the north, caldo verde is now something of a national dish and is equally popular in Brazil. Try it and you’ll see why: high-quality potatoes are used, and the Galician cabbage, with its wide, kale-like leaves, gives the soup a dark, serious depth. Try making it anywhere else and you’d be advised to use floury, rather than waxy potatoes—they need to fall apart and thicken the broth. Galician cabbage can be hard to come by outside Portugal, and collard greens, spring greens or kai-lan (Chinese broccoli) can be used instead. Peel 2 lb floury potatoes, cut into chunks and bring to the boil in 6 cups salted water. Simmer until tender, then roughly mash them into the water and bring back to the boil. Add ½ lb finely chopped greens and cook for about 10 minutes. If you like the idea of the sausage, put it in with the potatoes, remove it at the mashing stage and cut it into chunks, then return it to the soup with the greens. See also the introduction to Broccoli, and Cabbage & Onion,",
       "ingredients": [
         "potato",
         "cabbage"
@@ -2496,7 +2496,7 @@
     {
       "key": "celery-lamb",
       "name": "Celery & Lamb",
-      "description": "In Persian cooking, celery and lamb are combined in a khoresh much like the one given in Rhubarb & Lamb, *, except that the celery is fried with the herbs before being added to the meat. In Turkey and Greece, celery and lamb are stewed in a lemon sauce. At his restaurant in Langen, Germany, chef Juan Amador makes a dish of Aragon lamb cooked with celeriac, coffee and walnuts.",
+      "description": "In Persian cooking, celery and lamb are combined in a khoresh much like the one given in Rhubarb & Lamb, except that the celery is fried with the herbs before being added to the meat. In Turkey and Greece, celery and lamb are stewed in a lemon sauce. At his restaurant in Langen, Germany, chef Juan Amador makes a dish of Aragon lamb cooked with celeriac, coffee and walnuts.",
       "ingredients": [
         "celery",
         "lamb"
@@ -2649,7 +2649,7 @@
     {
       "key": "caper-beet",
       "name": "Caper & Beet",
-      "description": "Sugary beets and mustardy capers make for a kind of honey- mustard combination. They’re mixed into minced beef, cooked potato and onion and fried in patties in the popular Swedish dish, biff à la Lindström (not unlike the labskaus or red flannel hash discussed in Beef & Beet, *). Add rinsed capers to an olive oil and red wine vinegar dressing for beet and goat cheese salad.",
+      "description": "Sugary beets and mustardy capers make for a kind of honey- mustard combination. They’re mixed into minced beef, cooked potato and onion and fried in patties in the popular Swedish dish, biff à la Lindström (not unlike the labskaus or red flannel hash discussed in Beef & Beet). Add rinsed capers to an olive oil and red wine vinegar dressing for beet and goat cheese salad.",
       "ingredients": [
         "caper",
         "beet"
@@ -2676,7 +2676,7 @@
     {
       "key": "caper-lemon",
       "name": "Caper & Lemon",
-      "description": "Could wake the dead. Stir them into mayonnaise or combine them in a dressing for smoked salmon or fried fish. Or make more of a fuss of their salty acidity by cooking lemon and caper spaghetti. Follow the recipe in Lemon & Basil, *, substituting 1 tbsp rinsed capers for the basil. See also Caper & Anchovy,",
+      "description": "Could wake the dead. Stir them into mayonnaise or combine them in a dressing for smoked salmon or fried fish. Or make more of a fuss of their salty acidity by cooking lemon and caper spaghetti. Follow the recipe in Lemon & Basil, substituting 1 tbsp rinsed capers for the basil. See also Caper & Anchovy,",
       "ingredients": [
         "caper",
         "lemon"
@@ -2693,8 +2693,8 @@
     },
     {
       "key": "garlic-basil",
-      "name": "Garlic & Basil,",
-      "description": "*, for a good one), then scatter over thin slices of red onion, canned tuna, anchovies, olives and capers. Bake for 10 minutes at 450°F.",
+      "name": "Garlic & Basil",
+      "description": "The effect that a few garlic cloves and some basil leaves have on canned tomatoes is nothing short of miraculous. Essentially they pull the flavors of the tomato in opposite directions, stretching it out to its fullest potential. At one end of the spectrum, garlic picks up on the strong dimethyl sulfide flavor of canned tomato, taking it further in a savory vegetal direction; at the other, basil replaces the green, slightly grassy flavors that tomatoes lose in the canning process, lightening and freshening the sauce. Roughly chop 4 or 5 garlic cloves and soften them in olive oil. When they’ve taken on a little color, add 4 cans of whole plum tomatoes and a generous handful of roughly torn basil leaves. Break up the tomatoes, season and bring to the boil. Remove from the heat and pass through a sieve, working the mixture with a wooden spoon. Discard the garlicky, basilly tomato pulp and pour the sauce back in the pan. Bring to a simmer and let it reduce until it starts plopping like a hot swamp—it should be roughly the consistency of ketchup. Use for pasta or pizza. Gets really heavenly if you keep any excess in the fridge overnight with a couple of fresh basil leaves in it.",
       "ingredients": [
         "garlic",
         "basil"
@@ -2703,7 +2703,7 @@
     {
       "key": "caper-potato",
       "name": "Caper & Potato",
-      "description": "Capers like to razz up mild flavors and cut through fat. They’re good in a Mediterranean potato salad (see Potato & Tomato, *), can be added to skordalia (see Potato & Garlic, *) or served with hot (especially sautéed) potatoes. It’s worth remembering to add the buds to the cold oil and bring them up to heat. Tossed into hot fat, they’re in danger of becoming tiny, briny incendiary devices. Note that long cooking intensifies the flavor of capers. In Greece, the leaves of the caper bush are eaten with potatoes and with fish. They have a more mustardy-thyme flavor than the buds. See also Saffron & Potato,",
+      "description": "Capers like to razz up mild flavors and cut through fat. They’re good in a Mediterranean potato salad (see Potato & Tomato), can be added to skordalia (see Potato & Garlic) or served with hot (especially sautéed) potatoes. It’s worth remembering to add the buds to the cold oil and bring them up to heat. Tossed into hot fat, they’re in danger of becoming tiny, briny incendiary devices. Note that long cooking intensifies the flavor of capers. In Greece, the leaves of the caper bush are eaten with potatoes and with fish. They have a more mustardy-thyme flavor than the buds. See also Saffron & Potato,",
       "ingredients": [
         "caper",
         "potato"
@@ -2784,7 +2784,7 @@
     {
       "key": "horseradish-potato",
       "name": "Horseradish & Potato",
-      "description": "Season mash to taste with frisky, fibrous horseradish for a fresher thatch on your cottage pie. Or use horseradish mayonnaise— see Horseradish & Bacon, *—in a potato salad to accompany smoked salmon, mackerel or trout.",
+      "description": "Season mash to taste with frisky, fibrous horseradish for a fresher thatch on your cottage pie. Or use horseradish mayonnaise— see Horseradish & Bacon, -in a potato salad to accompany smoked salmon, mackerel or trout.",
       "ingredients": [
         "horseradish",
         "potato"
@@ -2891,8 +2891,8 @@
     },
     {
       "key": "chili-mint",
-      "name": "Chili & Mint,",
-      "description": "*.",
+      "name": "Chili & Mint",
+      "description": "Vada pav, a popular fast-food snack indigenous to Bombay, is essentially a patty of mashed potato combined with onion and spices, deep-fried in chickpea batter and spread with a vibrant chutney made of mint leaves ground with fresh green chilies, lemon juice and salt. It comes in a soft white roll. Chili-mint jelly is delicious, and easy to make at home: simply add a couple of finely chopped jalapeños to a standard mint jelly recipe.",
       "ingredients": [
         "chili",
         "mint"
@@ -3216,7 +3216,7 @@
     {
       "key": "rutabaga-nutmeg",
       "name": "Rutabaga & Nutmeg",
-      "description": "Rutabaga is thought to be a hybrid of cabbage and turnip, and has inherited its parents’ weakness for nutmeg. In Scotland, nutmeg is often used to season buttery mashed rutabaga, known as neeps. Farther north, the Finnish do something similar in a dish called lanttulaatikko, except the mash is creamier and it’s served with ham or pork. Neither version is better than the other, unless you’re playing Scrabble. See also Potato & Rutabaga, *, and Lamb & Rutabaga,",
+      "description": "Rutabaga is thought to be a hybrid of cabbage and turnip, and has inherited its parents’ weakness for nutmeg. In Scotland, nutmeg is often used to season buttery mashed rutabaga, known as neeps. Farther north, the Finnish do something similar in a dish called lanttulaatikko, except the mash is creamier and it’s served with ham or pork. Neither version is better than the other, unless you’re playing Scrabble. See also Potato & Rutabaga, and Lamb & Rutabaga,",
       "ingredients": [
         "rutabaga",
         "nutmeg"
@@ -3369,7 +3369,7 @@
     {
       "key": "broccoli-garlic",
       "name": "Broccoli & Garlic",
-      "description": "The most fun you can have eating healthily. Stir-fry them with ginger in oyster sauce or cook them, with or without anchovies, in the classic style outlined in Anchovy & Broccoli on *, and serve with pasta. Or try this Thai-inspired noodle dish. This makes one serving. Rehydrate a sheet of fine egg noodles as per the instructions on the packet, drain them and pat dry. Heat 1 tbsp peanut oil in a wok and fry 3 garlic cloves, cut into quarters. When golden, remove with a slotted spoon and set aside. Add the noodles and a cup small broccoli florets to the oil and fry for 3 minutes, stirring constantly. Scramble a lightly beaten egg into the pan, mixing it thoroughly with the noodles, then add a sauce made with 2 tsp light soy, 1 tsp dark soy, 1 tsp oyster sauce, 1 tsp sugar and 1 tbsp water. Mix well, heat through for a minute, sprinkle lightly with white pepper and serve garnished with the garlic pieces.",
+      "description": "The most fun you can have eating healthily. Stir-fry them with ginger in oyster sauce or cook them, with or without anchovies, in the classic style outlined in Anchovy & Broccoli on, and serve with pasta. Or try this Thai-inspired noodle dish. This makes one serving. Rehydrate a sheet of fine egg noodles as per the instructions on the packet, drain them and pat dry. Heat 1 tbsp peanut oil in a wok and fry 3 garlic cloves, cut into quarters. When golden, remove with a slotted spoon and set aside. Add the noodles and a cup small broccoli florets to the oil and fry for 3 minutes, stirring constantly. Scramble a lightly beaten egg into the pan, mixing it thoroughly with the noodles, then add a sauce made with 2 tsp light soy, 1 tsp dark soy, 1 tsp oyster sauce, 1 tsp sugar and 1 tbsp water. Mix well, heat through for a minute, sprinkle lightly with white pepper and serve garnished with the garlic pieces.",
       "ingredients": [
         "broccoli",
         "garlic"
@@ -3549,7 +3549,7 @@
     {
       "key": "egg-asparagus",
       "name": "Egg & Asparagus",
-      "description": "Cooked asparagus spears are lovely dipped in soft-boiled eggs, especially if you follow Hugh Fearnley-Whittingstall’s tip of slicing the tops off and then adding a little butter and a few drops of cider vinegar to each yolk for a hollandaise-like effect. Asparagus is also added to baked eggs (see Asparagus & Mushroom, *) and cooked in a frittata. I have an irrational dislike of frittata—or at least of its ubiquity. Don’t throw it away: make a frittata. Can’t think of anything? Make a frittata. If you’ve got eggs, you’ve always got a frittata! Frittatas are cozy, accommodating, practical and slovenly: the culinary equivalent of the tracksuit.",
+      "description": "Cooked asparagus spears are lovely dipped in soft-boiled eggs, especially if you follow Hugh Fearnley-Whittingstall’s tip of slicing the tops off and then adding a little butter and a few drops of cider vinegar to each yolk for a hollandaise-like effect. Asparagus is also added to baked eggs (see Asparagus & Mushroom) and cooked in a frittata. I have an irrational dislike of frittata—or at least of its ubiquity. Don’t throw it away: make a frittata. Can’t think of anything? Make a frittata. If you’ve got eggs, you’ve always got a frittata! Frittatas are cozy, accommodating, practical and slovenly: the culinary equivalent of the tracksuit.",
       "ingredients": [
         "egg",
         "asparagus"
@@ -3576,7 +3576,7 @@
     {
       "key": "egg-cabbage",
       "name": "Egg & Cabbage",
-      "description": "Okonomi-yaki is often described as Japanese pizza, which is about as useful an analogy as calling salami a meaty cucumber. Roughly translated, okonomi-yaki means “as you like it,” and is pizza-like insofar as the base is round and flat and then customized with your choice of toppings and seasonings. But in texture and flavor it’s a world away. It’s made by mixing chopped cabbage, grated Japanese yam and finely chopped scallions with egg, flour and water. The resulting batter is then poured onto a hot plate, shaped and, when cooked through, topped with pork, bacon, squid or kimchi (see Chili & Cabbage, *), or all of them and more besides. To finish, it’s decorated with a Pollockesque drip painting of mayonnaise, spicy brown sauce, katsuobushi (gossamer wisps of smoked tuna) and seaweed flakes.",
+      "description": "Okonomi-yaki is often described as Japanese pizza, which is about as useful an analogy as calling salami a meaty cucumber. Roughly translated, okonomi-yaki means “as you like it,” and is pizza-like insofar as the base is round and flat and then customized with your choice of toppings and seasonings. But in texture and flavor it’s a world away. It’s made by mixing chopped cabbage, grated Japanese yam and finely chopped scallions with egg, flour and water. The resulting batter is then poured onto a hot plate, shaped and, when cooked through, topped with pork, bacon, squid or kimchi (see Chili & Cabbage), or all of them and more besides. To finish, it’s decorated with a Pollockesque drip painting of mayonnaise, spicy brown sauce, katsuobushi (gossamer wisps of smoked tuna) and seaweed flakes.",
       "ingredients": [
         "egg",
         "cabbage"
@@ -3846,7 +3846,7 @@
     {
       "key": "shellfish-lime",
       "name": "Shellfish & Lime",
-      "description": "Deep-fried conch is delicious served with a seafood- cocktail sauce laced with lime. Conch’s flavor is a cross between scallop and clam. Its texture is a cross between scallop and gym mat. You can give it the ceviche treatment (see Lime & White Fish, *) by pounding the flesh to make it chewable, at least by humans, and mixing it with sliced onion and lots of lime juice (which will also go some way toward tenderizing it). Overfishing is a problem, and farmed conch is more tender to the teeth, if less flavorful, than the wild kind.",
+      "description": "Deep-fried conch is delicious served with a seafood- cocktail sauce laced with lime. Conch’s flavor is a cross between scallop and clam. Its texture is a cross between scallop and gym mat. You can give it the ceviche treatment (see Lime & White Fish) by pounding the flesh to make it chewable, at least by humans, and mixing it with sliced onion and lots of lime juice (which will also go some way toward tenderizing it). Overfishing is a problem, and farmed conch is more tender to the teeth, if less flavorful, than the wild kind.",
       "ingredients": [
         "shellfish",
         "lime"
@@ -3945,7 +3945,7 @@
     {
       "key": "white-fish-dill",
       "name": "White Fish & Dill",
-      "description": "Although rare in other parts of Asia, dill features prominently in the cuisines of Laos and some parts of Thailand. The eponymous fish dish at Cha Ca La Vong, a restaurant in Hanoi, Vietnam, is the only thing they serve: white fish (a kind of freshwater catfish) yellowed with turmeric and stir-fried with dill fronds and scallions. You can re-create something like it at home with any white fish that holds its shape during stir-frying, such as John Dory, sea bass or tilapia. Just don’t be tempted to skimp on the dill. Cut about 1 lb fish fillets into large bite-sized pieces and marinate for 30 minutes in a mixture of ½ tsp turmeric, 1 tsp sugar, a 1-in thumb of galangal (or ginger), finely chopped, 2 tbsp fish sauce, 1 tsp rice wine vinegar and 1 tbsp water. Fry the fish in peanut oil for about 4 minutes or until just cooked through, add sprigs of dill and shredded scallion, and fry for a minute longer. Serve in bowls on cold rice vermicelli and season to taste with roasted chopped peanuts, chili, more dill, mint, cilantro and nuoc cham (see Lime & Anchovy, *).",
+      "description": "Although rare in other parts of Asia, dill features prominently in the cuisines of Laos and some parts of Thailand. The eponymous fish dish at Cha Ca La Vong, a restaurant in Hanoi, Vietnam, is the only thing they serve: white fish (a kind of freshwater catfish) yellowed with turmeric and stir-fried with dill fronds and scallions. You can re-create something like it at home with any white fish that holds its shape during stir-frying, such as John Dory, sea bass or tilapia. Just don’t be tempted to skimp on the dill. Cut about 1 lb fish fillets into large bite-sized pieces and marinate for 30 minutes in a mixture of ½ tsp turmeric, 1 tsp sugar, a 1-in thumb of galangal (or ginger), finely chopped, 2 tbsp fish sauce, 1 tsp rice wine vinegar and 1 tbsp water. Fry the fish in peanut oil for about 4 minutes or until just cooked through, add sprigs of dill and shredded scallion, and fry for a minute longer. Serve in bowls on cold rice vermicelli and season to taste with roasted chopped peanuts, chili, more dill, mint, cilantro and nuoc cham (see Lime & Anchovy).",
       "ingredients": [
         "white-fish",
         "dill"
@@ -4278,7 +4278,7 @@
     {
       "key": "oily-fish-garlic",
       "name": "Oily Fish & Garlic",
-      "description": "This recipe from Patricia Wells is something like the fish equivalent of chicken with 40 cloves of garlic (see Garlic & Chicken, *). It calls for tuna, but swordfish would work well too. In fact, research has identified a “fried chicken” character in swordfish, which suggests a compatibility with garlic. Brush two 8 oz fresh tuna steaks (around 1 in thick) with oil and season them with pepper. Grill for about 5 minutes on each side, until they turn opaque but are still pink in the middle. Meanwhile, heat 3 tbsp peanut oil in a pan until hot but not smoking, add 20 thickly sliced large garlic cloves and sauté until golden. Add 1 tbsp red wine vinegar and stir to deglaze. Season the tuna, pour the sauce over it, and serve with pipérade—tomato, onion and green bell pepper stewed in olive oil. Pipérade, incidentally, is sometimes cooked with eggs too—see",
+      "description": "This recipe from Patricia Wells is something like the fish equivalent of chicken with 40 cloves of garlic (see Garlic & Chicken). It calls for tuna, but swordfish would work well too. In fact, research has identified a “fried chicken” character in swordfish, which suggests a compatibility with garlic. Brush two 8 oz fresh tuna steaks (around 1 in thick) with oil and season them with pepper. Grill for about 5 minutes on each side, until they turn opaque but are still pink in the middle. Meanwhile, heat 3 tbsp peanut oil in a pan until hot but not smoking, add 20 thickly sliced large garlic cloves and sauté until golden. Add 1 tbsp red wine vinegar and stir to deglaze. Season the tuna, pour the sauce over it, and serve with pipérade—tomato, onion and green bell pepper stewed in olive oil. Pipérade, incidentally, is sometimes cooked with eggs too—see",
       "ingredients": [
         "oily-fish",
         "garlic"
@@ -4286,8 +4286,8 @@
     },
     {
       "key": "bell-pepper-egg",
-      "name": "Bell Pepper & Egg,",
-      "description": "*.",
+      "name": "Bell Pepper & Egg",
+      "description": "I refer anyone bemused as to why there should be an album of music featured in The Sopranos called Peppers and Eggs, when said album doesn’t contain a song of that name, to a paper published by Dr. Maria-Grazia Inventato, chair of Cultural Studies at the University of Eau Claire, Wisconsin: “Peppers and Eggs: Red-Blooded Males and Mother-Worship in Italian-American Crime Culture.” As she says, “For many mafiosi, the capsicum, with its erect stalk, blood-red juice, and consanguinity with the violent fieriness of the chili pepper, stands as a potent symbol of Latin masculinity, at once contradicted and confirmed by the strong maternal attachment represented by the egg. However, it should be noted that the recipe requires both the softening of the not be lost on anyone familiar with mother-son dynamics even in second- or third-generation immigrant communities.” Fry a couple of sliced red (or green) peppers until soft and juicy, scramble in 4 large eggs, then season and pile into 4 crusty ciabatta or white rolls. The recipe was traditionally served during Lent, when meat was forbidden, but it tastes more feast than fast to me. The Basque dish of pipérade similarly combines chopped peppers, onion and tomato with scrambled eggs. See also Chili & Egg.",
       "ingredients": [
         "bell-pepper",
         "egg"
@@ -4296,7 +4296,7 @@
     {
       "key": "oily-fish-lemon",
       "name": "Oily Fish & Lemon",
-      "description": "A juicy slice of lemon is all you need for a bowl of hot, crisp, deep-fried whitebait, a dish that’s popular in various forms the world over. Whitebait are served as fritters in New Zealand and tossed in chili and turmeric in India. In the days when fish were plentiful, whitebait—a generic term for a variety of juvenile fish, or sprats, including herring—were caught in the Thames and served on summer days in pubs, moreishly salted and spritzed with lemon to help the drinks go down. See also Parsley & Potato, *, and Oily Fish & Dill,",
+      "description": "A juicy slice of lemon is all you need for a bowl of hot, crisp, deep-fried whitebait, a dish that’s popular in various forms the world over. Whitebait are served as fritters in New Zealand and tossed in chili and turmeric in India. In the days when fish were plentiful, whitebait—a generic term for a variety of juvenile fish, or sprats, including herring—were caught in the Thames and served on summer days in pubs, moreishly salted and spritzed with lemon to help the drinks go down. See also Parsley & Potato, and Oily Fish & Dill,",
       "ingredients": [
         "oily-fish",
         "lemon"
@@ -4368,7 +4368,7 @@
     {
       "key": "anchovy-beef",
       "name": "Anchovy & Beef",
-      "description": "Garum is a sauce made of sun-dried anchovies or mackerel innards and brine. It’s thought to have been a Greek invention, but the Romans were famously mad for garum, using it with all meats and fishes in much the same way that fish and oyster sauces are used in Asian cooking. A few salted anchovy fillets in a beef stew, or pushed into slits in a roasting joint, will perform a similar function. Don’t worry if you’re so-so about the flavor of anchovy: cooked like this, the fishiness disappears in favor of an intense savoriness that makes the beef taste meatier and somehow juicier. Cooks talk of anchovy adding an extra dimension, say in a spicy beef broth for a Vietnamese pho bo. Long cooking isn’t essential; an anchovy and garlic butter will enhance the flavor of a steak. Alternatively, you could make a Thai weeping tiger salad by pouring a fish-sauce–based dressing, like the one in Lime & Anchovy, *, over slices of seared beef steak.",
+      "description": "Garum is a sauce made of sun-dried anchovies or mackerel innards and brine. It’s thought to have been a Greek invention, but the Romans were famously mad for garum, using it with all meats and fishes in much the same way that fish and oyster sauces are used in Asian cooking. A few salted anchovy fillets in a beef stew, or pushed into slits in a roasting joint, will perform a similar function. Don’t worry if you’re so-so about the flavor of anchovy: cooked like this, the fishiness disappears in favor of an intense savoriness that makes the beef taste meatier and somehow juicier. Cooks talk of anchovy adding an extra dimension, say in a spicy beef broth for a Vietnamese pho bo. Long cooking isn’t essential; an anchovy and garlic butter will enhance the flavor of a steak. Alternatively, you could make a Thai weeping tiger salad by pouring a fish-sauce–based dressing, like the one in Lime & Anchovy, over slices of seared beef steak.",
       "ingredients": [
         "anchovy",
         "beef"
@@ -4386,7 +4386,7 @@
     {
       "key": "anchovy-cauliflower",
       "name": "Anchovy & Cauliflower",
-      "description": "If you like the idea of Joel Robuchon’s pairing of cauliflower and caviar * but your conscience, or wallet, balks at Beluga or Sevruga, make do with the less handsome, but extremely delicious, pairing of cauliflower and anchovy. It’s a popular combination in Italy, where cooked cauliflower is tossed with fried breadcrumbs, anchovy, garlic, chili flakes and parsley for a pasta sauce. They also make a salad of blanched, cooled florets in an anchovy dressing made with olive oil, red wine vinegar, mustard, garlic, onion, anchovy, lemon and capers.",
+      "description": "If you like the idea of Joel Robuchon’s pairing of cauliflower and caviar but your conscience, or wallet, balks at Beluga or Sevruga, make do with the less handsome, but extremely delicious, pairing of cauliflower and anchovy. It’s a popular combination in Italy, where cooked cauliflower is tossed with fried breadcrumbs, anchovy, garlic, chili flakes and parsley for a pasta sauce. They also make a salad of blanched, cooled florets in an anchovy dressing made with olive oil, red wine vinegar, mustard, garlic, onion, anchovy, lemon and capers.",
       "ingredients": [
         "anchovy",
         "cauliflower"
@@ -4718,8 +4718,8 @@
     },
     {
       "key": "prosciutto-white-fish",
-      "name": "Prosciutto & White Fish,",
-      "description": "*.",
+      "name": "Prosciutto & White Fish",
+      "description": "One of the factors that saw monkfish become an endangered species so quickly was the mania for wrapping whole tails in prosciutto. Sure, it tastes good, what with the ham’s donation of fat, flavor and saltiness to the lean, light flavor of white fish, but there are more plentiful fish that take to the treatment just as well, even if they don’t slice into neat rounds like monkfish. A similar flavor, incidentally, can be achieved with some fish without using prosciutto. Scale and clean a skin-on fillet of sea bass or black bream, then run the back of a knife along it, like a window cleaner’s squeegee, to remove the moisture. Salt and leave at room temperature for 15 minutes, then give it another scrape and pat dry. Place the fillet skin-side down in hot oil, cook for a few minutes, then flip for a quick final cook or finish in the oven. Properly crisped, the skin is as salty, flavorful and texturally pleasing as bacon and a delicious contrast to the soft, creamy flesh. Works on oily fish such as salmon and trout, too.",
       "ingredients": [
         "prosciutto",
         "white-fish"
@@ -4835,8 +4835,8 @@
     },
     {
       "key": "tomato-garlic",
-      "name": "Tomato & Garlic,",
-      "description": "*.",
+      "name": "Tomato & Garlic",
+      "description": "Pa amb tomàquet: the only way to start the day in Catalonia. Not a bad way to finish it either. Served with most meals, it’s a simple dish of bread, toasted, or a day old so it’s hard enough not to tear when you rub on the garlic, then the tomato, pieces of whose flesh, along with the juice and the seeds, get caught in the air pockets and enrich the flavor. To finish, it’s drizzled with olive oil and sprinkled with salt. It’s usually eaten on its own, though sometimes accompanied by anchovies or jamón jabugo. In his Teoria i pràctica del pa amb tomàquet, which runs to more than 200 pages, Leopold Pomés tells of a famous musician who liked to take alternate bites of tomato bread and chocolate. See also Chocolate & Tomato",
       "ingredients": [
         "tomato",
         "garlic"
@@ -5052,7 +5052,7 @@
     {
       "key": "anise-beef",
       "name": "Anise & Beef",
-      "description": "Béarnaise sauce is basically hollandaise flavored with tarragon, shallots and sometimes chervil. It’s most commonly served with steak, but its grassy, subtly anise-scented flavor abets most grilled meats, fish and egg dishes. See also Cinnamon & Anise, *, and Tomato & Anise,",
+      "description": "Béarnaise sauce is basically hollandaise flavored with tarragon, shallots and sometimes chervil. It’s most commonly served with steak, but its grassy, subtly anise-scented flavor abets most grilled meats, fish and egg dishes. See also Cinnamon & Anise, and Tomato & Anise,",
       "ingredients": [
         "anise",
         "beef"
@@ -5142,7 +5142,7 @@
     {
       "key": "anise-oyster",
       "name": "Anise & Oyster",
-      "description": "A splash of anise-flavored spirit is added to Oysters Rockefeller (see also Oyster & Parsley, *). But most commonly, oysters get their anise kicks from tarragon; try them raw, sprinkled with a tarragon- enriched vinaigrette, or baked with a button of tarragon butter.",
+      "description": "A splash of anise-flavored spirit is added to Oysters Rockefeller (see also Oyster & Parsley). But most commonly, oysters get their anise kicks from tarragon; try them raw, sprinkled with a tarragon- enriched vinaigrette, or baked with a button of tarragon butter.",
       "ingredients": [
         "anise",
         "oyster"
@@ -5187,7 +5187,7 @@
     {
       "key": "anise-white-fish",
       "name": "Anise & White Fish",
-      "description": "Anise is both fish’s downfall and its redemption. Fishermen sometimes keep a bottle of anise oil in their bait box to flavor the bait, as trout in particular are attracted to the smell. And just as both pigs and pork love apples, anise is a great match for fish: see the classic recipe for fish with fennel under Oily Fish & Anise, *, which works just as well with white fish like sea bass. If you can’t get your hands on fresh fronds of fennel, try poaching fish in a Chinese stock enriched with star anise. Put about 2 quarts of water, 1 cup Shaoxing wine (a fermented rice wine), ¾ cup soy sauce, ½ cup brown sugar, 6 star anise, 2 cinnamon sticks, a 2-in piece of fresh ginger, thickly sliced, and 5 garlic cloves in a large pan. Bring to the boil and simmer for an hour. Strain the stock through a sieve and either use straight away or freeze. Use to poach any white fish, or reduce to make a velvety sauce. Cucumber Russ Parsons, the Los Angeles Times food editor, notes that cucumber varieties are of more interest to the gardener than the cook: they all have the same distinctive green aroma and flavor that we recognize, logically enough, as cucumber-like. Even the lemon cucumber, which is yellow and lemon-sized, is named after its visual resemblance to the fruit rather than any discernible lemon flavor. Any differences that do exist between varieties generally boil down to levels of bitterness, and crispness on the teeth. The texture and refreshing cleanness of cucumber clearly lend themselves to garnishes and salads, but try pairing it with sour ingredients to knock the bitterness back a bit—goat cheese, yogurt and dill all make cucumber shine, as does vinegar. Pickled cucumbers, gherkins, cornichons and dill spears are indispensable with fatty pâtés, charcuterie and heavy sandwiches. Borage, which is also covered in this chapter, is a cucumber- flavored herb that can be used in salads, to flavor alcoholic cordials or as a garnish in drinks.",
+      "description": "Anise is both fish’s downfall and its redemption. Fishermen sometimes keep a bottle of anise oil in their bait box to flavor the bait, as trout in particular are attracted to the smell. And just as both pigs and pork love apples, anise is a great match for fish: see the classic recipe for fish with fennel under Oily Fish & Anise, which works just as well with white fish like sea bass. If you can’t get your hands on fresh fronds of fennel, try poaching fish in a Chinese stock enriched with star anise. Put about 2 quarts of water, 1 cup Shaoxing wine (a fermented rice wine), ¾ cup soy sauce, ½ cup brown sugar, 6 star anise, 2 cinnamon sticks, a 2-in piece of fresh ginger, thickly sliced, and 5 garlic cloves in a large pan. Bring to the boil and simmer for an hour. Strain the stock through a sieve and either use straight away or freeze. Use to poach any white fish, or reduce to make a velvety sauce. Cucumber Russ Parsons, the Los Angeles Times food editor, notes that cucumber varieties are of more interest to the gardener than the cook: they all have the same distinctive green aroma and flavor that we recognize, logically enough, as cucumber-like. Even the lemon cucumber, which is yellow and lemon-sized, is named after its visual resemblance to the fruit rather than any discernible lemon flavor. Any differences that do exist between varieties generally boil down to levels of bitterness, and crispness on the teeth. The texture and refreshing cleanness of cucumber clearly lend themselves to garnishes and salads, but try pairing it with sour ingredients to knock the bitterness back a bit—goat cheese, yogurt and dill all make cucumber shine, as does vinegar. Pickled cucumbers, gherkins, cornichons and dill spears are indispensable with fatty pâtés, charcuterie and heavy sandwiches. Borage, which is also covered in this chapter, is a cucumber- flavored herb that can be used in salads, to flavor alcoholic cordials or as a garnish in drinks.",
       "ingredients": [
         "anise",
         "white-fish"
@@ -5403,7 +5403,7 @@
     {
       "key": "parsley-garlic",
       "name": "Parsley & Garlic",
-      "description": "By reputation, parsley is the Hail Mary to the sin of garlic breath. Hold a little back when you chop it finely with garlic for a persillade, mixed with breadcrumbs for lamb. Or stir the two into sautéed potatoes just before the end of cooking, when you’ll retain some of parsley’s bright minerality while taking the pungent edge off the garlic. The juice and zest of a lemon added to parsley and garlic will create a gremolata, used as a last-minute seasoning, most famously in osso buco. Or hold the lemon and add olive oil for the simple chimichurri sauce served with roasted meats in Argentina (see Beef & Parsley, *, for more about that). Seek out the Spanish rojo variety of garlic, which has an excellent reputation for flavor, even in its raw state.",
+      "description": "By reputation, parsley is the Hail Mary to the sin of garlic breath. Hold a little back when you chop it finely with garlic for a persillade, mixed with breadcrumbs for lamb. Or stir the two into sautéed potatoes just before the end of cooking, when you’ll retain some of parsley’s bright minerality while taking the pungent edge off the garlic. The juice and zest of a lemon added to parsley and garlic will create a gremolata, used as a last-minute seasoning, most famously in osso buco. Or hold the lemon and add olive oil for the simple chimichurri sauce served with roasted meats in Argentina (see Beef & Parsley, for more about that). Seek out the Spanish rojo variety of garlic, which has an excellent reputation for flavor, even in its raw state.",
       "ingredients": [
         "parsley",
         "garlic"
@@ -5664,7 +5664,7 @@
     {
       "key": "avocado-tomato",
       "name": "Avocado & Tomato",
-      "description": "Out of mozzarella? Make do with a bicolore. Or pair them in a sandwich with a jalapeño mayonnaise. See also Walnut & Chili, *, and Avocado & Soft Cheese, above. Pea A tiny pouch of sweet and savory: under its simple grassy sweetness the garden pea is a rich source of umami. Peas make harmonious matches with salty seafood, bacon and Parmesan, and the herbal flavors of mint and tarragon. The field pea, most commonly eaten dried in the form of split green peas, is the garden pea’s country cousin. It’s less fresh tasting, in part because of the farinaceous texture of its flesh, which swells and bursts from the skin when cooked. Marrowfat peas are also a type of field pea. Peas and green bell peppers share dominant green flavor compounds.",
+      "description": "Out of mozzarella? Make do with a bicolore. Or pair them in a sandwich with a jalapeño mayonnaise. See also Walnut & Chili, and Avocado & Soft Cheese, above. Pea A tiny pouch of sweet and savory: under its simple grassy sweetness the garden pea is a rich source of umami. Peas make harmonious matches with salty seafood, bacon and Parmesan, and the herbal flavors of mint and tarragon. The field pea, most commonly eaten dried in the form of split green peas, is the garden pea’s country cousin. It’s less fresh tasting, in part because of the farinaceous texture of its flesh, which swells and bursts from the skin when cooked. Marrowfat peas are also a type of field pea. Peas and green bell peppers share dominant green flavor compounds.",
       "ingredients": [
         "avocado",
         "tomato"
@@ -5681,8 +5681,8 @@
     },
     {
       "key": "pea-hard-cheese",
-      "name": "Pea & Hard Cheese,",
-      "description": "*.",
+      "name": "Pea & Hard Cheese",
+      "description": "On St. Mark’s Day, April 25, the Doge of Venice would be presented with a dish of risi e bisi, made with the pick of the new vegetables arriving at the Rialto market. Edward Lear would have appreciated it, too: it’s essentially a soup that you eat with a fork. The classic version adds a stock made of the pea pods to peas and onions cooked with a (very) short grain rice called vialone nano and finished with plenty of grated Parmesan. Venetian cuisine is full of sweet-sour combinations, furnished in this case by the contrast of sugary pea and sharp, sour cheese. Bacon, parsley and (less frequently) fennel are common additions to the dish.",
       "ingredients": [
         "pea",
         "hard-cheese"
@@ -6033,7 +6033,7 @@
     {
       "key": "basil-tomato",
       "name": "Basil & Tomato",
-      "description": "Tomato’s sweet and sour flesh loves the bitter, spicy flavor of fresh basil. With both at hand, even the least experienced cook can make something delicious—consider them culinary stabilizers. Combine them in a thick sauce for pasta or pizza (see Garlic & Basil, *), a soup, a risotto, an omelette or a tart. If that’s too much trouble on a hot summer’s day, in less than ten minutes you could chop and pile them onto toasted rustic bread for bruschetta, or made a salad with mozzarella, or a panzanella salad with yesterday’s bread. Or try tossing chopped tomato and torn-up basil leaves through just-cooked angel hair pasta with a little olive oil and seasoning; so rewarding for such little effort. Jars of ready-made tomato and basil sauce should blush for shame. See also Tomato & Clove,",
+      "description": "Tomato’s sweet and sour flesh loves the bitter, spicy flavor of fresh basil. With both at hand, even the least experienced cook can make something delicious—consider them culinary stabilizers. Combine them in a thick sauce for pasta or pizza (see Garlic & Basil), a soup, a risotto, an omelette or a tart. If that’s too much trouble on a hot summer’s day, in less than ten minutes you could chop and pile them onto toasted rustic bread for bruschetta, or made a salad with mozzarella, or a panzanella salad with yesterday’s bread. Or try tossing chopped tomato and torn-up basil leaves through just-cooked angel hair pasta with a little olive oil and seasoning; so rewarding for such little effort. Jars of ready-made tomato and basil sauce should blush for shame. See also Tomato & Clove,",
       "ingredients": [
         "basil",
         "tomato"
@@ -6141,7 +6141,7 @@
     {
       "key": "cinnamon-mint",
       "name": "Cinnamon & Mint",
-      "description": "A hot yet herbaceous mix that works well with red meat. Or add a few cinnamon sticks to the mint syrup in Mint & Watermelon on * to make a cinna-mint variant. Dilute with sparkling water for a long, refreshing drink.",
+      "description": "A hot yet herbaceous mix that works well with red meat. Or add a few cinnamon sticks to the mint syrup in Mint & Watermelon on to make a cinna-mint variant. Dilute with sparkling water for a long, refreshing drink.",
       "ingredients": [
         "cinnamon",
         "mint"
@@ -6627,7 +6627,7 @@
     {
       "key": "chestnut-cabbage",
       "name": "Chestnut & Cabbage",
-      "description": "Having cut crosses in your Brussels sprouts and nicks in your chestnuts, you’ll have the knife skills to whittle everyone their Christmas presents. Cutting a vent in chestnuts is essential to stop them exploding in the oven. You really needn’t bother with sprouts: it’ll only risk overcooking them. And you’ll need all your energy to peel the chestnuts, and suppress the yodel of agony when a shard of superheated shell insinuates itself behind your thumbnail. If you have gone to the trouble of gathering them yourself, don’t squander it by eating them too soon—sweet chestnuts need a few days to dry out, giving the starch a chance to convert to sugar, thereby intensifying the flavor. The sprout and chestnut pairing is delicious, of course, but why not try braising chestnuts with apple and red cabbage, or, if your hands have recovered, stuff a cabbage, adapting the recipe in Cabbage & Pork on *, using chestnut and bacon in place of the pork and beef.",
+      "description": "Having cut crosses in your Brussels sprouts and nicks in your chestnuts, you’ll have the knife skills to whittle everyone their Christmas presents. Cutting a vent in chestnuts is essential to stop them exploding in the oven. You really needn’t bother with sprouts: it’ll only risk overcooking them. And you’ll need all your energy to peel the chestnuts, and suppress the yodel of agony when a shard of superheated shell insinuates itself behind your thumbnail. If you have gone to the trouble of gathering them yourself, don’t squander it by eating them too soon—sweet chestnuts need a few days to dry out, giving the starch a chance to convert to sugar, thereby intensifying the flavor. The sprout and chestnut pairing is delicious, of course, but why not try braising chestnuts with apple and red cabbage, or, if your hands have recovered, stuff a cabbage, adapting the recipe in Cabbage & Pork, using chestnut and bacon in place of the pork and beef.",
       "ingredients": [
         "chestnut",
         "cabbage"
@@ -6735,7 +6735,7 @@
     {
       "key": "walnut-celery",
       "name": "Walnut & Celery",
-      "description": "Celery and walnut share distinctive aroma compounds called phthalides, which you can also detect in lovage. Chew a walnut and you will clearly taste the connection. This flavor overlap ensures they combine beautifully in stuffing and in Waldorf salad. As celery also has a magical effect on chicken stock (see Celery & Chicken, *), try this recipe, which brings all three together in a soup. In a little butter or oil, gently fry a chopped onion, a large potato, peeled and cubed, and 4 or 5 chopped celery stalks. When the onion has softened, add 3 cups chicken stock, bring to the boil, then turn down the heat and simmer until the potatoes and celery are cooked. Finely grind 2 oz walnuts and set aside. Liquefy the soup, return it to the pan and add the nuts. Stir until thickened. Serve with some suitably coarse brown bread.",
+      "description": "Celery and walnut share distinctive aroma compounds called phthalides, which you can also detect in lovage. Chew a walnut and you will clearly taste the connection. This flavor overlap ensures they combine beautifully in stuffing and in Waldorf salad. As celery also has a magical effect on chicken stock (see Celery & Chicken), try this recipe, which brings all three together in a soup. In a little butter or oil, gently fry a chopped onion, a large potato, peeled and cubed, and 4 or 5 chopped celery stalks. When the onion has softened, add 3 cups chicken stock, bring to the boil, then turn down the heat and simmer until the potatoes and celery are cooked. Finely grind 2 oz walnuts and set aside. Liquefy the soup, return it to the pan and add the nuts. Stir until thickened. Serve with some suitably coarse brown bread.",
       "ingredients": [
         "walnut",
         "celery"
@@ -6843,7 +6843,7 @@
     {
       "key": "hazelnut-banana",
       "name": "Hazelnut & Banana",
-      "description": "Hazelnut butter, not to be confused with beurre noisette —see Hazelnut & White Fish, *—is a posh version of peanut butter. It tastes like a Ferrero Rocher denuded of its chocolate shell but without the sugar, although still possessed of a mellow sweetness that brings out the fruity side of banana. Spread it onto a loaf of fine white bread before you slice it (to prevent the bread from ripping) and make sandwiches with slivers of banana. Or thin a little out with milk and maple syrup to make a sauce for banana pancakes, scattered with roasted nuts.",
+      "description": "Hazelnut butter, not to be confused with beurre noisette —see Hazelnut & White Fish, is a posh version of peanut butter. It tastes like a Ferrero Rocher denuded of its chocolate shell but without the sugar, although still possessed of a mellow sweetness that brings out the fruity side of banana. Spread it onto a loaf of fine white bread before you slice it (to prevent the bread from ripping) and make sandwiches with slivers of banana. Or thin a little out with milk and maple syrup to make a sauce for banana pancakes, scattered with roasted nuts.",
       "ingredients": [
         "hazelnut",
         "banana"
@@ -6870,7 +6870,7 @@
     {
       "key": "hazelnut-chicken",
       "name": "Hazelnut & Chicken",
-      "description": "Filbertone is a key characteristic of hazelnut flavor. It has nutty, cocoa flavors with some meaty, earthy notes, which might suggest a Mexican mole sauce (see Chocolate & Chili, *). Hazelnut flavor is intensified by roasting or dry-frying the nuts; a good pairing for chicken is the picada sauce given in Hazelnut & Garlic, below. Or use them to thicken an aromatic stew like the one in Almond & Chicken, *, as they do in Turkey, where so many of the world’s hazelnuts are grown. Or simply combine cold roast chicken, toasted hazelnuts and arugula with fresh figs in an autumnal salad.",
+      "description": "Filbertone is a key characteristic of hazelnut flavor. It has nutty, cocoa flavors with some meaty, earthy notes, which might suggest a Mexican mole sauce (see Chocolate & Chili). Hazelnut flavor is intensified by roasting or dry-frying the nuts; a good pairing for chicken is the picada sauce given in Hazelnut & Garlic, below. Or use them to thicken an aromatic stew like the one in Almond & Chicken, as they do in Turkey, where so many of the world’s hazelnuts are grown. Or simply combine cold roast chicken, toasted hazelnuts and arugula with fresh figs in an autumnal salad.",
       "ingredients": [
         "hazelnut",
         "chicken"
@@ -6888,7 +6888,7 @@
     {
       "key": "hazelnut-garlic",
       "name": "Hazelnut & Garlic",
-      "description": "Spanish picada is, at its most basic, a sauce made with pounded nuts, garlic, bread and oil. Sometimes hazelnuts are used, sometimes almonds and sometimes a combination. There are endless variations that might include saffron, tomato, parsley or pine nuts. It’s not unlike the French aillade and Turkish tarator described in Walnut & Garlic, Use it to thicken stews (see Almond & Chicken, *), to mix into meatballs before shaping, or to serve as a sauce with meat or seafood. Take 15 hazelnuts, 15 almonds (both roasted and skinned) and a slice of good white, crustless bread that’s been fried in olive oil, and pound them together in a mortar with 2 garlic cloves. When the mixture has become a paste, add 1 tbsp olive oil and seasonings as desired.",
+      "description": "Spanish picada is, at its most basic, a sauce made with pounded nuts, garlic, bread and oil. Sometimes hazelnuts are used, sometimes almonds and sometimes a combination. There are endless variations that might include saffron, tomato, parsley or pine nuts. It’s not unlike the French aillade and Turkish tarator described in Walnut & Garlic, Use it to thicken stews (see Almond & Chicken), to mix into meatballs before shaping, or to serve as a sauce with meat or seafood. Take 15 hazelnuts, 15 almonds (both roasted and skinned) and a slice of good white, crustless bread that’s been fried in olive oil, and pound them together in a mortar with 2 garlic cloves. When the mixture has become a paste, add 1 tbsp olive oil and seasonings as desired.",
       "ingredients": [
         "hazelnut",
         "garlic"
@@ -6933,7 +6933,7 @@
     {
       "key": "almond-apricot",
       "name": "Almond & Apricot",
-      "description": "Charles Arrowby in Iris Murdoch’s The Sea, the Sea rhapsodizes on how well anything made with almonds goes with apricot, thumbing his nose at the peach along the way. At one point he prepares a meal of lentil soup, chipolatas with boiled onions and apples stewed in tea, accompanied by a light Beaujolais and followed by almond shortcake with dried apricots. Clearly he’s no stranger to cans and packets, but he’s right about the apricot and almond. For a plain almond cookie to serve with poached dried apricots or an apricot fool, follow the recipe in Anise & Almond on * but leave out the anise.",
+      "description": "Charles Arrowby in Iris Murdoch’s The Sea, the Sea rhapsodizes on how well anything made with almonds goes with apricot, thumbing his nose at the peach along the way. At one point he prepares a meal of lentil soup, chipolatas with boiled onions and apples stewed in tea, accompanied by a light Beaujolais and followed by almond shortcake with dried apricots. Clearly he’s no stranger to cans and packets, but he’s right about the apricot and almond. For a plain almond cookie to serve with poached dried apricots or an apricot fool, follow the recipe in Anise & Almond on but leave out the anise.",
       "ingredients": [
         "almond",
         "apricot"
@@ -7005,7 +7005,7 @@
     {
       "key": "almond-lemon",
       "name": "Almond & Lemon",
-      "description": "Ground almond soothes lemon’s sharpness in cakes and tarts. In Kew, southwest London, deep little tarts called maids of honor are baked and sold at The Original Maids of Honour Shop. They’re said to date back to the time of Henry VIII—in Hilary Mantel’s novel Wolf Hall, Thomas Cromwell sends flat baskets of them to console Anne Boleyn’s ladies-in-waiting. The recipe is a secret, but broadly speaking they’re puff pastry tarts with a cheesecake-like lemon and almond filling. Farther north, Lancaster lemon tart is a variation on Bakewell tart (see Raspberry & Almond, *) that omits jam in favor of a thick spread of lemon curd under the cooked almond and egg mixture. In Italy, torta della nonna is usually made with lemons and pine nuts, or occasionally almonds—perhaps when la nonna has squandered her pension on sweet wine. And in both Italy and Spain, ground almonds are combined with lemon in a moist cake the Spanish call torta de almendros de Santiago. You could try using the whole fruit (zest, juice, pith) as described in Orange & Almond on *, increasing the amount of sugar a little to compensate for the lemon’s extra sourness, but expect quite a mouth-drying result. Better to skip the pith in lemon’s case.",
+      "description": "Ground almond soothes lemon’s sharpness in cakes and tarts. In Kew, southwest London, deep little tarts called maids of honor are baked and sold at The Original Maids of Honour Shop. They’re said to date back to the time of Henry VIII—in Hilary Mantel’s novel Wolf Hall, Thomas Cromwell sends flat baskets of them to console Anne Boleyn’s ladies-in-waiting. The recipe is a secret, but broadly speaking they’re puff pastry tarts with a cheesecake-like lemon and almond filling. Farther north, Lancaster lemon tart is a variation on Bakewell tart (see Raspberry & Almond) that omits jam in favor of a thick spread of lemon curd under the cooked almond and egg mixture. In Italy, torta della nonna is usually made with lemons and pine nuts, or occasionally almonds—perhaps when la nonna has squandered her pension on sweet wine. And in both Italy and Spain, ground almonds are combined with lemon in a moist cake the Spanish call torta de almendros de Santiago. You could try using the whole fruit (zest, juice, pith) as described in Orange & Almond on, increasing the amount of sugar a little to compensate for the lemon’s extra sourness, but expect quite a mouth-drying result. Better to skip the pith in lemon’s case.",
       "ingredients": [
         "almond",
         "lemon"
@@ -7014,7 +7014,7 @@
     {
       "key": "almond-melon",
       "name": "Almond & Melon",
-      "description": "Grapes may be the standard garnish for the cold Spanish soup ajo blanco (see Garlic & Almond, *) but melon is sometimes used instead. You might be able to make perfect spheres with your melon baller but they don’t burst in the mouth quite as satisfyingly as an ice-cold grape.",
+      "description": "Grapes may be the standard garnish for the cold Spanish soup ajo blanco (see Garlic & Almond) but melon is sometimes used instead. You might be able to make perfect spheres with your melon baller but they don’t burst in the mouth quite as satisfyingly as an ice-cold grape.",
       "ingredients": [
         "almond",
         "melon"
@@ -7041,7 +7041,7 @@
     {
       "key": "almond-rose",
       "name": "Almond & Rose",
-      "description": "In France you’ll find an almond and rose syrup called Orgeat that tastes like Amaretto getting ready for a date. It’s mixed with water to make a refreshing summer cordial, with rum, lime, orange Curaçao and mint to make a Mai Tai, and with pastis to make a Moresque. In Iran, slivers of almond coated with rosewater-flavored sugar are served on festive occasions. If you like ajo blanco, the soup from Andalusia (see Garlic & Almond, *), you might try a sweet version in which rosewater and a little honey replace the garlic. A similar principle operates in the sharbat of milk, almonds and rose petals offered by the bride’s family to the groom’s at Muslim weddings in Bangalore.",
+      "description": "In France you’ll find an almond and rose syrup called Orgeat that tastes like Amaretto getting ready for a date. It’s mixed with water to make a refreshing summer cordial, with rum, lime, orange Curaçao and mint to make a Mai Tai, and with pastis to make a Moresque. In Iran, slivers of almond coated with rosewater-flavored sugar are served on festive occasions. If you like ajo blanco, the soup from Andalusia (see Garlic & Almond), you might try a sweet version in which rosewater and a little honey replace the garlic. A similar principle operates in the sharbat of milk, almonds and rose petals offered by the bride’s family to the groom’s at Muslim weddings in Bangalore.",
       "ingredients": [
         "almond",
         "rose"
@@ -7158,7 +7158,7 @@
     {
       "key": "watermelon-cinnamon",
       "name": "Watermelon & Cinnamon",
-      "description": "The Baptiste mango of Haiti is said to have the fragrance of pine and lime, and a flavor reminiscent of sweet watermelon with a mild cinnamon aftertaste. Chances are readers outside of Port-au- Prince won’t be finding one in their local greengrocer’s. But you can make the watermelon sorbet from Jane Grigson’s Fruit Book, in which the sugar syrup is enriched with Haiti-conjuring cinnamon. Try the cinnamon- flavored sugar syrup in Lime & Cinnamon on *, except with unflavored sugar. When it’s cool, add to strained watermelon juice with a squeeze of lemon until it tastes right. Freeze.",
+      "description": "The Baptiste mango of Haiti is said to have the fragrance of pine and lime, and a flavor reminiscent of sweet watermelon with a mild cinnamon aftertaste. Chances are readers outside of Port-au- Prince won’t be finding one in their local greengrocer’s. But you can make the watermelon sorbet from Jane Grigson’s Fruit Book, in which the sugar syrup is enriched with Haiti-conjuring cinnamon. Try the cinnamon- flavored sugar syrup in Lime & Cinnamon on, except with unflavored sugar. When it’s cool, add to strained watermelon juice with a squeeze of lemon until it tastes right. Freeze.",
       "ingredients": [
         "watermelon",
         "cinnamon"
@@ -7257,7 +7257,7 @@
     {
       "key": "grape-peanut",
       "name": "Grape & Peanut",
-      "description": "Grape is the jelly of choice for a classic American peanut butter and jelly sandwich (see also Blackcurrant & Peanut, *). Grape jelly is made with Concord grapes, a flavor experienced in the UK only in the form of imported juice, or occasionally in “grape-flavored” sweets that, until you try the fruit itself, invite you to ponder the nature of subjectivity (“Grape? Are you kidding?”). I finally sampled a Concord grape from a stall in New York’s Union Square Market. Crikey, I thought. It tasted simultaneously cheap and very expensive, like a penny candy heavily laced with jasmine. Back home, I get my Concord fix from Welch’s grape juice, which makes a lovely perfumed sorbet. Mix 2 cups unsweetened juice with 1 cup sugar syrup, chill, then freeze in the usual way. Serve with a scoop each of peanut-butter and brown-bread ice cream for a peanut butter and jelly sandwich sundae.",
+      "description": "Grape is the jelly of choice for a classic American peanut butter and jelly sandwich (see also Blackcurrant & Peanut). Grape jelly is made with Concord grapes, a flavor experienced in the UK only in the form of imported juice, or occasionally in “grape-flavored” sweets that, until you try the fruit itself, invite you to ponder the nature of subjectivity (“Grape? Are you kidding?”). I finally sampled a Concord grape from a stall in New York’s Union Square Market. Crikey, I thought. It tasted simultaneously cheap and very expensive, like a penny candy heavily laced with jasmine. Back home, I get my Concord fix from Welch’s grape juice, which makes a lovely perfumed sorbet. Mix 2 cups unsweetened juice with 1 cup sugar syrup, chill, then freeze in the usual way. Serve with a scoop each of peanut-butter and brown-bread ice cream for a peanut butter and jelly sandwich sundae.",
       "ingredients": [
         "grape",
         "peanut"
@@ -7293,7 +7293,7 @@
     {
       "key": "grape-strawberry",
       "name": "Grape & Strawberry",
-      "description": "The grape known in Italy as fragola uva, the strawberry grape, is an American import known in its country of origin as the Isabella. Its juice has a pronounced strawberry flavor and can be mixed with Prosecco, in the style of a Bellini, to make a Tiziano (I don’t know much about art, but I know what I like to drink). Isabella and a wild strain of grape native to North America were crossed to create the more commonly grown Concord (see Grape & Peanut, *), and they share distinct candy notes. Fragola uva can be grown in the UK: there’s a vine on the roof garden of the Coq d’Argent restaurant in the City of London.",
+      "description": "The grape known in Italy as fragola uva, the strawberry grape, is an American import known in its country of origin as the Isabella. Its juice has a pronounced strawberry flavor and can be mixed with Prosecco, in the style of a Bellini, to make a Tiziano (I don’t know much about art, but I know what I like to drink). Isabella and a wild strain of grape native to North America were crossed to create the more commonly grown Concord (see Grape & Peanut), and they share distinct candy notes. Fragola uva can be grown in the UK: there’s a vine on the roof garden of the Coq d’Argent restaurant in the City of London.",
       "ingredients": [
         "grape",
         "strawberry"
@@ -7392,7 +7392,7 @@
     {
       "key": "rhubarb-vanilla",
       "name": "Rhubarb & Vanilla",
-      "description": "Rhubarb is easy to grow, and by the late nineteenth century most people in England had a crown or two in their garden. In Plenty and Want, John Burnett cites a week’s worth of menus for a typical English family in 1901. Rhubarb makes it into no fewer than six meals. Such ubiquity and ease of cultivation was a blessing during the two world wars but by the second half of the twentieth century the nation had grown heartily sick of rhubarb, boiled to a pulp and burbling in lumpy custard, especially as so many new foods became available. Rhubarb might have disappeared altogether had it not been for the diplomatic skill of vanilla. Which is just as well, as rhubarb is one of vanilla’s best friends: the contrast of luxurious, floral creaminess with rhubarb’s mouthwatering sour-fruity flavor—somewhat akin to passion fruit but without the heavy muskiness— is completely heavenly. And so rhubarb clung on, skirting obsolescence on the back of rhubarb crumble with vanilla ice cream and rhubarb tart with proper custard (which is out of this world, by the way, if you cook the rhubarb and custard together in the tart). And those shocking pink and yellow boiled sweets. Now, of course, rhubarb is popular again, thanks to renewed interest in seasonal food and growing your own. And how does it repay vanilla for sticking by it through the hard times? By looking for newer, more exotic partners, of course. See Rhubarb & Saffron, *, and",
+      "description": "Rhubarb is easy to grow, and by the late nineteenth century most people in England had a crown or two in their garden. In Plenty and Want, John Burnett cites a week’s worth of menus for a typical English family in 1901. Rhubarb makes it into no fewer than six meals. Such ubiquity and ease of cultivation was a blessing during the two world wars but by the second half of the twentieth century the nation had grown heartily sick of rhubarb, boiled to a pulp and burbling in lumpy custard, especially as so many new foods became available. Rhubarb might have disappeared altogether had it not been for the diplomatic skill of vanilla. Which is just as well, as rhubarb is one of vanilla’s best friends: the contrast of luxurious, floral creaminess with rhubarb’s mouthwatering sour-fruity flavor—somewhat akin to passion fruit but without the heavy muskiness— is completely heavenly. And so rhubarb clung on, skirting obsolescence on the back of rhubarb crumble with vanilla ice cream and rhubarb tart with proper custard (which is out of this world, by the way, if you cook the rhubarb and custard together in the tart). And those shocking pink and yellow boiled sweets. Now, of course, rhubarb is popular again, thanks to renewed interest in seasonal food and growing your own. And how does it repay vanilla for sticking by it through the hard times? By looking for newer, more exotic partners, of course. See Rhubarb & Saffron, and",
       "ingredients": [
         "rhubarb",
         "vanilla"
@@ -7428,7 +7428,7 @@
     {
       "key": "tomato-caper",
       "name": "Tomato & Caper",
-      "description": "The volcanic soil on the Greek island of Santorini is said to give the capers grown there a unique intensity of flavor. A quantity of them are sun-dried until pale and very hard, then cooked in a tomato sauce to accompany the island’s prized yellow split peas. See also Potato & Tomato, *, and Olive & Tomato,",
+      "description": "The volcanic soil on the Greek island of Santorini is said to give the capers grown there a unique intensity of flavor. A quantity of them are sun-dried until pale and very hard, then cooked in a tomato sauce to accompany the island’s prized yellow split peas. See also Potato & Tomato, and Olive & Tomato,",
       "ingredients": [
         "tomato",
         "caper"
@@ -7608,7 +7608,7 @@
     {
       "key": "strawberry-vanilla",
       "name": "Strawberry & Vanilla",
-      "description": "A fine partnership. They are paired in a millefeuille, the vanilla in the form of a pastry cream, or in the tidy glazed tarts in the windows of French pâtisseries. But—hear me out on this one—isn’t strawberry better with unadulterated dairy? With whipped, pale-yellow cream in an Eton mess (see Strawberry & Hazelnut, *) or a pavlova, sitting pretty on a dense cheesecake, or, best of all, with clotted cream on a scone? For me, the combination of strawberry, with its strong candy flavor, and perfumed vanilla is too much—it almost tastes synthetic. On a slightly more positive note, of the three permutations available to the consumer of “classic” Neapolitan ice cream, strawberry and vanilla is the least bad. Isn’t it time for a new take on Neapolitan? It was originally made from a combination of all sorts of flavors, including pistachio, raspberry and coffee. And then it became that dull greatest-hits compilation of chocolate, vanilla and strawberry: a threesome of convenience. Pistachio in place of the chocolate would be an improvement. Rhubarb, strawberry and vanilla, a delight.",
+      "description": "A fine partnership. They are paired in a millefeuille, the vanilla in the form of a pastry cream, or in the tidy glazed tarts in the windows of French pâtisseries. But—hear me out on this one—isn’t strawberry better with unadulterated dairy? With whipped, pale-yellow cream in an Eton mess (see Strawberry & Hazelnut) or a pavlova, sitting pretty on a dense cheesecake, or, best of all, with clotted cream on a scone? For me, the combination of strawberry, with its strong candy flavor, and perfumed vanilla is too much—it almost tastes synthetic. On a slightly more positive note, of the three permutations available to the consumer of “classic” Neapolitan ice cream, strawberry and vanilla is the least bad. Isn’t it time for a new take on Neapolitan? It was originally made from a combination of all sorts of flavors, including pistachio, raspberry and coffee. And then it became that dull greatest-hits compilation of chocolate, vanilla and strawberry: a threesome of convenience. Pistachio in place of the chocolate would be an improvement. Rhubarb, strawberry and vanilla, a delight.",
       "ingredients": [
         "strawberry",
         "vanilla"
@@ -7689,7 +7689,7 @@
     {
       "key": "pineapple-pork",
       "name": "Pineapple & Pork",
-      "description": "on *, or try this striking black bean soup when you have some ham stock. Soak 1 cup black beans in water overnight, drain and rinse, then bring them to the boil in a quart of the stock. Cover and simmer for 45 minutes–1 hour, by which time the beans should be soft. Remove about a quarter of the contents, blend and add back to the soup to thicken it. Before serving, stir in some cilantro and shredded fresh pineapple (cut a peeled, cored pineapple lengthways into 8 spears and then chop along the grain for short shreds). You can add some shredded ham if you fancy that, and if you don’t have good ham stock, you can always try softening an onion and some smoked bacon in the soup pot before adding the beans and a quart of water.",
+      "description": "Worth traveling to Mexico just for tacos al pastor, simultaneously creating a dark-brown, caramelized crust and tenderizing the meat by means of a protease enzyme called bromelain, which breaks down its collagen. The pork is served sliced in warm corn tacos, garnishedwith sweet onion, pineapple, lime juice and lots of cilantro.",
       "ingredients": [
         "pineapple",
         "pork"
@@ -7869,7 +7869,7 @@
     {
       "key": "apple-pork",
       "name": "Apple & Pork",
-      "description": "Apple-fed pork was only one of many of the benefits that came from giving your pigs the run of the orchard. They also fertilized the ground and, in scoffing themselves to a healthy weight, cleared it of pest- attracting fallen fruit. The Old Spot pig from Gloucestershire is, in fact, also known as the orchard pig, and legend has it that its black spots are bruises caused by apples. On the plate, these two are made for each other. With a plate of proper roast pork, by which I mean one with a curly roof of crackling, your apple pulls back the curtains and throws open the window of your palate. Make more applesauce than you need. Lots more. Nobody ever had too much of it—it’s so versatile. Put 2 lb of peeled, cored, chopped Bramleys, 1/3 cup sugar and 1–2 tbsp water in a saucepan. Bring to the boil over a medium heat, cover and cook for about 5 minutes, keeping an eye on it and stirring now and then, until you have the texture you like. Taste for sweetness and adjust. See Apple & Almond, *, and Nutmeg & Apple,",
+      "description": "Apple-fed pork was only one of many of the benefits that came from giving your pigs the run of the orchard. They also fertilized the ground and, in scoffing themselves to a healthy weight, cleared it of pest- attracting fallen fruit. The Old Spot pig from Gloucestershire is, in fact, also known as the orchard pig, and legend has it that its black spots are bruises caused by apples. On the plate, these two are made for each other. With a plate of proper roast pork, by which I mean one with a curly roof of crackling, your apple pulls back the curtains and throws open the window of your palate. Make more applesauce than you need. Lots more. Nobody ever had too much of it—it’s so versatile. Put 2 lb of peeled, cored, chopped Bramleys, 1/3 cup sugar and 1–2 tbsp water in a saucepan. Bring to the boil over a medium heat, cover and cook for about 5 minutes, keeping an eye on it and stirring now and then, until you have the texture you like. Taste for sweetness and adjust. See Apple & Almond, and Nutmeg & Apple,",
       "ingredients": [
         "apple",
         "pork"
@@ -8292,7 +8292,7 @@
     {
       "key": "peach-strawberry",
       "name": "Peach & Strawberry",
-      "description": "Which is cream’s best friend, peach or strawberry? Both contain dairy flavors that give them a natural affinity for cream. Either of them stirred into whipped cream will make a simple and delicious dessert. Peach and strawberry make a lovely layered vacherin—see Coffee & Blackcurrant, *, using fresh fruit in place of the ices.",
+      "description": "Which is cream’s best friend, peach or strawberry? Both contain dairy flavors that give them a natural affinity for cream. Either of them stirred into whipped cream will make a simple and delicious dessert. Peach and strawberry make a lovely layered vacherin—see Coffee & Blackcurrant, using fresh fruit in place of the ices.",
       "ingredients": [
         "peach",
         "strawberry"
@@ -8309,8 +8309,8 @@
     },
     {
       "key": "raspberry-peach",
-      "name": "Raspberry & Peach,",
-      "description": "*. Coconut Like other nuts, coconut has a mild, milky, fruity flavor when fresh but becomes more boldly flavored when toasted or baked, taking on a creamy, nutty sweetness. In common with sweet almond, it has a flavor notably compatible with others, both sweet and savory. Coconut milk is usually made with grated coconut flesh and water, yet the canned brands can be surprisingly variable, especially in sugar content. Chaokoh, a Thai brand, has a good reputation for flavor, a low sugar content, and is particularly suitable for savory dishes. Coconut cream, separate from the milk, is also widely available, as are coconut milk powder, desiccated or flaked coconut (both sweetened and unsweetened), coconut flour, extract, essence and water, and the coconut-flavored rum, Malibu.",
+      "name": "Raspberry & Peach",
+      "description": "The great French chef Auguste Escoffier created the Peach Melba for Dame Nellie Melba, the Australian opera singer. Apparently the idea came to him as he was writing out the recipe for pêches cardinal au coulis de framboise, which the great diva had requested. Peach Melba is virtually the same thing—peaches with a raspberry sauce and a scattering of fresh almonds, if they’re in season—but with added vanilla ice cream. See also Peach & Vanilla",
       "ingredients": [
         "raspberry",
         "peach"
@@ -8390,8 +8390,8 @@
     },
     {
       "key": "mango-coconut",
-      "name": "Mango & Coconut,",
-      "description": "*.",
+      "name": "Mango & Coconut",
+      "description": "An important part of ripe-mango flavor comes from the luscious lactones that murmur of coconut at the back of your palate. Coconut sticky rice and mango is sold all over Thailand, from market stalls and shacks by the side of the road. To make it at home, soak 1 cup glutinous rice for at least a few hours, if not overnight. Drain it, line a steamer with cheesecloth and steam the rice for 20–25 minutes, until it’s cooked. Meanwhile, you can get on with dissolving sugar and salt into coconut milk over a low heat. Start out with roughly 2 tbsp sugar, a couple of pinches of salt and 1 cup coconut milk. Put the cooked rice in a bowl, let it cool a little, then gradually feed it the coconut milk until it can’t hold any more. Peel and slice a mango, taking care not to reduce it to mush, and serve it on the side of the rice, finishing the dish with a scattering of black sesame seeds, if you have them.",
       "ingredients": [
         "mango",
         "coconut"
@@ -8787,7 +8787,7 @@
     {
       "key": "lime-chili",
       "name": "Lime & Chili",
-      "description": "Diego Rivera and Frida Kahlo. This turbulent twosome brings fervor to a vast range of Mexican dishes, including chapulines— grasshoppers fried in lime juice and chili powder and eaten as a snack. For those without the inclination, or patience, to catch grasshoppers, peanuts in their skin are served the same way, as are fried plantain, corn on the cob, watermelon, barbecued shrimp and Doritos. Happily for chili-lime addicts, the seasoning can be bought pre-mixed by the jar, so you can put it on your cornflakes if you like. In India, lime and chili are paired in lime pickle (the best thing since marmalade in a cheese sandwich—see Orange & Hard Cheese, *). Finally, should you find the sweetness of bottled chili sauce a little cloying, it can be freshened up with a squeeze of lime to make a versatile dipping sauce.",
+      "description": "Diego Rivera and Frida Kahlo. This turbulent twosome brings fervor to a vast range of Mexican dishes, including chapulines— grasshoppers fried in lime juice and chili powder and eaten as a snack. For those without the inclination, or patience, to catch grasshoppers, peanuts in their skin are served the same way, as are fried plantain, corn on the cob, watermelon, barbecued shrimp and Doritos. Happily for chili-lime addicts, the seasoning can be bought pre-mixed by the jar, so you can put it on your cornflakes if you like. In India, lime and chili are paired in lime pickle (the best thing since marmalade in a cheese sandwich—see Orange & Hard Cheese). Finally, should you find the sweetness of bottled chili sauce a little cloying, it can be freshened up with a squeeze of lime to make a versatile dipping sauce.",
       "ingredients": [
         "lime",
         "chili"
@@ -8805,7 +8805,7 @@
     {
       "key": "lime-coconut",
       "name": "Lime & Coconut",
-      "description": "Combined with the tropical drowsiness of coconut, lime is the niggling intimation that you should get out of the hammock and exert yourself. Lime frosting on a coconut cake needs a knife-edge intensity to set off the sleepy sweetness. A grating of fresh coconut and a squeeze of lime can make a pineapple seem sweeter and juicier—as they do with fish, cooked or raw: they’re paired in a popular ceviche (see Lime & White Fish, *). In India, strips of fresh coconut are mixed with lime juice, crushed garlic and chilies and served with curry.",
+      "description": "Combined with the tropical drowsiness of coconut, lime is the niggling intimation that you should get out of the hammock and exert yourself. Lime frosting on a coconut cake needs a knife-edge intensity to set off the sleepy sweetness. A grating of fresh coconut and a squeeze of lime can make a pineapple seem sweeter and juicier—as they do with fish, cooked or raw: they’re paired in a popular ceviche (see Lime & White Fish). In India, strips of fresh coconut are mixed with lime juice, crushed garlic and chilies and served with curry.",
       "ingredients": [
         "lime",
         "coconut"
@@ -9057,7 +9057,7 @@
     {
       "key": "ginger-cardamom",
       "name": "Ginger & Cardamom",
-      "description": "Cardamom is a member of the ginger family, a relationship that is more detectable to the nose and mouth than the eye. Both have warming properties with a distinct citric note. In India they’re renowned for their beneficial effects on the digestion, and are commonly paired in a drink called panakam, made by dissolving jaggery (palm sugar) in hot water with dried ginger and ground cardamom, then straining and leaving to cool. I use this combination for inji jamun, a variation on the classic gulab jamun—see Rose & Cardamom, *—flavoring the little caky jamuns with cardamom as standard, but substituting my own ginger syrup for the usual rose. Make the jamuns by putting 1 cup powdered milk, 6 tbsp plain flour, 1 tsp baking powder, 1 tsp ground cardamom and 1 tbsp butter, cut into pieces, in a food processor, pulsing to combine, then adding water a tablespoon at a time until it becomes a silky dough. Shape into about 18 balls the size of lychees. Slowly dissolve 2 cups sugar in 2½ cups water with 4 or 5 thick slices of bruised fresh ginger. Deep-fry the jamuns in hot oil a few at a time, turning the heat down to medium once they’re in the oil to allow them to brown slowly. Remove and drain on kitchen paper before submerging in the ginger syrup. Leave to cool and soak up the syrup, overnight if possible. Remove the ginger slices and serve chilled or at room temperature.",
+      "description": "Cardamom is a member of the ginger family, a relationship that is more detectable to the nose and mouth than the eye. Both have warming properties with a distinct citric note. In India they’re renowned for their beneficial effects on the digestion, and are commonly paired in a drink called panakam, made by dissolving jaggery (palm sugar) in hot water with dried ginger and ground cardamom, then straining and leaving to cool. I use this combination for inji jamun, a variation on the classic gulab jamun—see Rose & Cardamom, —flavoring the little caky jamuns with cardamom as standard, but substituting my own ginger syrup for the usual rose. Make the jamuns by putting 1 cup powdered milk, 6 tbsp plain flour, 1 tsp baking powder, 1 tsp ground cardamom and 1 tbsp butter, cut into pieces, in a food processor, pulsing to combine, then adding water a tablespoon at a time until it becomes a silky dough. Shape into about 18 balls the size of lychees. Slowly dissolve 2 cups sugar in 2½ cups water with 4 or 5 thick slices of bruised fresh ginger. Deep-fry the jamuns in hot oil a few at a time, turning the heat down to medium once they’re in the oil to allow them to brown slowly. Remove and drain on kitchen paper before submerging in the ginger syrup. Leave to cool and soak up the syrup, overnight if possible. Remove the ginger slices and serve chilled or at room temperature.",
       "ingredients": [
         "ginger",
         "cardamom"
@@ -9291,7 +9291,7 @@
     {
       "key": "rosemary-chocolate",
       "name": "Rosemary & Chocolate",
-      "description": "A backdrop of dark chocolate shows off rosemary’s cool, evergreen flavors. If this recalls the lovely combination of Chocolate & Cardamom *, that’s because the dominant flavor compound in both rosemary and cardamom is cineole, common to bay leaf too (think how all three make great milk-based desserts). Cineole has woody, eucalyptus, slightly minty notes. In rosemary, these are joined by peppery, camphorous characters, while cardamom takes it in a more citrusy, floral direction—you might say chocolate with rosemary is a wintry alternative to chocolate and cardamom. This recipe for “Little Pots of Chocolate and Rosemary Cream” was conceived by the chef David Wilson. In a heavy-based stainless-steel pan, mix 1¼ cups superfine sugar with 1 cup dry white wine and the juice of ½ lemon. Heat gently until the sugar has dissolved, stirring occasionally. Stir in 2½ cups heavy cream and cook gently, stirring constantly, until thickened. Add 1 stem of rosemary (or 1 tsp dried rosemary) and 6 oz grated dark chocolate. Bring to the boil, stirring until the chocolate has dissolved, then lower the heat and simmer for 20 minutes, until the mixture is dark and thick. Cool, strain into 8 little pots (or even 10, it’s very rich), cover and refrigerate before serving.",
+      "description": "A backdrop of dark chocolate shows off rosemary’s cool, evergreen flavors. If this recalls the lovely combination of Chocolate & Cardamom, that’s because the dominant flavor compound in both rosemary and cardamom is cineole, common to bay leaf too (think how all three make great milk-based desserts). Cineole has woody, eucalyptus, slightly minty notes. In rosemary, these are joined by peppery, camphorous characters, while cardamom takes it in a more citrusy, floral direction—you might say chocolate with rosemary is a wintry alternative to chocolate and cardamom. This recipe for “Little Pots of Chocolate and Rosemary Cream” was conceived by the chef David Wilson. In a heavy-based stainless-steel pan, mix 1¼ cups superfine sugar with 1 cup dry white wine and the juice of ½ lemon. Heat gently until the sugar has dissolved, stirring occasionally. Stir in 2½ cups heavy cream and cook gently, stirring constantly, until thickened. Add 1 stem of rosemary (or 1 tsp dried rosemary) and 6 oz grated dark chocolate. Bring to the boil, stirring until the chocolate has dissolved, then lower the heat and simmer for 20 minutes, until the mixture is dark and thick. Cool, strain into 8 little pots (or even 10, it’s very rich), cover and refrigerate before serving.",
       "ingredients": [
         "rosemary",
         "chocolate"
@@ -9696,7 +9696,7 @@
     {
       "key": "mint-peanut",
       "name": "Mint & Peanut",
-      "description": "Mint jelly, or torn-up mint leaves, is sometimes paired with peanut butter in sandwiches. Try it before you decry it. If you’re familiar with the chopped mint and roasted peanut garnish served with many Vietnamese dishes, you’ll be able to imagine how successful this can be. The Kiwi chef Peter Gordon combines them in a lime-marinated cucumber salad, which, thoroughly drained, might be exceptionally good with peanut butter in a French-bread sandwich, bành-mì style. See Cucumber & Carrot, *, for more on these wonderful Vietnamese snacks.",
+      "description": "Mint jelly, or torn-up mint leaves, is sometimes paired with peanut butter in sandwiches. Try it before you decry it. If you’re familiar with the chopped mint and roasted peanut garnish served with many Vietnamese dishes, you’ll be able to imagine how successful this can be. The Kiwi chef Peter Gordon combines them in a lime-marinated cucumber salad, which, thoroughly drained, might be exceptionally good with peanut butter in a French-bread sandwich, bành-mì style. See Cucumber & Carrot, for more on these wonderful Vietnamese snacks.",
       "ingredients": [
         "mint",
         "peanut"
@@ -9930,7 +9930,7 @@
     {
       "key": "fig-vanilla",
       "name": "Fig & Vanilla",
-      "description": "Tempus fugit. One day we’ll all have dentures, and for all its boozy, floral perfume this seed-riddled twosome will seem as attractive as a poke in the eye with a breadstick. Enjoy them while you can, in fig and vanilla jam, ice cream or crumbly ma’mool—make the recipe in Rosemary & Apricot, *, using vanilla instead of rosewater in the dough and a fig fruit filling without the rosemary.",
+      "description": "Tempus fugit. One day we’ll all have dentures, and for all its boozy, floral perfume this seed-riddled twosome will seem as attractive as a poke in the eye with a breadstick. Enjoy them while you can, in fig and vanilla jam, ice cream or crumbly ma’mool—make the recipe in Rosemary & Apricot, using vanilla instead of rosewater in the dough and a fig fruit filling without the rosemary.",
       "ingredients": [
         "fig",
         "vanilla"
