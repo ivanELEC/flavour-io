@@ -16,6 +16,8 @@ jobs:
       - run: npm ci && npm run build
         env:
           VITE_MEAL_DB_API_KEY: ${{ secrets.MEAL_DB_API_KEY }}
+      - name: List directory
+        run: ls -la
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
