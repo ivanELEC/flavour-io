@@ -69,6 +69,7 @@
     const pairings: Array<FlavourPairing> = []
     for (let i = 0; i < selectedIngredients.length; i++) {
       for (let j = i + 1; j < selectedIngredients.length; j++) {
+        // @ts-expect-error - the array is either empty or contains and ingredient object
         const pairingKey = `${selectedIngredients[i].key}-${selectedIngredients[j].key}`
         const pairing = flavourPairings.value.find(p => p.key === pairingKey)
         if (pairing) {
